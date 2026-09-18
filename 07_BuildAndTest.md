@@ -1,3 +1,5 @@
+[Wiki Home](./Home) | English | [简体中文](./07_BuildAndTest.zh-CN)
+
 # Build and Test
 
 Run from the repository root:
@@ -29,3 +31,5 @@ dotnet test .\Avalonia\AvaloniaPdfiumViewer.Tests\AvaloniaPdfiumViewer.Tests.csp
 `DotPdfiumTests` currently targets .NET Framework 4.8 and requires Windows/MSBuild with the corresponding targeting pack. Tests also need a loadable PDFium native library; architecture-dependent tests should use separate x86, x64/arm64 jobs.
 
 Test resources are located in `test/DotPdfiumTests/resources`; do not commit test-generated artifacts as documentation example files.
+
+[← Back to Wiki Home](./Home)

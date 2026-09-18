@@ -1,3 +1,5 @@
+[Wiki Home](./Home) | English | [简体中文](./05_TextAndSearch.zh-CN)
+
 # Text Extraction and Search
 
 ```csharp
@@ -15,3 +17,5 @@ var matches = document.SearchProvider.Search(
 PDF page coordinates and screen device coordinates differ in origin and Y-axis direction. Core code should prefer `PdfPagePoint`, `PdfPageRectangle`, and the page transform API; do not treat screen pixels directly as PDF points.
 
 Some PDFs use custom encodings or lack a Unicode mapping, in which case the visible text and the extracted text may differ. This is a limitation of the source PDF's font/encoding information.
+
+[← Back to Wiki Home](./Home)

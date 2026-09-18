@@ -1,5 +1,6 @@
+[Wiki 首页](./Home.zh-CN) | [English](./10_TestExamples) | 简体中文
 
-基于仓库测试的示例与最佳实践
+# 基于仓库测试的示例与最佳实践
 
 下面示例直接基于仓库中的单元测试（DotPdfiumTests），演示常见使用场景、边界条件和推荐做法。
 
@@ -303,3 +304,5 @@ printer.Print(fileName, documentName: "with name");
 
 - 在开发时参考这些代码片段作为集成测试或示例程序。
 - 如果你希望把其中任意示例转成完整的小型 demo 项目（控制台或 WinForms/Avalonia），我可以为你生成完整项目文件与 Program.cs。
+
+[← 返回 Wiki 首页](./Home.zh-CN)

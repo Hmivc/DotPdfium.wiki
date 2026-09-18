@@ -1,3 +1,5 @@
+[Wiki Home](./Home) | English | [简体中文](./09_FAQ_and_Contributing.zh-CN)
+
 # FAQ and Contributing
 
 ## Cannot Find the PDFium Native Library
@@ -27,3 +29,5 @@ The PDF may lack a Unicode mapping or use custom font encoding. Successful rende
 - Changes to native handles, concurrency, coordinates, or ABI must include regression tests.
 - PR descriptions should state the target framework, OS, architecture, PDFium version, and a reproduction sample.
 - Do not commit test-generated PDFs/images, `bin/`, `obj/`, or key files.
+
+[← Back to Wiki Home](./Home)

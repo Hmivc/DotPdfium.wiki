@@ -1,3 +1,5 @@
+[Wiki 首页](./Home.zh-CN) | [English](./05_TextAndSearch) | 简体中文
+
 # 文本提取与搜索
 
 ```csharp
@@ -15,3 +17,5 @@ var matches = document.SearchProvider.Search(
 PDF 页面坐标与屏幕设备坐标的原点和 Y 轴方向不同。核心代码优先使用 `PdfPagePoint`、`PdfPageRectangle` 和页面转换 API；不要直接把屏幕像素当作 PDF point。
 
 某些 PDF 使用自定义编码或缺失 Unicode 映射，此时可见文字与提取文字可能不同，这是源 PDF 字体/编码信息的限制。
+
+[← 返回 Wiki 首页](./Home.zh-CN)

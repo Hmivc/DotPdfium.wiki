@@ -1,3 +1,5 @@
+[Wiki 首页](./Home.zh-CN) | [English](./03_QuickStart) | 简体中文
+
 # 快速开始
 
 ## 加载并渲染第一页
@@ -43,3 +45,5 @@ foreach (var match in matches.Items)
 WinForms 使用 `PdfiumViewer.PdfViewer`；Avalonia 使用 `AvaloniaPdfiumViewer.PdfViewer`。详细示例见各组件 README。
 
 使用 `using` 释放文档、位图和流。密码缺失、密码错误、损坏文件与不支持功能可分别捕获对应的 `PdfException` 派生类型。
+
+[← 返回 Wiki 首页](./Home.zh-CN)

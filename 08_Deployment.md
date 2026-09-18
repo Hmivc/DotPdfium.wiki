@@ -1,3 +1,5 @@
+[Wiki Home](./Home) | English | [简体中文](./08_Deployment.zh-CN)
+
 # Deployment
 
 ## Native Library
@@ -24,3 +26,5 @@ Linux containers may also need fonts and the C/C++ runtime. When using a non-roo
 - Set file size, page count, execution time, and memory limits for untrusted PDFs.
 - Dispose all native resources promptly.
 - When distributing, comply with the licenses of the project, PDFium, fonts, and other third-party binaries.
+
+[← Back to Wiki Home](./Home)

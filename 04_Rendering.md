@@ -1,3 +1,5 @@
+[Wiki Home](./Home) | English | [简体中文](./04_Rendering.zh-CN)
+
 # Rendering
 
 ## Cross-Platform Rendering
@@ -39,3 +41,5 @@ Common flags include `Annotations`, `Transparent`, `ForPrinting`, and `Grayscale
 - Thumbnails and repeated pages should have their results cached.
 - Dispose streams, `Image`, and `PdfBitmap` promptly.
 - On the server side, prefer the core layer's stream/bitmap API to avoid pulling in Windows GDI.
+
+[← Back to Wiki Home](./Home)

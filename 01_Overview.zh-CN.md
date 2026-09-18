@@ -1,3 +1,5 @@
+[Wiki 首页](./Home.zh-CN) | [English](./01_Overview) | 简体中文
+
 # 项目概览
 
 DotPdfium 是 PDFium 的 .NET 封装。当前架构把跨平台文档能力、Windows 平台能力和 UI 控件分开，以减少 UI/平台依赖进入核心层。
@@ -19,3 +21,5 @@ DotPdfium.Core
 - 同一 `PdfDocument` 不应被多个线程并发调用；直接使用核心 API 时由调用方同步。
 - 原生句柄包装对象实现 `IDisposable`，应使用 `using`。
 - 页面索引从 0 开始；PDF 页面尺寸通常以 point（1/72 英寸）表示。
+
+[← 返回 Wiki 首页](./Home.zh-CN)

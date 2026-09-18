@@ -1,3 +1,5 @@
+[Wiki 首页](./Home.zh-CN) | [English](./04_Rendering) | 简体中文
+
 # 渲染
 
 ## 跨平台渲染
@@ -39,3 +41,5 @@ using var image = document.Pages[0].Render(
 - 缩略图和重复页面应缓存结果。
 - 及时释放流、`Image` 和 `PdfBitmap`。
 - 服务端优先使用核心层流/位图 API，避免引入 Windows GDI。
+
+[← 返回 Wiki 首页](./Home.zh-CN)

@@ -1,3 +1,5 @@
+[Wiki Home](./Home) | English | [简体中文](./02_Installation.zh-CN)
+
 # Installation and References
 
 ## NuGet
@@ -33,3 +35,5 @@ Windows projects reference `src/DotPdfium.Windows/DotPdfium.Windows.csproj`; tha
 - macOS: `libpdfium.dylib`
 
 The native library must match the RID and process architecture, e.g. `win-x64`, `linux-arm64`, `osx-arm64`. It is recommended to use a NuGet package that ships `runtimes/<rid>/native/` assets. After publishing, verify the final output directory rather than only the development machine's `bin/`.
+
+[← Back to Wiki Home](./Home)

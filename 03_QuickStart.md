@@ -1,3 +1,5 @@
+[Wiki Home](./Home) | English | [简体中文](./03_QuickStart.zh-CN)
+
 # Quick Start
 
 ## Load and Render the First Page
@@ -43,3 +45,5 @@ foreach (var match in matches.Items)
 WinForms uses `PdfiumViewer.PdfViewer`; Avalonia uses `AvaloniaPdfiumViewer.PdfViewer`. See each component's README for detailed examples.
 
 Use `using` to dispose documents, bitmaps, and streams. Missing password, wrong password, corrupted files, and unsupported features can be caught via their corresponding `PdfException` derived types.
+
+[← Back to Wiki Home](./Home)

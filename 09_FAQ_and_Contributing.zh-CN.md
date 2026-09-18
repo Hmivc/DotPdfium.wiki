@@ -1,3 +1,5 @@
+[Wiki 首页](./Home.zh-CN) | [English](./09_FAQ_and_Contributing) | 简体中文
+
 # FAQ 与贡献
 
 ## 找不到 PDFium 原生库
@@ -27,3 +29,5 @@ PDF 可能缺少 Unicode 映射或使用自定义字体编码。渲染正常不�
 - 原生句柄、并发、坐标或 ABI 修改必须附回归测试。
 - PR 说明目标框架、操作系统、架构、PDFium 版本和复现样例。
 - 不提交测试生成的 PDF/图像、`bin/`、`obj/` 或密钥文件。
+
+[← 返回 Wiki 首页](./Home.zh-CN)

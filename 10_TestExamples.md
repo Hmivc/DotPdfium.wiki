@@ -1,5 +1,6 @@
+[Wiki Home](./Home) | English | [简体中文](./10_TestExamples.zh-CN)
 
-Examples and Best Practices Based on Repository Tests
+# Examples and Best Practices Based on Repository Tests
 
 The examples below are based directly on the unit tests in the repository (DotPdfiumTests) and demonstrate common usage scenarios, boundary conditions, and recommended practices.
 
@@ -304,3 +305,5 @@ How to Use These Examples
 
 - Refer to these code snippets as integration tests or sample programs during development.
 - If you would like any of these examples turned into a complete small demo project (console or WinForms/Avalonia), I can generate the complete project files and Program.cs for you.
+
+[← Back to Wiki Home](./Home)
