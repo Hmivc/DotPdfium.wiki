@@ -18,7 +18,8 @@ DotPdfium.Core
 ## Design Constraints
 
 - The PDFium native library must match the operating system and process architecture.
-- The same `PdfDocument` should not be invoked concurrently from multiple threads; when using the core API directly, the caller is responsible for synchronization.
+- All public document and page operations interact via pure interfaces (`IPdfDocument`, `IPdfPage`, `IPdfDocumentFactory`).
+- The same `IPdfDocument` instance should not be invoked concurrently from multiple threads; when using the core API directly, the caller is responsible for synchronization.
 - Native handle wrapper objects implement `IDisposable` and should be used with `using`.
 - Page indices are zero-based; PDF page dimensions are usually expressed in points (1/72 inch).
 

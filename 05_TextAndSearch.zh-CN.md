@@ -3,13 +3,20 @@
 # 文本提取与搜索
 
 ```csharp
-using var document = PdfDocument.Load("sample.pdf");
+using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
+
+using var document = PdfiumServices.DocumentFactory.Open("sample.pdf");
 string text = document.Pages[0].GetPdfText();
 
-var matches = document.SearchProvider.Search(
+var matches = document.Search.Find(
     "keyword",
-    matchCase: false,
-    wholeWord: true);
+    new PdfSearchOptions
+    {
+        MatchCase = false,
+        MatchWholeWord = true
+    });
 ```
 
 `GetBoundedText(...)` 可获取页面矩形内的文本；`GetCharacterInformation()` 和文本矩形 API 可用于选择与高亮。搜索也有按页或 `PdfSearchOptions` 的重载；空搜索词返回空结果。

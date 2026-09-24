@@ -4,9 +4,13 @@
 
 ## Cross-Platform Rendering
 
-The core layer uses `PdfPage.RenderStream(PdfRenderOptions)` to output an encoded image stream, or `RenderBitmap(...)` to access the PDFium bitmap.
+The core layer uses `IPdfPage.RenderStream(PdfRenderOptions)` to output an encoded image stream, or `RenderBitmap(...)` to access the PDFium bitmap.
 
 ```csharp
+using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
+
 var options = new PdfRenderOptions
 {
     Width = 1200,
@@ -26,6 +30,8 @@ The `System.Drawing.Image` return value belongs to `DotPdfium.Windows`:
 
 ```csharp
 using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
 
 using var image = document.Pages[0].Render(
     1200, 1600, 144, 144,

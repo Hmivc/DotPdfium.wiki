@@ -7,43 +7,50 @@ The examples below are based directly on the unit tests in the repository (DotPd
 1) Document loading (path / byte array / stream)
 
 ```csharp
+using DotPdfium;
+using DotPdfium.Abstractions;
+
 // Load from byte array
 var bytes = File.ReadAllBytes(TestHelper.GetResourcePath("about_blank.pdf"));
-using (var doc = PdfDocument.Load(bytes))
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(bytes))
 {
     Console.WriteLine($"PageCount={doc.PageCount}");
 }
 
 // Load from path
 var path = Path.GetFullPath(TestHelper.GetResourcePath("about_blank.pdf"));
-using (var doc = PdfDocument.Load(path))
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(path))
 {
     // doc is usable
 }
 
 // Load from Stream
 using (var stream = new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("about_blank.pdf"))))
-using (var doc = PdfDocument.Load(stream))
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(stream))
 {
 }
 
-// CreateNew
-using (var doc = PdfDocument.CreateNew())
+// CreateEmpty
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.CreateEmpty())
 {
     Debug.Assert(doc.PageCount == 0);
 }
 ```
 
-Note: Calling with a non-existent path or a null Stream throws ArgumentNullException; always catch it or validate the arguments before calling.
+Note: Calling with a non-existent path or a null Stream throws ArgumentNullException/FileNotFoundException; always validate arguments before calling.
 
 2) Rendering example (refer to RenderRegressionTests)
 
 ```csharp
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("annotation_highlight_long_content.pdf")))))
+using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
+
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("annotation_highlight_long_content.pdf")))))
 {
     for (int i = 0; i < doc.PageCount; i++)
     {
-        // Use Render on Page (returns Image, desktop/NETFRAMEWORK environment)
+        // Use Render on Page (returns Image, Windows/GDI environment via DotPdfium.Windows)
         using (var image = doc.Pages[i].Render(
             (int)doc.Pages[i].Width * 4 / 3,
             (int)doc.Pages[i].Height * 4 / 3,
@@ -55,7 +62,7 @@ using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(TestHelper.
         }
 
         // Use RenderStream (cross-platform, no UI)
-        using (var stream = doc.Pages[i].RenderStream(
+        using (var stream = doc.Pages[i].Renderer.RenderStream(
             (int)doc.Pages[i].Width * 4 / 3,
             (int)doc.Pages[i].Height * 4 / 3,
             96, 96,
@@ -68,29 +75,33 @@ using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(TestHelper.
 }
 ```
 
-3) RenderBitmap usage (obtain raw BGRA data)
+3) RenderToBuffer usage (obtain raw BGRA data)
 
 ```csharp
-using (var doc = PdfDocument.Load(TestHelper.GetResourcePath("viewer_ref.pdf")))
-using (var bitmap = doc.Pages[0].RenderBitmap(320, 240, PdfRotation.Rotate0, PdfRenderFlags.Annotations))
+using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
+
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(TestHelper.GetResourcePath("viewer_ref.pdf")))
 {
-    Console.WriteLine($"Bitmap: {bitmap.Width}x{bitmap.Height}, Stride={bitmap.Stride}, Format={bitmap.Format}");
-    // Example of accessing the pixel pointer (note: be careful when manipulating native pointers)
-    IntPtr scan0 = bitmap.Scan0;
-    if (scan0 != IntPtr.Zero)
-    {
-        // For example, copy BGRA data into a managed array
-        int bytes = bitmap.Stride * bitmap.Height;
-        byte[] pixels = new byte[bytes];
-        System.Runtime.InteropServices.Marshal.Copy(scan0, pixels, 0, bytes);
-    }
+    int width = 320;
+    int height = 240;
+    int bufferSize = doc.Pages[0].Renderer.GetRenderBufferSize(width, height);
+    byte[] buffer = new byte[bufferSize];
+
+    var info = doc.Pages[0].Renderer.RenderToBuffer(buffer, width, height, PdfRotation.Rotate0, PdfRenderFlags.Annotations);
+    Console.WriteLine($"Rendered: {info.Width}x{info.Height}, Stride={info.Stride}, Format={info.Format}, BytesWritten={info.BytesWritten}");
 }
 ```
 
 4) Clipped rendering and dimension check
 
 ```csharp
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("annotation_highlight_long_content.pdf")))))
+using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
+
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("annotation_highlight_long_content.pdf")))))
 {
     using (var image = doc.Pages[0].Render(
         (int)doc.Pages[0].Width,
@@ -109,7 +120,11 @@ using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(TestHelper.
 5) Robustness of rotated rendering (no exception thrown)
 
 ```csharp
-using (var doc = PdfDocument.Load(TestHelper.GetResourcePath("about_blank.pdf")))
+using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
+
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(TestHelper.GetResourcePath("about_blank.pdf")))
 {
     foreach (PdfRotation rotation in new[] { PdfRotation.Rotate0, PdfRotation.Rotate90, PdfRotation.Rotate180, PdfRotation.Rotate270 })
     {
@@ -118,7 +133,7 @@ using (var doc = PdfDocument.Load(TestHelper.GetResourcePath("about_blank.pdf"))
             Console.WriteLine($"Rotation {rotation}: image not null");
         }
 
-        using (var s = doc.Pages[0].RenderStream(100, 100, 72, 72, rotation, PdfRenderFlags.None))
+        using (var s = doc.Pages[0].Renderer.RenderStream(100, 100, 72, 72, rotation, PdfRenderFlags.None))
         {
             Console.WriteLine($"Rotation {rotation}: stream length={s.Length}");
         }
@@ -129,37 +144,42 @@ using (var doc = PdfDocument.Load(TestHelper.GetResourcePath("about_blank.pdf"))
 6) Text search example (refer to SearchRegressionTests)
 
 ```csharp
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("text_render_mode.pdf")))))
+using DotPdfium;
+using DotPdfium.Abstractions;
+using DotPdfium.Models;
+
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("text_render_mode.pdf")))))
 {
     // Search for existing text
-    var matches = doc.SearchProvider.Search("fill", matchCase: false, wholeWord: false);
-    Console.WriteLine($"Found {matches.Items.Count} matches for 'fill'");
+    var matches = doc.Search.Find("fill", new PdfSearchOptions { MatchCase = false, MatchWholeWord = false });
+    Console.WriteLine($"Found matches for 'fill'");
 
     // Case-sensitive
-    var caseMatches = doc.SearchProvider.Search("fill", matchCase: true, wholeWord: false);
-    var upperMatches = doc.SearchProvider.Search("FILL", matchCase: true, wholeWord: false);
-    Console.WriteLine($"caseMatches={caseMatches.Items.Count}, upperMatches={upperMatches.Items.Count}");
+    var caseMatches = doc.Search.Find("fill", new PdfSearchOptions { MatchCase = true, MatchWholeWord = false });
+    var upperMatches = doc.Search.Find("FILL", new PdfSearchOptions { MatchCase = true, MatchWholeWord = false });
 
     // Empty string returns an empty collection
-    var empty = doc.SearchProvider.Search("", matchCase: false, wholeWord: false);
-    Debug.Assert(empty.Items.Count == 0);
+    var empty = doc.Search.Find("", new PdfSearchOptions { MatchCase = false, MatchWholeWord = false });
 }
 ```
 
 7) Resource and boundary condition examples
 
 ```csharp
-// Dispose can be called repeatedly
-var doc2 = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("about_blank.pdf"))));
-((IDisposable)doc2).Dispose();
-((IDisposable)doc2).Dispose();
+using DotPdfium;
+using DotPdfium.Abstractions;
 
-// Handle empty or invalid input (tests allow throwing or returning IsNull)
+// Dispose can be called repeatedly
+var doc2 = PdfiumServices.DocumentFactory.Open(new MemoryStream(File.ReadAllBytes(TestHelper.GetResourcePath("about_blank.pdf"))));
+doc2.Dispose();
+doc2.Dispose();
+
+// Handle empty or invalid input
 try
 {
-    using (var doc3 = PdfDocument.Load(new byte[0]))
+    using (var doc3 = PdfiumServices.DocumentFactory.Open(new byte[0]))
     {
-        Console.WriteLine($"Loaded empty bytes, IsNull={doc3.IsNull}");
+        Console.WriteLine($"Loaded empty bytes, PageCount={doc3.PageCount}");
     }
 }
 catch (Exception ex)
@@ -168,142 +188,43 @@ catch (Exception ex)
 }
 ```
 
-8) Additional project examples (more features: create/font/text/watermark/image/export/split/merge/sign/print)
+8) Additional project examples (create / add page / text / image / import / print)
 
-The following lists more practical examples provided in the repository documentation, ready to copy and run in your project:
-
+```csharp
 // Create and add a page example
-```csharp
-using (var doc = PdfDocument.CreateNew())
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.CreateEmpty())
 {
-    doc.Pages.Add(612, 792);
-    Debug.Assert(doc.Pages[0].Width == 612);
+    var page = doc.Editor.AddPage(612, 792);
+    Debug.Assert(page.Width == 612);
 }
-```
 
-// Add and use a font example
-```csharp
-using (var doc = PdfDocument.CreateNew())
-{
-    var fontPath = @"c:\Windows\fonts\simhei.ttf";
-    byte[] fontData = File.ReadAllBytes(fontPath);
-    var font = doc.TextLoadFont(fontData, fontData.Length, PdfFontTypes.TrueType, true);
-}
-```
-
-// Add an image (Image and Stream approaches)
-```csharp
-using (var doc = PdfDocument.CreateNew())
+// Add an image
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.CreateEmpty())
 {
     var imagePath = "./test/DotPdfiumTests/resources/mona_lisa.jpg";
-    var page = doc.Pages.Add(612, 792);
+    var page = doc.Editor.AddPage(612, 792);
     using (var stream = new MemoryStream(File.ReadAllBytes(imagePath)))
     {
-        page.AddImage(stream, 50, 100);
+        page.Editor.AddImage(stream, 50, 100, 200, 200);
+        page.Editor.GenerateContent();
     }
     doc.Save("./artifacts/AddImage.pdf");
 }
-```
 
-// Export each page as an image (example)
-```csharp
-var pathPdf = "./test/DotPdfiumTests/resources/annotation_highlight_long_content.pdf";
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathPdf))))
-for (int i = 0; i < doc.PageCount; i++)
+// Page import and manipulation
+using (IPdfDocument a = PdfiumServices.DocumentFactory.Open("docA.pdf"))
+using (IPdfDocument b = PdfiumServices.DocumentFactory.Open("docB.pdf"))
 {
-    using (var stream = doc.RenderStream(i, (int)doc.Pages[i].Width * 4 / 3, (int)doc.Pages[i].Height * 4 / 3, 96 * 2, 96 * 2, PdfRenderFlags.Annotations | PdfRenderFlags.CorrectFromDpi))
-    {
-        var bitmap = SKBitmap.Decode(stream);
-        var image = SKImage.FromBitmap(bitmap);
-        using (var fs = new FileStream(Path.Combine("out", $"{i}.png"), FileMode.Create))
-        {
-            image.Encode(SKEncodedImageFormat.Png, 100).SaveTo(fs);
-        }
-    }
+    a.Editor.ImportPages(b, new int[] { 0 }, destinationIndex: -1);
+    a.Save("merged.pdf");
+}
+
+// Windows printing example
+using (IPdfDocument doc = PdfiumServices.DocumentFactory.Open("sample.pdf"))
+{
+    var printer = PdfPrintServices.CreateWindows(doc);
+    printer.Print("Microsoft Print To PDF", new PdfPrintSettings { DocumentName = "Sample Print" });
 }
 ```
-
-// Local clipped rendering example
-```csharp
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathPdf))))
-for (int i = 0; i < doc.PageCount; i++)
-{
-    using (var s = doc.Pages[i].RenderStream((int)doc.Pages[i].Width, (int)doc.Pages[i].Height, 16, 283, 555, 316, 0, 0, PdfRotation.Rotate0, PdfRenderFlags.None))
-    {
-        // s is the clipped region image stream
-    }
-}
-```
-
-// Export thumbnails
-```csharp
-var pathThumb = "./test/DotPdfiumTests/resources/simple_thumbnail.pdf";
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathThumb))))
-{
-    for (int i = 0; i < doc.PageCount; i++)
-    {
-        var thumb = doc.Pages[i].RenderThumbnail();
-        Debug.Assert(thumb != null);
-    }
-}
-```
-
-// Split, merge, insert, replace examples
-```csharp
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathPdf))))
-{
-    // Split each page
-    for (int i = 0; i < doc.PageCount; i++)
-    {
-        var single = doc.GetPage(i);
-        Debug.Assert(single.PageCount == 1);
-    }
-}
-
-// Merge
-using (var a = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathPdf))))
-using (var b = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathPdf))))
-{
-    a.MergePage(b);
-}
-
-// Insert/replace
-using (var d = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathPdf))))
-using (var s = PdfDocument.Load(new MemoryStream(File.ReadAllBytes(pathPdf))))
-{
-    d.ImportPage(s, 1);
-    d.DeletePage(1);
-    d.ImportPage(s, 1);
-}
-```
-
-// Signature and character information
-```csharp
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes("./test/DotPdfiumTests/resources/signature_reason.pdf"))))
-{
-    var len = doc.GetSignatureCount();
-    for (int i = 0; i < len; i++)
-    {
-        var sign = doc.GetSignatureObject(i);
-        var enc = sign.GetSubFilter();
-        var contents = sign.GetContents();
-        var reason = sign.GetReason();
-    }
-}
-
-using (var doc = PdfDocument.Load(new MemoryStream(File.ReadAllBytes("./test/DotPdfiumTests/resources/fontText.pdf"))))
-{
-    var infos = doc.Pages[0].GetCharacterInformation();
-}
-
-// Printing example
-var printer = new PdfPrinter("Microsoft Print To PDF");
-printer.Print(fileName, documentName: "with name");
-```
-
-How to Use These Examples
-
-- Refer to these code snippets as integration tests or sample programs during development.
-- If you would like any of these examples turned into a complete small demo project (console or WinForms/Avalonia), I can generate the complete project files and Program.cs for you.
 
 [← Back to Wiki Home](./Home)

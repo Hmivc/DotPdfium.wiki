@@ -16,7 +16,7 @@ Make sure to dispose `PdfDocument`, `PdfPage`, `PdfBitmap`, `Image`, and streams
 
 ## Password-Protected PDF Cannot Be Opened
 
-The core API uses a password parameter or `PdfOpenOptions.Password`. The Avalonia viewer uses `PasswordRequired` to let the host provide the password; WinForms can use the password interaction of `PdfDocumentGdi.Load(...)`.
+The core API uses a password parameter or `PdfOpenOptions.Password` with `PdfiumServices.DocumentFactory.Open(...)`. The Avalonia viewer uses `PasswordRequired` to let the host provide the password; WinForms can use `PdfiumServices.DocumentFactory.Open(path, options)`.
 
 ## Text Extraction Differs from Rendering
 

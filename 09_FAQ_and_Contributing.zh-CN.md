@@ -12,11 +12,11 @@
 
 ## 内存占用持续增长
 
-确保释放 `PdfDocument`、`PdfPage`、`PdfBitmap`、`Image` 和流；限制并发与渲染尺寸。GC 不能替代及时释放原生缓冲区。
+确保释放 `IPdfDocument`、`IPdfPage`、`PdfBitmap`、`Image` 和流；限制并发与渲染尺寸。GC 不能替代及时释放原生缓冲区。
 
 ## 密码 PDF 无法打开
 
-核心 API 使用密码参数或 `PdfOpenOptions.Password`。Avalonia 查看器通过 `PasswordRequired` 让宿主提供密码；WinForms 可使用 `PdfDocumentGdi.Load(...)` 的密码交互。
+核心 API 使用密码参数或 `PdfOpenOptions.Password` 配合 `PdfiumServices.DocumentFactory.Open(...)`。Avalonia 查看器通过 `PasswordRequired` 让宿主提供密码；WinForms 可使用 `PdfDocumentGdi.Load(...)` 的密码交互。
 
 ## 文本提取与画面不一致
 
