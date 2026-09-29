@@ -1,0 +1,25 @@
+﻿{
+  "generatedAt": "2026-09-29T09:05:56\u002B08:00",
+  "gitCommit": "378dff9b9ed6c7e21ac1beca650df4eba7fde5be",
+  "projectCount": 4,
+  "totalTypeCount": 375,
+  "publicTypeCount": 131,
+  "internalTypeCount": 244,
+  "publicMemberCount": 932,
+  "internalMemberCount": 3443,
+  "missingXmlDocCount": 796,
+  "architectureLeakCount": 3,
+  "kindCounts": {
+    "class": 180,
+    "enum": 71,
+    "interface": 32,
+    "struct": 53,
+    "delegate": 39
+  },
+  "assemblyCounts": {
+    "DotPdfium.Core": 282,
+    "DotPdfium.Windows": 17,
+    "PdfiumViewer": 54,
+    "AvaloniaPdfiumViewer": 22
+  }
+}
