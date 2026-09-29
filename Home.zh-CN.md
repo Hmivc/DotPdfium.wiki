@@ -28,14 +28,14 @@
 
 ## API 参考
 
-- [API 参考总览](./ApiReference/README.zh-CN)
-- [外部公共 API 总索引](./ApiReference/Public-API-Index.zh-CN)
-- [DotPdfium.Core 公共 API](./ApiReference/DotPdfium.Core.zh-CN)
-- [DotPdfium.Windows 公共 API (Windows)](./ApiReference/DotPdfium.Windows.zh-CN)
-- [PdfiumViewer 公共 API (WinForms)](./ApiReference/PdfiumViewer.zh-CN)
-- [AvaloniaPdfiumViewer 公共 API](./ApiReference/AvaloniaPdfiumViewer.zh-CN)
-- [内部实现 API 索引](./ApiReference/Internal-API-Index.zh-CN)
-- [架构与诊断报告](./ApiReference/diagnostics.zh-CN)
+- [API 参考总览](./README.zh-CN)
+- [外部公共 API 总索引](./Public-API-Index.zh-CN)
+- [DotPdfium.Core 公共 API](./DotPdfium.Core.zh-CN)
+- [DotPdfium.Windows 公共 API (Windows)](./DotPdfium.Windows.zh-CN)
+- [PdfiumViewer 公共 API (WinForms)](./PdfiumViewer.zh-CN)
+- [AvaloniaPdfiumViewer 公共 API](./AvaloniaPdfiumViewer.zh-CN)
+- [内部实现 API 索引](./Internal-API-Index.zh-CN)
+- [架构与诊断报告](./diagnostics.zh-CN)
 - 结构化数据：[`api-index.json`](./ApiReference/api-index.json) / [`api-summary.json`](./ApiReference/api-summary.json)
 
 > 所有组件都依赖 PDFium 原生库。NuGet 托管包不能替代与系统/架构匹配的 `pdfium.dll`、`libpdfium.so` 或 `libpdfium.dylib`。
