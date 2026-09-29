@@ -42,5 +42,5 @@
 
 ## 四、结构化数据文件
 
-- 📄 [`api-index.json`](./api-index.json) — 包含全部类型与成员声明的结构化 JSON，供 AI 和工具检索
-- 📊 [`api-summary.json`](./api-summary.json) — 详细的 API 维度与数量统计 JSON
+- 📄 [`api-index.json`](./ApiReference/api-index.json)  — 包含全部类型与成员声明的结构化 JSON，供 AI 和工具检索
+- 📊 [`api-summary.json`](./ApiReference/api-summary.json) — 详细的 API 维度与数量统计 JSON
