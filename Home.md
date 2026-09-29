@@ -26,4 +26,16 @@ This documentation corresponds to the current repository structure and API. Code
 9. [FAQ and Contributing](./09_FAQ_and_Contributing)
 10. [Test-Based Examples](./10_TestExamples)
 
+## API Reference
+
+- [API Reference Overview](./ApiReference/README)
+- [Public API Master Index](./ApiReference/Public-API-Index)
+- [DotPdfium.Core Public API](./ApiReference/DotPdfium.Core)
+- [DotPdfium.Windows Public API (Windows)](./ApiReference/DotPdfium.Windows)
+- [PdfiumViewer Public API (WinForms)](./ApiReference/PdfiumViewer)
+- [AvaloniaPdfiumViewer Public API](./ApiReference/AvaloniaPdfiumViewer)
+- [Internal Implementation API Index](./ApiReference/Internal-API-Index)
+- [Architecture & Diagnostics Report](./ApiReference/diagnostics)
+- Structured data: [`api-index.json`](./ApiReference/api-index.json) / [`api-summary.json`](./ApiReference/api-summary.json)
+
 > All components depend on the PDFium native library. A NuGet-hosted package cannot replace the `pdfium.dll`, `libpdfium.so`, or `libpdfium.dylib` that matches the system/architecture.

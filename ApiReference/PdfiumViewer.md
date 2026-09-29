@@ -1,213 +1,215 @@
-﻿# PdfiumViewer 公共 API 声明清单
+﻿English | [简体中文](./PdfiumViewer.zh-CN)
 
-- **程序集**：`PdfiumViewer`
-- **目标框架**：`net40; net45; net5.0-windows; net8.0-windows`
-- **平台标识**：`windows`
+# PdfiumViewer Public API Declaration Reference
+
+- **Assembly**: `PdfiumViewer`
+- **Target Frameworks**: `net40; net45; net5.0-windows; net8.0-windows`
+- **Platform Identifier**: `windows`
 
 ---
 
 # PdfiumViewer.AnnotMarker
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/AnnotMarker.cs:L9](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L9)
-- **继承/实现**：IPdfMarker
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/AnnotMarker.cs:L12](/PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L12)
+- **Inheritance / Implements**: IPdfMarker
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF page annotation marker.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class AnnotMarker
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public AnnotMarker(int page, string author, string content, RectangleF bounds, double zoom, string fontName = null, double fontSize = 6, Color? backColor = null)` | 缺少 XML 文档 | [`L20`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L20) |
-| `public AnnotMarker(int page, IPdfPageLink link, RectangleF bounds, double zoom)             : this(page, link?.Author, link?.Content, bounds, zoom)` | 缺少 XML 文档 | [`L32`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L32) |
+| `public AnnotMarker(int page, string author, string content, RectangleF bounds, double zoom, string fontName = null, double fontSize = 6, Color? backColor = null)` | Initializes a new instance of the <see cref="AnnotMarker"/> class. | [`L52`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L52) |
+| `public AnnotMarker(int page, IPdfPageLink link, RectangleF bounds, double zoom)             : this(page, link?.Author, link?.Content, bounds, zoom)` | Initializes a new instance of the <see cref="AnnotMarker"/> class. | [`L71`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L71) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public int Page` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L11) |
-| `public string Author` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L12) |
-| `public string Content` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L13) |
-| `public double FontSize` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L14) |
-| `public string FontName` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L15) |
-| `public Color BackColor` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L16) |
+| `public int Page` | Gets or sets the currently displayed page index (zero-based). | [`L17`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L17) |
+| `public string Author` | Gets or sets the value of Author. | [`L21`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L21) |
+| `public string Content` | Gets or sets the value of Content. | [`L25`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L25) |
+| `public double FontSize` | Gets or sets the value of FontSize. | [`L29`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L29) |
+| `public string FontName` | Gets or sets the value of FontName. | [`L33`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L33) |
+| `public Color BackColor` | Gets or sets the value of BackColor. | [`L37`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L37) |
 
-### 方法
+### Methods
 
 #### `Draw`
 ```csharp
 public void Draw(PdfRenderer renderer, Graphics graphics)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Performs the Draw operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `PdfRenderer renderer`
   - `Graphics graphics`
-- **源码**：[PdfiumViewer/PdfiumViewer/AnnotMarker.cs:L37](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L37)
+- **Source**: [PdfiumViewer/PdfiumViewer/AnnotMarker.cs:L81](/PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L81)
 
 ---
 
 # PdfiumViewer.Clipboard
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L8](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L8)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L11](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L11)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Clipboard data operation helper class.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class Clipboard
 ```
 
-### 方法
+### Methods
 
 #### `OpenClipboard`
 ```csharp
 [DllImport("User32")]
         public static extern bool OpenClipboard(IntPtr hWndNewOwner)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `bool`
+- **XML Summary**: Performs the OpenClipboard operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `IntPtr hWndNewOwner`
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L10](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L10)
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L18](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L18)
 
 #### `CloseClipboard`
 ```csharp
 [DllImport("User32")]
         public static extern bool CloseClipboard()
 ```
-- **返回值**：`bool`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L13](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L13)
+- **Returns**: `bool`
+- **XML Summary**: Performs the CloseClipboard operation.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L25](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L25)
 
 #### `EmptyClipboard`
 ```csharp
 [DllImport("User32")]
         public static extern bool EmptyClipboard()
 ```
-- **返回值**：`bool`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L16](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L16)
+- **Returns**: `bool`
+- **XML Summary**: Performs the EmptyClipboard operation.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L32](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L32)
 
 #### `IsClipboardFormatAvailable`
 ```csharp
 [DllImport("User32")]
         public static extern bool IsClipboardFormatAvailable(int format)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `bool`
+- **XML Summary**: Performs the IsClipboardFormatAvailable operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int format`
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L19](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L19)
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L40](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L40)
 
 #### `GetClipboardData`
 ```csharp
 [DllImport("User32")]
         public static extern IntPtr GetClipboardData(int uFormat)
 ```
-- **返回值**：`IntPtr`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `IntPtr`
+- **XML Summary**: Gets ClipboardData.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int uFormat`
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L22](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L22)
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L48](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L48)
 
 #### `SetClipboardData`
 ```csharp
 [DllImport("User32", CharSet = CharSet.Unicode)]
         public static extern IntPtr SetClipboardData(int uFormat, IntPtr hMem)
 ```
-- **返回值**：`IntPtr`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `IntPtr`
+- **XML Summary**: Sets ClipboardData.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int uFormat`
   - `IntPtr hMem`
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L25](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L25)
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L57](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L57)
 
 #### `SetText`
 ```csharp
 public static void SetText(string text)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Adds text to the clipboard.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Adds text to the clipboard.
+- **Is Extension Method**: No
+- **Parameters**:
   - `string text`
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L32](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L32)
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L64](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L64)
 
 ---
 
 # PdfiumViewer.ClipboardFormat
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/Clipboard.cs:L61](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/Clipboard.cs#L61)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/Clipboard.cs:L96](/PdfiumViewer/PdfiumViewer/Clipboard.cs#L96)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Clipboard data format enum.
 
-## 声明
+## Declaration
 
 ```csharp
 public static class ClipboardFormat
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
 | `public const int CF_TEXT` | `1` | Text format. Each line ends with a carriage return/linefeed (CR-LF) combination. A null character signals
-the end of the data. Use this format for ANSI text. | [`L67`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L67) |
-| `public const int CF_BITMAP` | `2` | A handle to a bitmap (<c>HBITMAP</c>). | [`L72`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L72) |
+the end of the data. Use this format for ANSI text. | [`L102`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L102) |
+| `public const int CF_BITMAP` | `2` | A handle to a bitmap (<c>HBITMAP</c>). | [`L107`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L107) |
 | `public const int CF_METAFILEPICT` | `3` | Handle to a metafile picture format as defined by the <c>METAFILEPICT</c> structure. When passing a
 <c>CF_METAFILEPICT</c> handle by means of DDE, the application responsible for deleting <c>hMem</c> should
-also free the metafile referred to by the <c>CF_METAFILEPICT</c> handle. | [`L79`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L79) |
-| `public const int CF_SYLK` | `4` | Microsoft Symbolic Link (SYLK) format. | [`L84`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L84) |
-| `public const int CF_DIF` | `5` | Software Arts' Data Interchange Format. | [`L89`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L89) |
-| `public const int CF_TIFF` | `6` | Tagged-image file format. | [`L94`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L94) |
+also free the metafile referred to by the <c>CF_METAFILEPICT</c> handle. | [`L114`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L114) |
+| `public const int CF_SYLK` | `4` | Microsoft Symbolic Link (SYLK) format. | [`L119`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L119) |
+| `public const int CF_DIF` | `5` | Software Arts' Data Interchange Format. | [`L124`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L124) |
+| `public const int CF_TIFF` | `6` | Tagged-image file format. | [`L129`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L129) |
 | `public const int CF_OEMTEXT` | `7` | Text format containing characters in the OEM character set. Each line ends with a carriage return/linefeed
-(CR-LF) combination. A null character signals the end of the data. | [`L100`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L100) |
-| `public const int CF_DIB` | `8` | A memory object containing a <c>BITMAPINFO</c> structure followed by the bitmap bits. | [`L105`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L105) |
+(CR-LF) combination. A null character signals the end of the data. | [`L135`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L135) |
+| `public const int CF_DIB` | `8` | A memory object containing a <c>BITMAPINFO</c> structure followed by the bitmap bits. | [`L140`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L140) |
 | `public const int CF_PALETTE` | `9` | Handle to a color palette. Whenever an application places data in the clipboard that depends on or assumes
 a color palette, it should place the palette on the clipboard as well. If the clipboard contains data in
 the <see cref="CF_PALETTE"/> (logical color palette) format, the application should use the
 <c>SelectPalette</c> and <c>RealizePalette</c> functions to realize (compare) any other data in the
 clipboard against that logical palette. When displaying clipboard data, the clipboard always uses as its
-current palette any object on the clipboard that is in the <c>CF_PALETTE</c> format. | [`L115`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L115) |
-| `public const int CF_PENDATA` | `10` | Data for the pen extensions to the Microsoft Windows for Pen Computing. | [`L120`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L120) |
-| `public const int CF_RIFF` | `11` | Represents audio data more complex than can be represented in a CF_WAVE standard wave format. | [`L125`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L125) |
-| `public const int CF_WAVE` | `12` | Represents audio data in one of the standard wave formats, such as 11 kHz or 22 kHz PCM. | [`L130`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L130) |
+current palette any object on the clipboard that is in the <c>CF_PALETTE</c> format. | [`L150`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L150) |
+| `public const int CF_PENDATA` | `10` | Data for the pen extensions to the Microsoft Windows for Pen Computing. | [`L155`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L155) |
+| `public const int CF_RIFF` | `11` | Represents audio data more complex than can be represented in a CF_WAVE standard wave format. | [`L160`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L160) |
+| `public const int CF_WAVE` | `12` | Represents audio data in one of the standard wave formats, such as 11 kHz or 22 kHz PCM. | [`L165`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L165) |
 | `public const int CF_UNICODETEXT` | `13` | Unicode text format. Each line ends with a carriage return/linefeed (CR-LF) combination. A null character
-signals the end of the data. | [`L136`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L136) |
-| `public const int CF_ENHMETAFILE` | `14` | A handle to an enhanced metafile (<c>HENHMETAFILE</c>). | [`L141`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L141) |
+signals the end of the data. | [`L171`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L171) |
+| `public const int CF_ENHMETAFILE` | `14` | A handle to an enhanced metafile (<c>HENHMETAFILE</c>). | [`L176`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L176) |
 | `public const int CF_HDROP` | `15` | A handle to type <c>HDROP</c> that identifies a list of files. An application can retrieve information
-about the files by passing the handle to the <c>DragQueryFile</c> function. | [`L147`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L147) |
+about the files by passing the handle to the <c>DragQueryFile</c> function. | [`L182`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L182) |
 | `public const int CF_LOCALE` | `16` | The data is a handle to the locale identifier associated with text in the clipboard. When you close the
 clipboard, if it contains <c>CF_TEXT</c> data but no <c>CF_LOCALE</c> data, the system automatically sets
 the <c>CF_LOCALE</c> format to the current input language. You can use the <c>CF_LOCALE</c> format to
@@ -218,181 +220,181 @@ Note that the clipboard does not support plain text in multiple character sets. 
 formatted text data type such as RTF instead.
 The system uses the code page associated with <c>CF_LOCALE</c> to implicitly convert from
 <see cref="CF_TEXT"/> to <see cref="CF_UNICODETEXT"/>. Therefore, the correct code page table is used for
-the conversion. | [`L162`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L162) |
+the conversion. | [`L197`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L197) |
 | `public const int CF_DIBV5` | `17` | A memory object containing a <c>BITMAPV5HEADER</c> structure followed by the bitmap color space
-information and the bitmap bits. | [`L168`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L168) |
+information and the bitmap bits. | [`L203`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L203) |
 | `public const int CF_OWNERDISPLAY` | `0x0080` | Owner-display format. The clipboard owner must display and update the clipboard viewer window, and receive
 the <see cref="ClipboardMessages.WM_ASKCBFORMATNAME"/>, <see cref="ClipboardMessages.WM_HSCROLLCLIPBOARD"/>,
 <see cref="ClipboardMessages.WM_PAINTCLIPBOARD"/>, <see cref="ClipboardMessages.WM_SIZECLIPBOARD"/>, and
-<see cref="ClipboardMessages.WM_VSCROLLCLIPBOARD"/> messages. The <c>hMem</c> parameter must be <c>null</c>. | [`L176`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L176) |
+<see cref="ClipboardMessages.WM_VSCROLLCLIPBOARD"/> messages. The <c>hMem</c> parameter must be <c>null</c>. | [`L211`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L211) |
 | `public const int CF_DSPTEXT` | `0x0081` | Text display format associated with a private format. The <c>hMem</c> parameter must be a handle to data
-that can be displayed in text format in lieu of the privately formatted data. | [`L182`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L182) |
+that can be displayed in text format in lieu of the privately formatted data. | [`L217`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L217) |
 | `public const int CF_DSPBITMAP` | `0x0082` | Bitmap display format associated with a private format. The <c>hMem</c> parameter must be a handle to
-data that can be displayed in bitmap format in lieu of the privately formatted data. | [`L188`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L188) |
+data that can be displayed in bitmap format in lieu of the privately formatted data. | [`L223`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L223) |
 | `public const int CF_DSPMETAFILEPICT` | `0x0083` | Metafile-picture display format associated with a private format. The <c>hMem</c> parameter must be a
-handle to data that can be displayed in metafile-picture format in lieu of the privately formatted data. | [`L194`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L194) |
+handle to data that can be displayed in metafile-picture format in lieu of the privately formatted data. | [`L229`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L229) |
 | `public const int CF_DSPENHMETAFILE` | `0x008E` | Enhanced metafile display format associated with a private format. The <c>hMem</c> parameter must be a
-handle to data that can be displayed in enhanced metafile format in lieu of the privately formatted data. | [`L200`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L200) |
+handle to data that can be displayed in enhanced metafile format in lieu of the privately formatted data. | [`L235`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L235) |
 | `public const int CF_GDIOBJFIRST` | `0x0300` | Start of a range of integer values for application-defined GDI object clipboard formats. The end of the
 range is <see cref="CF_GDIOBJLAST"/>. Handles associated with clipboard formats in this range are not
 automatically deleted using the <c>GlobalFree</c> function when the clipboard is emptied. Also, when using
 values in this range, the <c>hMem</c> parameter is not a handle to a GDI object, but is a handle allocated
-by the <c>GlobalAlloc</c> function with the <c>GMEM_MOVEABLE</c> flag. | [`L209`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L209) |
-| `public const int CF_GDIOBJLAST` | `0x03FF` | See <see cref="CF_GDIOBJFIRST"/>. | [`L214`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L214) |
+by the <c>GlobalAlloc</c> function with the <c>GMEM_MOVEABLE</c> flag. | [`L244`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L244) |
+| `public const int CF_GDIOBJLAST` | `0x03FF` | See <see cref="CF_GDIOBJFIRST"/>. | [`L249`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L249) |
 | `public const int CF_PRIVATEFIRST` | `0x0200` | Start of a range of integer values for private clipboard formats. The range ends with
 <see cref="CF_PRIVATELAST"/>. Handles associated with private clipboard formats are not freed
 automatically; the clipboard owner must free such handles, typically in response to the
-<see cref="ClipboardMessages.WM_DESTROYCLIPBOARD"/> message. | [`L222`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L222) |
-| `public const int CF_PRIVATELAST` | `0x02FF` | See <see cref="CF_PRIVATEFIRST"/>. | [`L227`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L227) |
+<see cref="ClipboardMessages.WM_DESTROYCLIPBOARD"/> message. | [`L257`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L257) |
+| `public const int CF_PRIVATELAST` | `0x02FF` | See <see cref="CF_PRIVATEFIRST"/>. | [`L262`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L262) |
 
 ---
 
 # PdfiumViewer.CustomScrollControl
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L16](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L16)
-- **继承/实现**：Control
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L19](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L19)
+- **Inheritance / Implements**: Control
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Custom scroll view base control.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class CustomScrollControl
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public CustomScrollControl()` | 缺少 XML 文档 | [`L98`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L98) |
+| `public CustomScrollControl()` | Initializes a new instance of the <see cref="CustomScrollControl"/> class. | [`L137`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L137) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `protected override CreateParams CreateParams` | 缺少 XML 文档 | [`L52`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L52) |
-| `public override Rectangle DisplayRectangle` | 缺少 XML 文档 | [`L71`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L71) |
-| `[Browsable(false)]         public bool HScroll` | 缺少 XML 文档 | [`L92`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L92) |
-| `[Browsable(false)]         public bool VScroll` | 缺少 XML 文档 | [`L95`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L95) |
+| `protected override CreateParams CreateParams` | Gets or sets the value of CreateParams. | [`L79`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L79) |
+| `public override Rectangle DisplayRectangle` | Gets or sets the value of DisplayRectangle. | [`L101`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L101) |
+| `[Browsable(false)]         public bool HScroll` | Gets or sets the value of HScroll. | [`L125`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L125) |
+| `[Browsable(false)]         public bool VScroll` | Gets or sets the value of VScroll. | [`L131`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L131) |
 
-### 方法
+### Methods
 
 #### `OnScroll`
 ```csharp
 protected virtual void OnScroll(ScrollEventArgs se)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnScroll event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `ScrollEventArgs se`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L26](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L26)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L36](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L36)
 
 #### `OnDisplayRectangleChanged`
 ```csharp
 protected virtual void OnDisplayRectangleChanged(EventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnDisplayRectangleChanged event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `EventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L36](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L36)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L53](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L53)
 
 #### `OnSetCursor`
 ```csharp
 protected virtual void OnSetCursor(SetCursorEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnSetCursor event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `SetCursorEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L45](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L45)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L69](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L69)
 
 #### `SetDisplaySize`
 ```csharp
 protected void SetDisplaySize(Size size)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Sets DisplaySize.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Size size`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L108](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L108)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L151](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L151)
 
 #### `OnLayout`
 ```csharp
 protected override void OnLayout(LayoutEventArgs levent)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnLayout event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `LayoutEventArgs levent`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L179](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L179)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L226](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L226)
 
 #### `OnMouseWheel`
 ```csharp
 protected override void OnMouseWheel(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnMouseWheel event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L186](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L186)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L237](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L237)
 
 #### `OnVisibleChanged`
 ```csharp
 protected override void OnVisibleChanged(EventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnVisibleChanged event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `EventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L230](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L230)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L285](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L285)
 
 #### `SetDisplayRectLocation`
 ```csharp
 public void SetDisplayRectLocation(Point offset)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Sets DisplayRectLocation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Point offset`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L238](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L238)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L297](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L297)
 
 #### `SetDisplayRectLocation`
 ```csharp
 public void SetDisplayRectLocation(Point offset, bool preserveContents)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Sets DisplayRectLocation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Point offset`
   - `bool preserveContents`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L243](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L243)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L307](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L307)
 
 #### `PerformScroll`
 ```csharp
 public void PerformScroll(ScrollAction action, Orientation scrollBar)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Performs the PerformScroll operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `ScrollAction action`
   - `Orientation scrollBar`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L528](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L528)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L597](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L597)
 
 #### `WndProc`
 ```csharp
@@ -402,98 +404,98 @@ public void PerformScroll(ScrollAction action, Orientation scrollBar)
 #endif
         protected override void WndProc(ref System.Windows.Forms.Message m)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Performs the WndProc operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `ref System.Windows.Forms.Message m`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L634](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L634)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L707](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L707)
 
 #### `IsInputKey`
 ```csharp
 protected override bool IsInputKey(Keys keyData)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：Determines whether the specified key is a regular input key or a special key that requires preprocessing.
+- **Returns**: `bool`
+- **XML Summary**: Determines whether the specified key is a regular input key or a special key that requires preprocessing.
 true if the specified key is a regular input key; otherwise, false.
 </returns>
-- **是否扩展方法**：否
-- **参数说明**：
+- **Is Extension Method**: No
+- **Parameters**:
   - `Keys keyData`
-- **源码**：[PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L674](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L674)
+- **Source**: [PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L747](/PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L747)
 
-### 事件
+### Events
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public event ScrollEventHandler Scroll` | 缺少 XML 文档 | [`L24`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L24) |
-| `public event EventHandler DisplayRectangleChanged` | 缺少 XML 文档 | [`L34`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L34) |
-| `public event SetCursorEventHandler SetCursor` | 缺少 XML 文档 | [`L43`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L43) |
+| `public event ScrollEventHandler Scroll` | Raised when Scroll occurs. | [`L30`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L30) |
+| `public event EventHandler DisplayRectangleChanged` | Raised when DisplayRectangleChanged occurs. | [`L47`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L47) |
+| `public event SetCursorEventHandler SetCursor` | Raised when SetCursor occurs. | [`L63`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L63) |
 
 ---
 
 # PdfiumViewer.DeleBoundedCut
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`delegate`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L29](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L29)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `delegate`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L54](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L54)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: DeleBoundedCut delegate.
 
-## 声明
+## Declaration
 
 ```csharp
 public  delegate DeleBoundedCut
 ```
 
-### 方法
+### Methods
 
 #### `DeleBoundedCut`
 ```csharp
 public delegate void DeleBoundedCut(int page, Rectangle rectangle);
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: DeleBoundedCut delegate.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int page`
   - `Rectangle rectangle`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L29](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L29)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L54](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L54)
 
 ---
 
 # PdfiumViewer.DeleBoundedText
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`delegate`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L23](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L23)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `delegate`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L33](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L33)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: DeleBoundedText delegate.
 
-## 声明
+## Declaration
 
 ```csharp
 public  delegate DeleBoundedText
 ```
 
-### 方法
+### Methods
 
 #### `DeleBoundedText`
 ```csharp
 public delegate void DeleBoundedText(int page, int x, int y, int x1, int y1, string txt, bool isEdit);
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: DeleBoundedText delegate.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int page`
   - `int x`
   - `int y`
@@ -501,105 +503,105 @@ public delegate void DeleBoundedText(int page, int x, int y, int x1, int y1, str
   - `int y1`
   - `string txt`
   - `bool isEdit`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L23](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L23)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L33](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L33)
 
 ---
 
 # PdfiumViewer.DelePdfPoint
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`delegate`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L26](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L26)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `delegate`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L43](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L43)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: DelePdfPoint delegate.
 
-## 声明
+## Declaration
 
 ```csharp
 public  delegate DelePdfPoint
 ```
 
-### 方法
+### Methods
 
 #### `DelePdfPoint`
 ```csharp
 public delegate void DelePdfPoint(PdfPagePoint point);
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: DelePdfPoint delegate.
+- **Is Extension Method**: No
+- **Parameters**:
   - `PdfPagePoint point`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L26](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L26)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L43](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L43)
 
 ---
 
 # PdfiumViewer.HitTest
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/HitTest.cs:L3](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/HitTest.cs#L3)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/HitTest.cs:L6](/PdfiumViewer/PdfiumViewer/HitTest.cs#L6)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF view hit-test region enum.
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum HitTest
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `Border = 18` | `18` | 缺少 XML 文档 | [`L5`](PdfiumViewer/PdfiumViewer/HitTest.cs#L5) |
-| `Bottom = 15` | `15` | 缺少 XML 文档 | [`L6`](PdfiumViewer/PdfiumViewer/HitTest.cs#L6) |
-| `BottomLeft = 16` | `16` | 缺少 XML 文档 | [`L7`](PdfiumViewer/PdfiumViewer/HitTest.cs#L7) |
-| `BottomRight = 17` | `17` | 缺少 XML 文档 | [`L8`](PdfiumViewer/PdfiumViewer/HitTest.cs#L8) |
-| `Caption = 2` | `2` | 缺少 XML 文档 | [`L9`](PdfiumViewer/PdfiumViewer/HitTest.cs#L9) |
-| `Client = 1` | `1` | 缺少 XML 文档 | [`L10`](PdfiumViewer/PdfiumViewer/HitTest.cs#L10) |
-| `CloseButton = 20` | `20` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/HitTest.cs#L11) |
-| `Error = -2` | `-2` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/HitTest.cs#L12) |
-| `GrowBox = 4` | `4` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/HitTest.cs#L13) |
-| `HelpButton = 21` | `21` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/HitTest.cs#L14) |
-| `HorizontalScroll = 6` | `6` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/HitTest.cs#L15) |
-| `Left = 10` | `10` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/HitTest.cs#L16) |
-| `MaximizeButton = 9` | `9` | 缺少 XML 文档 | [`L17`](PdfiumViewer/PdfiumViewer/HitTest.cs#L17) |
-| `Menu = 5` | `5` | 缺少 XML 文档 | [`L18`](PdfiumViewer/PdfiumViewer/HitTest.cs#L18) |
-| `MinimizeButton = 8` | `8` | 缺少 XML 文档 | [`L19`](PdfiumViewer/PdfiumViewer/HitTest.cs#L19) |
-| `Nowhere = 0` | `0` | 缺少 XML 文档 | [`L20`](PdfiumViewer/PdfiumViewer/HitTest.cs#L20) |
-| `Object = 19` | `19` | 缺少 XML 文档 | [`L21`](PdfiumViewer/PdfiumViewer/HitTest.cs#L21) |
-| `Right = 11` | `11` | 缺少 XML 文档 | [`L22`](PdfiumViewer/PdfiumViewer/HitTest.cs#L22) |
-| `SystemMenu = 3` | `3` | 缺少 XML 文档 | [`L23`](PdfiumViewer/PdfiumViewer/HitTest.cs#L23) |
-| `Top = 12` | `12` | 缺少 XML 文档 | [`L24`](PdfiumViewer/PdfiumViewer/HitTest.cs#L24) |
-| `TopLeft = 13` | `13` | 缺少 XML 文档 | [`L25`](PdfiumViewer/PdfiumViewer/HitTest.cs#L25) |
-| `TopRight = 14` | `14` | 缺少 XML 文档 | [`L26`](PdfiumViewer/PdfiumViewer/HitTest.cs#L26) |
-| `Transparent = -1` | `-1` | 缺少 XML 文档 | [`L27`](PdfiumViewer/PdfiumViewer/HitTest.cs#L27) |
-| `VerticalScroll = 7` | `7` | 缺少 XML 文档 | [`L28`](PdfiumViewer/PdfiumViewer/HitTest.cs#L28) |
+| `Border = 18` | `18` | Border option. | [`L11`](PdfiumViewer/PdfiumViewer/HitTest.cs#L11) |
+| `Bottom = 15` | `15` | Bottom option. | [`L15`](PdfiumViewer/PdfiumViewer/HitTest.cs#L15) |
+| `BottomLeft = 16` | `16` | BottomLeft option. | [`L19`](PdfiumViewer/PdfiumViewer/HitTest.cs#L19) |
+| `BottomRight = 17` | `17` | BottomRight option. | [`L23`](PdfiumViewer/PdfiumViewer/HitTest.cs#L23) |
+| `Caption = 2` | `2` | Caption option. | [`L27`](PdfiumViewer/PdfiumViewer/HitTest.cs#L27) |
+| `Client = 1` | `1` | Client option. | [`L31`](PdfiumViewer/PdfiumViewer/HitTest.cs#L31) |
+| `CloseButton = 20` | `20` | CloseButton option. | [`L35`](PdfiumViewer/PdfiumViewer/HitTest.cs#L35) |
+| `Error = -2` | `-2` | Error option. | [`L39`](PdfiumViewer/PdfiumViewer/HitTest.cs#L39) |
+| `GrowBox = 4` | `4` | GrowBox option. | [`L43`](PdfiumViewer/PdfiumViewer/HitTest.cs#L43) |
+| `HelpButton = 21` | `21` | HelpButton option. | [`L47`](PdfiumViewer/PdfiumViewer/HitTest.cs#L47) |
+| `HorizontalScroll = 6` | `6` | HorizontalScroll option. | [`L51`](PdfiumViewer/PdfiumViewer/HitTest.cs#L51) |
+| `Left = 10` | `10` | Left option. | [`L55`](PdfiumViewer/PdfiumViewer/HitTest.cs#L55) |
+| `MaximizeButton = 9` | `9` | MaximizeButton option. | [`L59`](PdfiumViewer/PdfiumViewer/HitTest.cs#L59) |
+| `Menu = 5` | `5` | Menu option. | [`L63`](PdfiumViewer/PdfiumViewer/HitTest.cs#L63) |
+| `MinimizeButton = 8` | `8` | MinimizeButton option. | [`L67`](PdfiumViewer/PdfiumViewer/HitTest.cs#L67) |
+| `Nowhere = 0` | `0` | Nowhere option. | [`L71`](PdfiumViewer/PdfiumViewer/HitTest.cs#L71) |
+| `Object = 19` | `19` | Object option. | [`L75`](PdfiumViewer/PdfiumViewer/HitTest.cs#L75) |
+| `Right = 11` | `11` | Right option. | [`L79`](PdfiumViewer/PdfiumViewer/HitTest.cs#L79) |
+| `SystemMenu = 3` | `3` | SystemMenu option. | [`L83`](PdfiumViewer/PdfiumViewer/HitTest.cs#L83) |
+| `Top = 12` | `12` | Top option. | [`L87`](PdfiumViewer/PdfiumViewer/HitTest.cs#L87) |
+| `TopLeft = 13` | `13` | TopLeft option. | [`L91`](PdfiumViewer/PdfiumViewer/HitTest.cs#L91) |
+| `TopRight = 14` | `14` | TopRight option. | [`L95`](PdfiumViewer/PdfiumViewer/HitTest.cs#L95) |
+| `Transparent = -1` | `-1` | Transparent option. | [`L99`](PdfiumViewer/PdfiumViewer/HitTest.cs#L99) |
+| `VerticalScroll = 7` | `7` | VerticalScroll option. | [`L103`](PdfiumViewer/PdfiumViewer/HitTest.cs#L103) |
 
 ---
 
 # PdfiumViewer.IPdfMarker
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`interface`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/IPdfMarker.cs:L11](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/IPdfMarker.cs#L11)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Represents a marker on a PDF page.
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `interface`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/IPdfMarker.cs:L11](/PdfiumViewer/PdfiumViewer/IPdfMarker.cs#L11)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Represents a marker on a PDF page.
 
-## 声明
+## Declaration
 
 ```csharp
 public  interface IPdfMarker
@@ -609,697 +611,697 @@ public  interface IPdfMarker
 
 # PdfiumViewer.LinkClickEventArgs
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs:L8](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L8)
-- **继承/实现**：HandledEventArgs
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs:L11](/PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L11)
+- **Inheritance / Implements**: HandledEventArgs
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF hyperlink click event arguments.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class LinkClickEventArgs
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public LinkClickEventArgs(IPdfPageLink link)` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L15) |
+| `public LinkClickEventArgs(IPdfPageLink link)` | Initializes a new instance of the <see cref="LinkClickEventArgs"/> class. | [`L22`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L22) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public IPdfPageLink Link` | Gets the link that was clicked. | [`L13`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L13) |
+| `public IPdfPageLink Link` | Gets the link that was clicked. | [`L16`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L16) |
 
 ---
 
 # PdfiumViewer.LinkClickEventHandler
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`delegate`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs:L21](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L21)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `delegate`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs:L33](/PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L33)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF hyperlink click event handler delegate.
 
-## 声明
+## Declaration
 
 ```csharp
 public  delegate LinkClickEventHandler
 ```
 
-### 方法
+### Methods
 
 #### `LinkClickEventHandler`
 ```csharp
 public delegate void LinkClickEventHandler(object sender, LinkClickEventArgs e);
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: PDF hyperlink click event handler delegate.
+- **Is Extension Method**: No
+- **Parameters**:
   - `object sender`
   - `LinkClickEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs:L21](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L21)
+- **Source**: [PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs:L33](/PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L33)
 
 ---
 
 # PdfiumViewer.MouseWheelMode
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/MouseWheelMode.cs:L9](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L9)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/MouseWheelMode.cs:L12](/PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L12)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Mouse wheel operation mode enum.
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum MouseWheelMode
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `PanAndZoom = 0` | `0` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L11) |
-| `Pan = 1` | `1` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L12) |
-| `Zoom = 2` | `2` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L13) |
+| `PanAndZoom = 0` | `0` | PanAndZoom option. | [`L17`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L17) |
+| `Pan = 1` | `1` | Pan/drag mode. | [`L21`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L21) |
+| `Zoom = 2` | `2` | Custom zoom ratio. | [`L25`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L25) |
 
 ---
 
 # PdfiumViewer.PanningZoomingScrollControl
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L12](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L12)
-- **继承/实现**：CustomScrollControl
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L15](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L15)
+- **Inheritance / Implements**: CustomScrollControl
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Scroll view control that supports panning and zooming.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PanningZoomingScrollControl
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `protected PanningZoomingScrollControl()` | 缺少 XML 文档 | [`L91`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L91) |
+| `protected PanningZoomingScrollControl()` | Initializes a new instance of the <see cref="PanningZoomingScrollControl"/> class. | [`L121`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L121) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `[Browsable(false)]         [DefaultValue(1.0)]         public double Zoom` | Gets or sets the current zoom level. | [`L66`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L66) |
-| `[DefaultValue(DefaultZoomFactor)]         public double ZoomFactor` | 缺少 XML 文档 | [`L88`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L88) |
-| `[DefaultValue(DefaultZoomMin)]         public double ZoomMin` | 缺少 XML 文档 | [`L98`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L98) |
-| `[DefaultValue(DefaultZoomMax)]         public double ZoomMax` | 缺少 XML 文档 | [`L109`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L109) |
-| `[DefaultValue(MouseWheelMode.PanAndZoom)]         public MouseWheelMode MouseWheelMode` | 缺少 XML 文档 | [`L136`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L136) |
+| `[Browsable(false)]         [DefaultValue(1.0)]         public double Zoom` | Gets or sets the current zoom level. | [`L85`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L85) |
+| `[DefaultValue(DefaultZoomFactor)]         public double ZoomFactor` | Gets or sets the value of ZoomFactor. | [`L115`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L115) |
+| `[DefaultValue(DefaultZoomMin)]         public double ZoomMin` | Gets or sets the value of ZoomMin. | [`L131`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L131) |
+| `[DefaultValue(DefaultZoomMax)]         public double ZoomMax` | Gets or sets the value of ZoomMax. | [`L145`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L145) |
+| `[DefaultValue(MouseWheelMode.PanAndZoom)]         public MouseWheelMode MouseWheelMode` | Gets or sets the value of MouseWheelMode. | [`L175`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L175) |
 
-### 方法
+### Methods
 
 #### `OnZoomChanged`
 ```csharp
 protected virtual void OnZoomChanged(EventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnZoomChanged event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `EventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L55](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L55)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L74](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L74)
 
 #### `SetZoom`
 ```csharp
 protected virtual void SetZoom(double value, Point? focus)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Sets Zoom.
+- **Is Extension Method**: No
+- **Parameters**:
   - `double value`
   - `Point? focus`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L79](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L79)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L103](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L103)
 
 #### `ZoomIn`
 ```csharp
 public void ZoomIn()
 ```
-- **返回值**：`void`
-- **XML 摘要**：Zooms the PDF document in one step.
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L123](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L123)
+- **Returns**: `void`
+- **XML Summary**: Zooms the PDF document in one step.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L159](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L159)
 
 #### `ZoomOut`
 ```csharp
 public void ZoomOut()
 ```
-- **返回值**：`void`
-- **XML 摘要**：Zooms the PDF document out one step.
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L131](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L131)
+- **Returns**: `void`
+- **XML Summary**: Zooms the PDF document out one step.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L167](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L167)
 
 #### `OnMouseWheel`
 ```csharp
 protected override void OnMouseWheel(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Raises the <see cref="E:System.Windows.Forms.Control.MouseWheel"/> event.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the <see cref="E:System.Windows.Forms.Control.MouseWheel"/> event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L143](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L143)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L182](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L182)
 
 #### `GetDocumentBounds`
 ```csharp
 protected virtual Rectangle GetDocumentBounds()
 ```
-- **返回值**：`Rectangle`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L181](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L181)
+- **Returns**: `Rectangle`
+- **XML Summary**: Gets DocumentBounds.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L224](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L224)
 
 #### `IsInputKey`
 ```csharp
 protected override bool IsInputKey(Keys keyData)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：Determines whether the specified key is a regular input key or a special key that requires preprocessing.
+- **Returns**: `bool`
+- **XML Summary**: Determines whether the specified key is a regular input key or a special key that requires preprocessing.
 true if the specified key is a regular input key; otherwise, false.
 </returns>
-- **是否扩展方法**：否
-- **参数说明**：
+- **Is Extension Method**: No
+- **Parameters**:
   - `Keys keyData`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L193](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L193)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L236](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L236)
 
 #### `OnSetCursor`
 ```csharp
 protected override void OnSetCursor(SetCursorEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnSetCursor event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `SetCursorEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L246](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L246)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L293](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L293)
 
 #### `OnLayout`
 ```csharp
 protected override void OnLayout(LayoutEventArgs levent)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnLayout event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `LayoutEventArgs levent`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L254](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L254)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L305](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L305)
 
 #### `OnMouseDown`
 ```csharp
 protected override void OnMouseDown(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnMouseDown event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L261](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L261)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L316](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L316)
 
 #### `OnMouseMove`
 ```csharp
 protected override void OnMouseMove(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnMouseMove event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L273](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L273)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L332](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L332)
 
 #### `OnMouseUp`
 ```csharp
 protected override void OnMouseUp(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnMouseUp event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L285](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L285)
+- **Source**: [PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L348](/PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L348)
 
-### 事件
+### Events
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public event EventHandler ZoomChanged` | 缺少 XML 文档 | [`L37`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L37) |
+| `public event EventHandler ZoomChanged` | Raised when ZoomChanged occurs. | [`L52`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L52) |
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `public const double DefaultZoomMin` | `0.1` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L14) |
-| `public const double DefaultZoomMax` | `5` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L15) |
-| `public const double DefaultZoomFactor` | `1.2` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L16) |
+| `public const double DefaultZoomMin` | `0.1` | Gets or sets the value of DefaultZoomMin. | [`L20`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L20) |
+| `public const double DefaultZoomMax` | `5` | Gets or sets the value of DefaultZoomMax. | [`L24`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L24) |
+| `public const double DefaultZoomFactor` | `1.2` | Gets or sets the value of DefaultZoomFactor. | [`L28`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L28) |
 | `public  bool PanningEnabled` | `true` | If true, cursor will be a hand and the mouse can be used to pan
 within the document.  If false, cursor will be an arrow and
-mouse operations can be defined by consumers of the control. | [`L44`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L44) |
+mouse operations can be defined by consumers of the control. | [`L59`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L59) |
 
 ---
 
 # PdfiumViewer.PasswordForm
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PasswordForm.cs:L11](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PasswordForm.cs#L11)
-- **继承/实现**：Form
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PasswordForm.cs:L14](/PdfiumViewer/PdfiumViewer/PasswordForm.cs#L14)
+- **Inheritance / Implements**: Form
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF password input dialog form.
 
-## 声明
+## Declaration
 
 ```csharp
 public partial class PasswordForm
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public PasswordForm()` | 缺少 XML 文档 | [`L18`](PdfiumViewer/PdfiumViewer/PasswordForm.cs#L18) |
+| `public PasswordForm()` | Initializes a new instance of the <see cref="PasswordForm"/> class. | [`L27`](PdfiumViewer/PdfiumViewer/PasswordForm.cs#L27) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public string Password` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/PasswordForm.cs#L13) |
+| `public string Password` | Gets or sets the value of Password. | [`L19`](PdfiumViewer/PdfiumViewer/PasswordForm.cs#L19) |
 
 ---
 
 # PdfiumViewer.PdfDocumentGdi
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L13](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L13)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Provides functionality to render a PDF document.
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L13](/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L13)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Provides functionality to render a PDF document.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfDocumentGdi
 ```
 
-### 方法
+### Methods
 
 #### `Load`
 ```csharp
 public static IPdfDocument Load(IWin32Window owner, string path, string password = null)
 ```
-- **返回值**：`IPdfDocument`
-- **XML 摘要**：Initializes a new instance of the PdfDocument class with the provided path.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `IPdfDocument`
+- **XML Summary**: Initializes a new instance of the PdfDocument class with the provided path.
+- **Is Extension Method**: No
+- **Parameters**:
   - `IWin32Window owner`
   - `string path`
   - `string password = null`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L23](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L23)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L23](/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L23)
 
 #### `Load`
 ```csharp
 public static IPdfDocument Load(IWin32Window owner, byte[] buffer, int size = -1, string password = null)
 ```
-- **返回值**：`IPdfDocument`
-- **XML 摘要**：Initializes a new instance of the PdfDocument class with the provided buffer.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `IPdfDocument`
+- **XML Summary**: Initializes a new instance of the PdfDocument class with the provided buffer.
+- **Is Extension Method**: No
+- **Parameters**:
   - `IWin32Window owner`
   - `byte[] buffer`
   - `int size = -1`
   - `string password = null`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L64](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L64)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L64](/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L64)
 
 #### `Load`
 ```csharp
 public static IPdfDocument Load(IWin32Window owner, Stream stream, string password = null)
 ```
-- **返回值**：`IPdfDocument`
-- **XML 摘要**：Initializes a new instance of the PdfDocument class with the provided Stream.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `IPdfDocument`
+- **XML Summary**: Initializes a new instance of the PdfDocument class with the provided Stream.
+- **Is Extension Method**: No
+- **Parameters**:
   - `IWin32Window owner`
   - `Stream stream`
   - `string password = null`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L112](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L112)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs:L112](/PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L112)
 
 ---
 
 # PdfiumViewer.PdfMarker
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarker.cs:L12](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarker.cs#L12)
-- **继承/实现**：IPdfMarker
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarker.cs:L15](/PdfiumViewer/PdfiumViewer/PdfMarker.cs#L15)
+- **Inheritance / Implements**: IPdfMarker
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF view marker base class.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfMarker
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public PdfMarker(int page, RectangleF bounds, Color color)             : this(page, bounds, color, Color.Transparent, 0)` | 缺少 XML 文档 | [`L20`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L20) |
-| `public PdfMarker(int page, RectangleF bounds, Color color, Color borderColor, float borderWidth)` | 缺少 XML 文档 | [`L25`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L25) |
+| `public PdfMarker(int page, RectangleF bounds, Color color)             : this(page, bounds, color, Color.Transparent, 0)` | Initializes a new instance of the <see cref="PdfMarker"/> class. | [`L44`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L44) |
+| `public PdfMarker(int page, RectangleF bounds, Color color, Color borderColor, float borderWidth)` | Initializes a new instance of the <see cref="PdfMarker"/> class. | [`L57`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L57) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public int Page` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L14) |
-| `public RectangleF Bounds` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L15) |
-| `public Color Color` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L16) |
-| `public Color BorderColor` | 缺少 XML 文档 | [`L17`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L17) |
-| `public float BorderWidth` | 缺少 XML 文档 | [`L18`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L18) |
+| `public int Page` | Gets or sets the currently displayed page index (zero-based). | [`L20`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L20) |
+| `public RectangleF Bounds` | Gets or sets the geometric bounding rectangle. | [`L24`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L24) |
+| `public Color Color` | Gets or sets the value of Color. | [`L28`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L28) |
+| `public Color BorderColor` | Gets or sets the value of BorderColor. | [`L32`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L32) |
+| `public float BorderWidth` | Gets or sets the value of BorderWidth. | [`L36`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L36) |
 
-### 方法
+### Methods
 
 #### `Draw`
 ```csharp
 public void Draw(PdfRenderer renderer, Graphics graphics)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Performs the Draw operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `PdfRenderer renderer`
   - `Graphics graphics`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarker.cs:L34](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarker.cs#L34)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarker.cs:L71](/PdfiumViewer/PdfiumViewer/PdfMarker.cs#L71)
 
 ---
 
 # PdfiumViewer.PdfMarkerCollection
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L10](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L10)
-- **继承/实现**：Collection<IPdfMarker>
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L13](/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L13)
+- **Inheritance / Implements**: Collection<IPdfMarker>
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF view marker collection.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfMarkerCollection
 ```
 
-### 方法
+### Methods
 
 #### `ClearItems`
 ```csharp
 protected override void ClearItems()
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L14](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L14)
+- **Returns**: `void`
+- **XML Summary**: Clears Items.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L23](/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L23)
 
 #### `InsertItem`
 ```csharp
 protected override void InsertItem(int index, IPdfMarker item)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Performs the InsertItem operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int index`
   - `IPdfMarker item`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L21](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L21)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L35](/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L35)
 
 #### `RemoveItem`
 ```csharp
 protected override void RemoveItem(int index)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Removes Item.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int index`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L28](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L28)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L46](/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L46)
 
 #### `SetItem`
 ```csharp
 protected override void SetItem(int index, IPdfMarker item)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Sets Item.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int index`
   - `IPdfMarker item`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L35](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L35)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L58](/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L58)
 
 #### `OnCollectionChanged`
 ```csharp
 protected virtual void OnCollectionChanged(EventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnCollectionChanged event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `EventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L42](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L42)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs:L69](/PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L69)
 
-### 事件
+### Events
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public event EventHandler CollectionChanged` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L12) |
+| `public event EventHandler CollectionChanged` | Raised when CollectionChanged occurs. | [`L18`](PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L18) |
 
 ---
 
 # PdfiumViewer.PdfOperate
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfOperate.cs:L8](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfOperate.cs#L8)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfOperate.cs:L11](/PdfiumViewer/PdfiumViewer/PdfOperate.cs#L11)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF rendering and operation interaction callback delegate.
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum PdfOperate
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `None = 0` | `0` | 缺少 XML 文档 | [`L10`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L10) |
-| `Matching = 1` | `1` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L11) |
-| `Shear = 2` | `2` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L12) |
-| `Copy = 3` | `3` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L13) |
-| `Edit = 4` | `4` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L14) |
+| `None = 0` | `0` | None / default state. | [`L16`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L16) |
+| `Matching = 1` | `1` | Matching option. | [`L20`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L20) |
+| `Shear = 2` | `2` | Shear option. | [`L24`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L24) |
+| `Copy = 3` | `3` | Copy option. | [`L28`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L28) |
+| `Edit = 4` | `4` | Edit option. | [`L32`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L32) |
 
 ---
 
 # PdfiumViewer.PdfRenderer
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L21](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L21)
-- **继承/实现**：PanningZoomingScrollControl
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Control to render PDF documents.
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L21](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L21)
+- **Inheritance / Implements**: PanningZoomingScrollControl
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Control to render PDF documents.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfRenderer
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public PdfRenderer()` | Initializes a new instance of the PdfRenderer class. | [`L777`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L777) |
+| `public PdfRenderer()` | Initializes a new instance of the PdfRenderer class. | [`L823`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L823) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
 | `public string TextEditFontPath` | The full TrueType font path used to generate a new subset of fonts when editing text.
 After setting, modifying the text will generate a new subset with "all edited text",
 And replace the text object that may be missing words in the original PDF with a new font object.
-At present, the subset only supports independent TTF (glyf/loca), not ttc/cff/cff2. | [`L90`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L90) |
+At present, the subset only supports independent TTF (glyf/loca), not ttc/cff/cff2. | [`L133`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L133) |
 | `public bool ReuseEmbeddedTextEditFonts` | Whether to allow reusing other fonts already embedded in the PDF that can cover the edited text.
-A font with the same name as the original text object is preferred; note that other fonts may still change the glyph appearance. | [`L107`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L107) |
-| `public IPdfDocument Document` | The associated PDF document. | [`L112`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L112) |
-| `public PdfOperate PdfOperate` | 缺少 XML 文档 | [`L114`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L114) |
-| `public bool IsEditMinimum` | more FPDF_PAGEOBJ_PATH will be effect select,so default edit text and image | [`L567`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L567) |
+A font with the same name as the original text object is preferred; note that other fonts may still change the glyph appearance. | [`L150`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L150) |
+| `public IPdfDocument Document` | The associated PDF document. | [`L155`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L155) |
+| `public PdfOperate PdfOperate` | Gets or sets the value of PdfOperate. | [`L160`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L160) |
+| `public bool IsEditMinimum` | more FPDF_PAGEOBJ_PATH will be effect select,so default edit text and image | [`L613`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L613) |
 | `[DefaultValue(true)]         public new bool TabStop` | Gets or sets a value indicating whether the user can give the focus to this control using the TAB key.
 true if the user can give the focus to the control using the TAB key; otherwise, false. The default is true.Note:This property will always return true for an instance of the <see cref="T:System.Windows.Forms.Form"/> class.
 </returns>
-<filterpriority>1</filterpriority><PermissionSet><IPermission class="System.Security.Permissions.EnvironmentPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Unrestricted="true"/><IPermission class="System.Security.Permissions.FileIOPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Unrestricted="true"/><IPermission class="System.Security.Permissions.SecurityPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Flags="UnmanagedCode, ControlEvidence"/><IPermission class="System.Diagnostics.PerformanceCounterPermission, System, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Unrestricted="true"/></PermissionSet> | [`L578`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L578) |
-| `public int Page` | Gets or sets the currently focused page. | [`L588`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L588) |
-| `public WinFormsPdfViewerZoomMode ZoomMode` | Gets or sets the way the document should be zoomed initially. | [`L689`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L689) |
-| `public DotPdfium.Models.PdfRotation Rotation` | Gets or sets the current rotation of the PDF document. | [`L702`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L702) |
-| `public bool IsTextSelected` | Indicates whether the user currently has text selected | [`L720`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L720) |
-| `public string SelectedText` | Gets the currently selected text | [`L738`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L738) |
-| `public PdfMarkerCollection Markers` | Gets a collection with all markers. | [`L772`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L772) |
+<filterpriority>1</filterpriority><PermissionSet><IPermission class="System.Security.Permissions.EnvironmentPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Unrestricted="true"/><IPermission class="System.Security.Permissions.FileIOPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Unrestricted="true"/><IPermission class="System.Security.Permissions.SecurityPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Flags="UnmanagedCode, ControlEvidence"/><IPermission class="System.Diagnostics.PerformanceCounterPermission, System, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Unrestricted="true"/></PermissionSet> | [`L624`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L624) |
+| `public int Page` | Gets or sets the currently focused page. | [`L634`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L634) |
+| `public WinFormsPdfViewerZoomMode ZoomMode` | Gets or sets the way the document should be zoomed initially. | [`L735`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L735) |
+| `public DotPdfium.Models.PdfRotation Rotation` | Gets or sets the current rotation of the PDF document. | [`L748`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L748) |
+| `public bool IsTextSelected` | Indicates whether the user currently has text selected | [`L766`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L766) |
+| `public string SelectedText` | Gets the currently selected text | [`L784`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L784) |
+| `public PdfMarkerCollection Markers` | Gets a collection with all markers. | [`L818`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L818) |
 
-### 方法
+### Methods
 
 #### `PrepareForSave`
 ```csharp
 public void PrepareForSave()
 ```
-- **返回值**：`void`
-- **XML 摘要**：Commit an active text edit before saving the document.
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L319](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L319)
+- **Returns**: `void`
+- **XML Summary**: Commit an active text edit before saving the document.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L365](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L365)
 
 #### `GetOuterBounds`
 ```csharp
 public Rectangle GetOuterBounds(int page)
 ```
-- **返回值**：`Rectangle`
-- **XML 摘要**：Get the outer bounds of the page.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Rectangle`
+- **XML Summary**: Get the outer bounds of the page.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int page`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L635](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L635)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L681](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L681)
 
 #### `GetBoundsOffset`
 ```csharp
 public Rectangle GetBoundsOffset(int page)
 ```
-- **返回值**：`Rectangle`
-- **XML 摘要**：Get the  BoundsOffset of the page.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Rectangle`
+- **XML Summary**: Get the  BoundsOffset of the page.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int page`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L648](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L648)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L694](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L694)
 
 #### `GetBounds`
 ```csharp
 public Rectangle GetBounds(int page)
 ```
-- **返回值**：`Rectangle`
-- **XML 摘要**：Get the  Bounds of the page.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Rectangle`
+- **XML Summary**: Get the  Bounds of the page.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int page`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L664](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L664)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L710](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L710)
 
 #### `GetImage`
 ```csharp
 public System.Drawing.Image GetImage(int page)
 ```
-- **返回值**：`System.Drawing.Image`
-- **XML 摘要**：Get the image of the page.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `System.Drawing.Image`
+- **XML Summary**: Get the image of the page.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int page`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L678](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L678)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L724](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L724)
 
 #### `PointToPdf`
 ```csharp
 public PdfPagePoint PointToPdf(Point location)
 ```
-- **返回值**：`PdfPagePoint`
-- **XML 摘要**：Converts client coordinates to PDF coordinates.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `PdfPagePoint`
+- **XML Summary**: Converts client coordinates to PDF coordinates.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Point location`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L799](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L799)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L845](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L845)
 
 #### `PointToLogicalPdf`
 ```csharp
 public PdfPagePoint PointToLogicalPdf(Point location)
 ```
-- **返回值**：`PdfPagePoint`
-- **XML 摘要**：Converts client coordinates to PDF user space coordinates.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `PdfPagePoint`
+- **XML Summary**: Converts client coordinates to PDF user space coordinates.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Point location`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L841](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L841)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L887](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L887)
 
 #### `PointFromPdf`
 ```csharp
 public Point PointFromPdf(PdfPagePoint point)
 ```
-- **返回值**：`Point`
-- **XML 摘要**：Converts a PDF point to a client point.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Point`
+- **XML Summary**: Converts a PDF point to a client point.
+- **Is Extension Method**: No
+- **Parameters**:
   - `PdfPagePoint point`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L851](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L851)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L897](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L897)
 
 #### `BoundsToPdf`
 ```csharp
 public PdfPageRectangle BoundsToPdf(Rectangle bounds)
 ```
-- **返回值**：`PdfPageRectangle`
-- **XML 摘要**：Converts client bounds to PDF bounds.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `PdfPageRectangle`
+- **XML Summary**: Converts client bounds to PDF bounds.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Rectangle bounds`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L876](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L876)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L922](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L922)
 
 #### `BoundsToLogicalPdf`
 ```csharp
 public PdfPageRectangle BoundsToLogicalPdf(Rectangle bounds)
 ```
-- **返回值**：`PdfPageRectangle`
-- **XML 摘要**：Converts client bounds to normalized PDF user space bounds.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `PdfPageRectangle`
+- **XML Summary**: Converts client bounds to normalized PDF user space bounds.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Rectangle bounds`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L894](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L894)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L940](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L940)
 
 #### `RenderLogicalBounds`
 ```csharp
@@ -1313,10 +1315,10 @@ public Image RenderLogicalBounds(
             DotPdfium.Models.PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：Renders PDF user space bounds without exposing render clip coordinate conversion to callers.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders PDF user space bounds without exposing render clip coordinate conversion to callers.
+- **Is Extension Method**: No
+- **Parameters**:
   - `int page`
   - `RectangleF bounds`
   - `int width`
@@ -1324,286 +1326,286 @@ public Image RenderLogicalBounds(
   - `int dpiX`
   - `int dpiY`
   - `DotPdfium.Models.PdfRenderFlags flags`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L931](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L931)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L977](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L977)
 
 #### `BoundsFromPdf`
 ```csharp
 public Rectangle BoundsFromPdf(PdfPageRectangle bounds)
 ```
-- **返回值**：`Rectangle`
-- **XML 摘要**：Converts PDF bounds to client bounds.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Rectangle`
+- **XML Summary**: Converts PDF bounds to client bounds.
+- **Is Extension Method**: No
+- **Parameters**:
   - `PdfPageRectangle bounds`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L957](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L957)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1003](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1003)
 
 #### `OnLayout`
 ```csharp
 protected override void OnLayout(LayoutEventArgs levent)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Raises the <see cref="E:System.Windows.Forms.Control.Layout"/> event.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the <see cref="E:System.Windows.Forms.Control.Layout"/> event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `LayoutEventArgs levent`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1022](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1022)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1068](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1068)
 
 #### `OnZoomChanged`
 ```csharp
 protected override void OnZoomChanged(EventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Called when the zoom level changes.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Called when the zoom level changes.
+- **Is Extension Method**: No
+- **Parameters**:
   - `EventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1033](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1033)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1079](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1079)
 
 #### `OnKeyDown`
 ```csharp
 protected override void OnKeyDown(KeyEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnKeyDown event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `KeyEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1042](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1042)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1092](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1092)
 
 #### `DeSelectAll`
 ```csharp
 public void DeSelectAll()
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1071](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1071)
+- **Returns**: `void`
+- **XML Summary**: Cancels the current text selection.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1124](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1124)
 
 #### `SelectAll`
 ```csharp
 public void SelectAll()
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1079](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1079)
+- **Returns**: `void`
+- **XML Summary**: Selects all text or content.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1135](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1135)
 
 #### `CopySelection`
 ```csharp
 public void CopySelection()
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1094](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1094)
+- **Returns**: `void`
+- **XML Summary**: Copies the currently selected text to the clipboard.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1153](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1153)
 
 #### `RemoveObject`
 ```csharp
 public void RemoveObject()
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1104](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1104)
+- **Returns**: `void`
+- **XML Summary**: Removes Object.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1166](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1166)
 
 #### `Load`
 ```csharp
 public void Load(IPdfDocument document)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Load a <see cref="IPdfDocument"/> into the control.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Load a <see cref="IPdfDocument"/> into the control.
+- **Is Extension Method**: No
+- **Parameters**:
   - `IPdfDocument document`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1134](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1134)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1196](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1196)
 
 #### `OnPaint`
 ```csharp
 protected override void OnPaint(PaintEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Raises the <see cref="E:System.Windows.Forms.Control.Paint"/> event.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the <see cref="E:System.Windows.Forms.Control.Paint"/> event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `PaintEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1342](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1342)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1404](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1404)
 
 #### `GetDocumentBounds`
 ```csharp
 protected override Rectangle GetDocumentBounds()
 ```
-- **返回值**：`Rectangle`
-- **XML 摘要**：Gets the document bounds.
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1466](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1466)
+- **Returns**: `Rectangle`
+- **XML Summary**: Gets the document bounds.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1528](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1528)
 
 #### `OnSetCursor`
 ```csharp
 protected override void OnSetCursor(SetCursorEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Called whent he cursor changes.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Called whent he cursor changes.
+- **Is Extension Method**: No
+- **Parameters**:
   - `SetCursorEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1506](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1506)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1568](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1568)
 
 #### `OnMouseDown`
 ```csharp
 protected override void OnMouseDown(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the <see cref="E:System.Windows.Forms.Control.MouseDown" /> event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1596](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1596)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1658](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1658)
 
 #### `OnMouseUp`
 ```csharp
 protected override void OnMouseUp(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the <see cref="E:System.Windows.Forms.Control.MouseUp" /> event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1627](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1627)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1689](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1689)
 
 #### `OnMouseMove`
 ```csharp
 protected override void OnMouseMove(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnMouseMove event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1652](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1652)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1718](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1718)
 
 #### `OnMouseDoubleClick`
 ```csharp
 protected override void OnMouseDoubleClick(MouseEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Raises the OnMouseDoubleClick event.
+- **Is Extension Method**: No
+- **Parameters**:
   - `MouseEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1677](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1677)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L1747](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L1747)
 
 #### `OnLinkClick`
 ```csharp
 protected virtual void OnLinkClick(LinkClickEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Called when a link is clicked.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Called when a link is clicked.
+- **Is Extension Method**: No
+- **Parameters**:
   - `LinkClickEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2618](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2618)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2688](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2688)
 
 #### `RotateLeft`
 ```csharp
 public void RotateLeft()
 ```
-- **返回值**：`void`
-- **XML 摘要**：Rotate the PDF document left.
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2628](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2628)
+- **Returns**: `void`
+- **XML Summary**: Rotate the PDF document left.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2698](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2698)
 
 #### `RotateRight`
 ```csharp
 public void RotateRight()
 ```
-- **返回值**：`void`
-- **XML 摘要**：Rotate the PDF document right.
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2636](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2636)
+- **Returns**: `void`
+- **XML Summary**: Rotate the PDF document right.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2706](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2706)
 
 #### `SetZoom`
 ```csharp
 protected override void SetZoom(double zoom, Point? focus)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Called when the zoom level changes.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Called when the zoom level changes.
+- **Is Extension Method**: No
+- **Parameters**:
   - `double zoom`
   - `Point? focus`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2671](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2671)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2741](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2741)
 
 #### `ScrollIntoView`
 ```csharp
 public void ScrollIntoView(PdfPageRectangle bounds)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Scroll the PDF bounds into view.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Scroll the PDF bounds into view.
+- **Is Extension Method**: No
+- **Parameters**:
   - `PdfPageRectangle bounds`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2856](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2856)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2926](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2926)
 
 #### `ScrollIntoView`
 ```csharp
 public void ScrollIntoView(Rectangle rectangle)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Scroll the client rectangle into view.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Scroll the client rectangle into view.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Rectangle rectangle`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2865](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2865)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2935](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2935)
 
 #### `Dispose`
 ```csharp
 protected override void Dispose(bool disposing)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Releases the unmanaged resources used by the <see cref="T:System.Windows.Forms.Control"/> and its child controls and optionally releases the managed resources.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Releases the unmanaged resources used by the <see cref="T:System.Windows.Forms.Control"/> and its child controls and optionally releases the managed resources.
+- **Is Extension Method**: No
+- **Parameters**:
   - `bool disposing`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L2938](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2938)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L3008](/PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L3008)
 
-### 事件
+### Events
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public event DeleBoundedText BoundedTextHandler` | 缺少 XML 文档 | [`L24`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L24) |
-| `public event DelePdfPoint PdfPointhandler` | 缺少 XML 文档 | [`L27`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L27) |
-| `public event DeleBoundedCut BoundedCutHandler` | 缺少 XML 文档 | [`L30`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L30) |
-| `public event LinkClickEventHandler LinkClick` | Occurs when a link in the pdf document is clicked. | [`L2612`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2612) |
+| `public event DeleBoundedText BoundedTextHandler` | Raised when BoundedTextHandler occurs. | [`L37`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L37) |
+| `public event DelePdfPoint PdfPointhandler` | Raised when PdfPointhandler occurs. | [`L47`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L47) |
+| `public event DeleBoundedCut BoundedCutHandler` | Raised when BoundedCutHandler occurs. | [`L58`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L58) |
+| `public event LinkClickEventHandler LinkClick` | Occurs when a link in the pdf document is clicked. | [`L2682`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L2682) |
 
 ---
 
 # PdfiumViewer.PdfSearchManager
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L13](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L13)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Helper class for searching through PDF documents.
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L13](/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L13)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Helper class for searching through PDF documents.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfSearchManager
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
 | `public PdfSearchManager(PdfRenderer renderer)` | Creates a new instance of the search manager. | [`L86`](PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L86) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
 | `public PdfRenderer Renderer` | The renderer associated with the search manager. | [`L24`](PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L24) |
 | `public bool MatchCase` | Gets or sets whether to match case. | [`L29`](PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L29) |
@@ -1616,680 +1618,680 @@ public  class PdfSearchManager
 | `public float CurrentMatchBorderWidth` | Gets or sets the border width of the current match. | [`L64`](PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L64) |
 | `public bool HighlightAllMatches` | Gets or sets whether all matches should be highlighted. | [`L69`](PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L69) |
 
-### 方法
+### Methods
 
 #### `Search`
 ```csharp
 public bool Search(string text)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：Searches for the specified text.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `bool`
+- **XML Summary**: Searches for the specified text.
+- **Is Extension Method**: No
+- **Parameters**:
   - `string text`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L103](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L103)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L103](/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L103)
 
 #### `FindNext`
 ```csharp
 public bool FindNext(bool forward)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：Find the next matched term.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `bool`
+- **XML Summary**: Find the next matched term.
+- **Is Extension Method**: No
+- **Parameters**:
   - `bool forward`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L150](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L150)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L150](/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L150)
 
 #### `Reset`
 ```csharp
 public void Reset()
 ```
-- **返回值**：`void`
-- **XML 摘要**：Resets the search manager.
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L212](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L212)
+- **Returns**: `void`
+- **XML Summary**: Resets the search manager.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfSearchManager.cs:L212](/PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L212)
 
 ---
 
 # PdfiumViewer.PdfViewer
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfViewer.cs:L16](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L16)
-- **继承/实现**：UserControl
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Control to host PDF documents with support for printing.
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfViewer.cs:L16](/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L16)
+- **Inheritance / Implements**: UserControl
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Control to host PDF documents with support for printing.
 
-## 声明
+## Declaration
 
 ```csharp
 public partial class PdfViewer
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public PdfViewer()` | Initializes a new instance of the PdfViewer class. | [`L145`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L145) |
+| `public PdfViewer()` | Initializes a new instance of the PdfViewer class. | [`L149`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L149) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `[DefaultValue(null)]         public IPdfDocument Document` | Gets or sets the PDF document. | [`L29`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L29) |
-| `public PdfRenderer Renderer` | Get the <see cref="PdfRenderer"/> that renders the PDF document. | [`L50`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L50) |
-| `[DefaultValue(null)]         public string DefaultDocumentName` | Gets or sets the default document name used when saving the document. | [`L58`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L58) |
-| `[DefaultValue(PdfPrintMode.CutMargin)]         public PdfPrintMode DefaultPrintMode` | Gets or sets the default print mode. | [`L64`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L64) |
-| `[DefaultValue(WinFormsPdfViewerZoomMode.FitHeight)]         public WinFormsPdfViewerZoomMode ZoomMode` | Gets or sets the way the document should be zoomed initially. | [`L70`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L70) |
-| `[DefaultValue(true)]         public bool ShowToolbar` | Gets or sets whether the toolbar should be shown. | [`L80`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L80) |
-| `[DefaultValue(true)]         public bool ShowBookmarks` | Gets or sets whether the bookmarks panel should be shown. | [`L90`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L90) |
+| `[DefaultValue(null)]         public IPdfDocument Document` | Gets or sets the PDF document. | [`L33`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L33) |
+| `public PdfRenderer Renderer` | Get the <see cref="PdfRenderer"/> that renders the PDF document. | [`L54`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L54) |
+| `[DefaultValue(null)]         public string DefaultDocumentName` | Gets or sets the default document name used when saving the document. | [`L62`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L62) |
+| `[DefaultValue(PdfPrintMode.CutMargin)]         public PdfPrintMode DefaultPrintMode` | Gets or sets the default print mode. | [`L68`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L68) |
+| `[DefaultValue(WinFormsPdfViewerZoomMode.FitHeight)]         public WinFormsPdfViewerZoomMode ZoomMode` | Gets or sets the way the document should be zoomed initially. | [`L74`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L74) |
+| `[DefaultValue(true)]         public bool ShowToolbar` | Gets or sets whether the toolbar should be shown. | [`L84`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L84) |
+| `[DefaultValue(true)]         public bool ShowBookmarks` | Gets or sets whether the bookmarks panel should be shown. | [`L94`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L94) |
 | `[DefaultValue(null)]         public string DefaultPrinter` | Gets or sets the pre-selected printer to be used when the print
-dialog shows up. | [`L105`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L105) |
+dialog shows up. | [`L109`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L109) |
 
-### 方法
+### Methods
 
 #### `SetLogs`
 ```csharp
 public void SetLogs(Action<string> action)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Sets Logs.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Action<string> action`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfViewer.cs:L21](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L21)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfViewer.cs:L25](/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L25)
 
 #### `OnLinkClick`
 ```csharp
 protected virtual void OnLinkClick(LinkClickEventArgs e)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Called when a link is clicked.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Called when a link is clicked.
+- **Is Extension Method**: No
+- **Parameters**:
   - `LinkClickEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfViewer.cs:L119](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L119)
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfViewer.cs:L123](/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L123)
 
 #### `Close`
 ```csharp
 public void Close()
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfViewer.cs:L158](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L158)
+- **Returns**: `void`
+- **XML Summary**: Performs the Close operation.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfViewer.cs:L165](/PdfiumViewer/PdfiumViewer/PdfViewer.cs#L165)
 
-### 事件
+### Events
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public event LinkClickEventHandler LinkClick` | Occurs when a link in the pdf document is clicked. | [`L113`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L113) |
+| `public event LinkClickEventHandler LinkClick` | Occurs when a link in the pdf document is clicked. | [`L117`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L117) |
 
 ---
 
 # PdfiumViewer.RECT
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`struct`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/RECT.cs:L6](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/RECT.cs#L6)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
-- **特性**：`StructLayout(LayoutKind.Sequential)`
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `struct`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/RECT.cs:L9](/PdfiumViewer/PdfiumViewer/RECT.cs#L9)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Win32 rectangle region structure.
+- **Attributes**: `StructLayout(LayoutKind.Sequential)`
 
-## 声明
+## Declaration
 
 ```csharp
 public  struct RECT
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public RECT(Rectangle r)` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/RECT.cs#L14) |
+| `public RECT(Rectangle r)` | Initializes a new instance of the <see cref="RECT"/> class. | [`L33`](PdfiumViewer/PdfiumViewer/RECT.cs#L33) |
 
-### 方法
+### Methods
 
 #### `ToRectangle`
 ```csharp
 public Rectangle ToRectangle()
 ```
-- **返回值**：`Rectangle`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **源码**：[PdfiumViewer/PdfiumViewer/RECT.cs:L22](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/RECT.cs#L22)
+- **Returns**: `Rectangle`
+- **XML Summary**: Performs the ToRectangle operation.
+- **Is Extension Method**: No
+- **Source**: [PdfiumViewer/PdfiumViewer/RECT.cs:L45](/PdfiumViewer/PdfiumViewer/RECT.cs#L45)
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `public  int left` | `-` | 缺少 XML 文档 | [`L9`](PdfiumViewer/PdfiumViewer/RECT.cs#L9) |
-| `public  int top` | `-` | 缺少 XML 文档 | [`L10`](PdfiumViewer/PdfiumViewer/RECT.cs#L10) |
-| `public  int right` | `-` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/RECT.cs#L11) |
-| `public  int bottom` | `-` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/RECT.cs#L12) |
+| `public  int left` | `-` | Gets or sets the value of left. | [`L15`](PdfiumViewer/PdfiumViewer/RECT.cs#L15) |
+| `public  int top` | `-` | Gets or sets the value of top. | [`L19`](PdfiumViewer/PdfiumViewer/RECT.cs#L19) |
+| `public  int right` | `-` | Gets or sets the value of right. | [`L23`](PdfiumViewer/PdfiumViewer/RECT.cs#L23) |
+| `public  int bottom` | `-` | Gets or sets the value of bottom. | [`L27`](PdfiumViewer/PdfiumViewer/RECT.cs#L27) |
 
 ---
 
 # PdfiumViewer.ResourceHelper
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/ResourceHelper.cs:L10](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L10)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/ResourceHelper.cs:L13](/PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L13)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Assembly embedded resource loading helper class.
 
-## 声明
+## Declaration
 
 ```csharp
 public static class ResourceHelper
 ```
 
-### 方法
+### Methods
 
 #### `LoadImage1`
 ```csharp
 public static Bitmap LoadImage1(string resourceName)
 ```
-- **返回值**：`Bitmap`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Bitmap`
+- **XML Summary**: Loads Image1.
+- **Is Extension Method**: No
+- **Parameters**:
   - `string resourceName`
-- **源码**：[PdfiumViewer/PdfiumViewer/ResourceHelper.cs:L12](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L12)
+- **Source**: [PdfiumViewer/PdfiumViewer/ResourceHelper.cs:L20](/PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L20)
 
 #### `LoadImage`
 ```csharp
 public static Bitmap LoadImage(string resourceName)
 ```
-- **返回值**：`Bitmap`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `Bitmap`
+- **XML Summary**: Loads Image.
+- **Is Extension Method**: No
+- **Parameters**:
   - `string resourceName`
-- **源码**：[PdfiumViewer/PdfiumViewer/ResourceHelper.cs:L27](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L27)
+- **Source**: [PdfiumViewer/PdfiumViewer/ResourceHelper.cs:L40](/PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L40)
 
 ---
 
 # PdfiumViewer.ScrollAction
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/ScrollAction.cs:L9](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/ScrollAction.cs#L9)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/ScrollAction.cs:L12](/PdfiumViewer/PdfiumViewer/ScrollAction.cs#L12)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: View scroll action enum.
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum ScrollAction
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `LineUp = 0` | `0` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L11) |
-| `LineDown = 1` | `1` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L12) |
-| `PageUp = 2` | `2` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L13) |
-| `PageDown = 3` | `3` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L14) |
-| `Home = 4` | `4` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L15) |
-| `End = 5` | `5` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L16) |
+| `LineUp = 0` | `0` | LineUp option. | [`L17`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L17) |
+| `LineDown = 1` | `1` | LineDown option. | [`L21`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L21) |
+| `PageUp = 2` | `2` | PageUp option. | [`L25`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L25) |
+| `PageDown = 3` | `3` | PageDown option. | [`L29`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L29) |
+| `Home = 4` | `4` | Home option. | [`L33`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L33) |
+| `End = 5` | `5` | End option. | [`L37`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L37) |
 
 ---
 
 # PdfiumViewer.ScrollInfo
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/SCROLLINFO.cs:L5](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L5)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
-- **特性**：`StructLayout(LayoutKind.Sequential)`
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/SCROLLINFO.cs:L8](/PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L8)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Win32 scroll bar information structure.
+- **Attributes**: `StructLayout(LayoutKind.Sequential)`
 
-## 声明
+## Declaration
 
 ```csharp
 public  class ScrollInfo
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public ScrollInfo()` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L16) |
-| `public ScrollInfo(int mask, int min, int max, int page, int pos)` | 缺少 XML 文档 | [`L20`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L20) |
+| `public ScrollInfo()` | Initializes a new instance of the <see cref="ScrollInfo"/> class. | [`L43`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L43) |
+| `public ScrollInfo(int mask, int min, int max, int page, int pos)` | Initializes a new instance of the <see cref="ScrollInfo"/> class. | [`L55`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L55) |
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `public  int cbSize` | `Marshal.SizeOf(typeof(ScrollInfo))` | 缺少 XML 文档 | [`L8`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L8) |
-| `public  int fMask` | `-` | 缺少 XML 文档 | [`L9`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L9) |
-| `public  int nMin` | `-` | 缺少 XML 文档 | [`L10`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L10) |
-| `public  int nMax` | `-` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L11) |
-| `public  int nPage` | `-` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L12) |
-| `public  int nPos` | `-` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L13) |
-| `public  int nTrackPos` | `-` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L14) |
+| `public  int cbSize` | `Marshal.SizeOf(typeof(ScrollInfo))` | Gets or sets the value of cbSize. | [`L14`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L14) |
+| `public  int fMask` | `-` | Gets or sets the value of fMask. | [`L18`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L18) |
+| `public  int nMin` | `-` | Gets or sets the value of nMin. | [`L22`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L22) |
+| `public  int nMax` | `-` | Gets or sets the value of nMax. | [`L26`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L26) |
+| `public  int nPage` | `-` | Gets or sets the value of nPage. | [`L30`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L30) |
+| `public  int nPos` | `-` | Gets or sets the value of nPos. | [`L34`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L34) |
+| `public  int nTrackPos` | `-` | Gets or sets the value of nTrackPos. | [`L38`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L38) |
 
 ---
 
 # PdfiumViewer.SetCursorEventArgs
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs:L11](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L11)
-- **继承/实现**：EventArgs
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs:L14](/PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L14)
+- **Inheritance / Implements**: EventArgs
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Event arguments for setting the mouse cursor.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class SetCursorEventArgs
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public SetCursorEventArgs(Point location, HitTest hitTest)` | 缺少 XML 文档 | [`L19`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L19) |
+| `public SetCursorEventArgs(Point location, HitTest hitTest)` | Initializes a new instance of the <see cref="SetCursorEventArgs"/> class. | [`L36`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L36) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public Point Location` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L13) |
-| `public HitTest HitTest` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L15) |
-| `public Cursor Cursor` | 缺少 XML 文档 | [`L17`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L17) |
+| `public Point Location` | Gets or sets the value of Location. | [`L19`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L19) |
+| `public HitTest HitTest` | Gets or sets the value of HitTest. | [`L24`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L24) |
+| `public Cursor Cursor` | Gets or sets the value of Cursor. | [`L29`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L29) |
 
 ---
 
 # PdfiumViewer.SetCursorEventHandler
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`delegate`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs:L26](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L26)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `delegate`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs:L48](/PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L48)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Event handler delegate for setting the mouse cursor.
 
-## 声明
+## Declaration
 
 ```csharp
 public  delegate SetCursorEventHandler
 ```
 
-### 方法
+### Methods
 
 #### `SetCursorEventHandler`
 ```csharp
 public delegate void SetCursorEventHandler(object sender, SetCursorEventArgs e);
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Event handler delegate for setting the mouse cursor.
+- **Is Extension Method**: No
+- **Parameters**:
   - `object sender`
   - `SetCursorEventArgs e`
-- **源码**：[PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs:L26](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L26)
+- **Source**: [PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs:L48](/PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L48)
 
 ---
 
 # PdfiumViewer.WinFormsPdfViewerCursorMode
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs:L7](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L7)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs:L10](/PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L10)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: WinForms PDF viewer cursor mode enum.
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum WinFormsPdfViewerCursorMode
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `None = 0` | `0` | 缺少 XML 文档 | [`L9`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L9) |
-| `Pan = 1` | `1` | 缺少 XML 文档 | [`L10`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L10) |
-| `TextSelection = 2` | `2` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L11) |
-| `Cross = 3` | `3` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L12) |
-| `Move = 4` | `4` | 缺少 XML 文档 | [`L13`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L13) |
-| `LeftTop = 5` | `5` | 缺少 XML 文档 | [`L14`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L14) |
-| `Top = 6` | `6` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L15) |
-| `RightTop = 7` | `7` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L16) |
-| `Right = 8` | `8` | 缺少 XML 文档 | [`L17`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L17) |
-| `RightBottom = 9` | `9` | 缺少 XML 文档 | [`L18`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L18) |
-| `Bottom = 10` | `10` | 缺少 XML 文档 | [`L19`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L19) |
-| `LeftBottom = 11` | `11` | 缺少 XML 文档 | [`L20`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L20) |
-| `Left = 12` | `12` | 缺少 XML 文档 | [`L21`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L21) |
-| `Rotation = 13` | `13` | 缺少 XML 文档 | [`L22`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L22) |
+| `None = 0` | `0` | None / default state. | [`L15`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L15) |
+| `Pan = 1` | `1` | Pan/drag mode. | [`L19`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L19) |
+| `TextSelection = 2` | `2` | TextSelection option. | [`L23`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L23) |
+| `Cross = 3` | `3` | Cross option. | [`L27`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L27) |
+| `Move = 4` | `4` | Move option. | [`L31`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L31) |
+| `LeftTop = 5` | `5` | LeftTop option. | [`L35`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L35) |
+| `Top = 6` | `6` | Top option. | [`L39`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L39) |
+| `RightTop = 7` | `7` | RightTop option. | [`L43`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L43) |
+| `Right = 8` | `8` | Right option. | [`L47`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L47) |
+| `RightBottom = 9` | `9` | RightBottom option. | [`L51`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L51) |
+| `Bottom = 10` | `10` | Bottom option. | [`L55`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L55) |
+| `LeftBottom = 11` | `11` | LeftBottom option. | [`L59`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L59) |
+| `Left = 12` | `12` | Left option. | [`L63`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L63) |
+| `Rotation = 13` | `13` | Rotation option. | [`L67`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L67) |
 
 ---
 
 # PdfiumViewer.WinFormsPdfViewerZoomMode
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs:L5](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L5)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs:L8](/PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L8)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: WinForms PDF viewer zoom mode enum.
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum WinFormsPdfViewerZoomMode
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `None = 0` | `0` | 缺少 XML 文档 | [`L7`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L7) |
-| `FitHeight = 1` | `1` | 缺少 XML 文档 | [`L8`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L8) |
-| `FitWidth = 2` | `2` | 缺少 XML 文档 | [`L9`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L9) |
-| `FitBest = 3` | `3` | 缺少 XML 文档 | [`L10`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L10) |
+| `None = 0` | `0` | None / default state. | [`L13`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L13) |
+| `FitHeight = 1` | `1` | Fit height. | [`L17`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L17) |
+| `FitWidth = 2` | `2` | Fit width. | [`L21`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L21) |
+| `FitBest = 3` | `3` | FitBest option. | [`L25`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L25) |
 
 ---
 
 # PdfiumViewer.UControl.DeleChangeTextFont
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer.UControl
-- **类型**：`delegate`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L14](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L14)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer.UControl
+- **Type**: `delegate`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L22](/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L22)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Callback delegate for changing the text font.
 
-## 声明
+## Declaration
 
 ```csharp
 public  delegate DeleChangeTextFont
 ```
 
-### 方法
+### Methods
 
 #### `DeleChangeTextFont`
 ```csharp
 public delegate void DeleChangeTextFont(Color color, float size);
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Callback delegate for changing the text font.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Color color`
   - `float size`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L14](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L14)
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L22](/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L22)
 
 ---
 
 # PdfiumViewer.UControl.DeleModifyTextFont
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer.UControl
-- **类型**：`delegate`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L18](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L18)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer.UControl
+- **Type**: `delegate`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L36](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L36)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Callback delegate for modifying the text font.
 
-## 声明
+## Declaration
 
 ```csharp
 public  delegate DeleModifyTextFont
 ```
 
-### 方法
+### Methods
 
 #### `DeleModifyTextFont`
 ```csharp
 public delegate void DeleModifyTextFont(Color color, float size, TextBoxOperate operate);
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Callback delegate for modifying the text font.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Color color`
   - `float size`
   - `TextBoxOperate operate`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L18](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L18)
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L36](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L36)
 
 ---
 
 # PdfiumViewer.UControl.PositionEnum
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer.UControl
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L181](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L181)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
-- **特性**：`Flags`
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer.UControl
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L243](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L243)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Text control block position anchor enum.
+- **Attributes**: `Flags`
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum PositionEnum
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `None = 0x00000000` | `0x00000000` | 缺少 XML 文档 | [`L184`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L184) |
-| `Left = 0x00000001` | `0x00000001` | 缺少 XML 文档 | [`L185`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L185) |
-| `Top = 0x00000010` | `0x00000010` | 缺少 XML 文档 | [`L186`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L186) |
-| `Right = 0x00000100` | `0x00000100` | 缺少 XML 文档 | [`L187`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L187) |
-| `Bottom = 0x00001000` | `0x00001000` | 缺少 XML 文档 | [`L188`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L188) |
-| `All = 0x00001111` | `0x00001111` | 缺少 XML 文档 | [`L189`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L189) |
+| `None = 0x00000000` | `0x00000000` | None / default state. | [`L249`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L249) |
+| `Left = 0x00000001` | `0x00000001` | Left option. | [`L253`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L253) |
+| `Top = 0x00000010` | `0x00000010` | Top option. | [`L257`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L257) |
+| `Right = 0x00000100` | `0x00000100` | Right option. | [`L261`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L261) |
+| `Bottom = 0x00001000` | `0x00001000` | Bottom option. | [`L265`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L265) |
+| `All = 0x00001111` | `0x00001111` | All option. | [`L269`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L269) |
 
 ---
 
 # PdfiumViewer.UControl.TextBoxOperate
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer.UControl
-- **类型**：`enum`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L9](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L9)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer.UControl
+- **Type**: `enum`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L12](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L12)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Text edit control operation type enum.
 
-## 声明
+## Declaration
 
 ```csharp
 public  enum TextBoxOperate
 ```
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `Enter = 0` | `0` | 缺少 XML 文档 | [`L11`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L11) |
-| `ChangeText = 1` | `1` | 缺少 XML 文档 | [`L12`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L12) |
+| `Enter = 0` | `0` | Enter option. | [`L17`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L17) |
+| `ChangeText = 1` | `1` | ChangeText option. | [`L21`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L21) |
 
 ---
 
 # PdfiumViewer.UControl.TextEditor
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer.UControl
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L15](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L15)
-- **继承/实现**：TextBox
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
-- **特性**：`ToolboxItem(true)`
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer.UControl
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L27](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L27)
+- **Inheritance / Implements**: TextBox
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF text editing and drawing control.
+- **Attributes**: `ToolboxItem(true)`
 
-## 声明
+## Declaration
 
 ```csharp
 public  class TextEditor
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public TextEditor()` | 缺少 XML 文档 | [`L77`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L77) |
+| `public TextEditor()` | Initializes a new instance of the <see cref="TextEditor"/> class. | [`L128`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L128) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `[Description("The border color")]         public Color BorderColor` | 缺少 XML 文档 | [`L31`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L31) |
-| `[Description("The border width")]         public int BorderWidth` | 缺少 XML 文档 | [`L43`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L43) |
-| `public PositionEnum BorderPositionStyle` | 缺少 XML 文档 | [`L55`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L55) |
-| `public int Page` | 缺少 XML 文档 | [`L64`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L64) |
-| `public string OrgText` | 缺少 XML 文档 | [`L65`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L65) |
-| `public IPdfPageObject PageObject` | 缺少 XML 文档 | [`L67`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L67) |
-| `public float FontSize` | 缺少 XML 文档 | [`L69`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L69) |
-| `public Color FontColor` | 缺少 XML 文档 | [`L71`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L71) |
-| `public RectangleF ObjBounds` | 缺少 XML 文档 | [`L72`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L72) |
-| `public bool EnterCommits` | 缺少 XML 文档 | [`L75`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L75) |
+| `[Description("The border color")]         public Color BorderColor` | Gets or sets the value of BorderColor. | [`L55`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L55) |
+| `[Description("The border width")]         public int BorderWidth` | Gets or sets the value of BorderWidth. | [`L70`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L70) |
+| `public PositionEnum BorderPositionStyle` | Gets or sets the value of BorderPositionStyle. | [`L85`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L85) |
+| `public int Page` | Gets or sets the currently displayed page index (zero-based). | [`L97`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L97) |
+| `public string OrgText` | Gets or sets the value of OrgText. | [`L101`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L101) |
+| `public IPdfPageObject PageObject` | Gets or sets the value of PageObject. | [`L106`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L106) |
+| `public float FontSize` | Gets or sets the value of FontSize. | [`L111`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L111) |
+| `public Color FontColor` | Gets or sets the value of FontColor. | [`L116`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L116) |
+| `public RectangleF ObjBounds` | Gets or sets the value of ObjBounds. | [`L120`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L120) |
+| `public bool EnterCommits` | Whether Enter commits. When true in multiline editing, Enter only inserts a newline and Ctrl+Enter must be used to commit. | [`L123`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L123) |
 
-### 方法
+### Methods
 
 #### `ProcessCmdKey`
 ```csharp
 protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：Intercepts key presses via <see cref="ProcessCmdKey"/>:
+- **Returns**: `bool`
+- **XML Summary**: Intercepts key presses via <see cref="ProcessCmdKey"/>:
 1. Unlike OnKeyUp, it can intercept the key before it bubbles up;
 2. It can check ImeMode to determine whether an IME composition is in progress, avoiding a false commit when an Enter confirms a CJK candidate.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Is Extension Method**: No
+- **Parameters**:
   - `ref Message msg`
   - `Keys keyData`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L87](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L87)
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L138](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L138)
 
 #### `WndProc`
 ```csharp
 protected override void WndProc(ref Message m)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Performs the WndProc operation.
+- **Is Extension Method**: No
+- **Parameters**:
   - `ref Message m`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L144](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L144)
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L199](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L199)
 
 #### `Dispose`
 ```csharp
 protected override void Dispose(bool disposing)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Releases the managed and unmanaged resources held by the current instance.
+- **Is Extension Method**: No
+- **Parameters**:
   - `bool disposing`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L174](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L174)
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs:L233](/PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L233)
 
-### 事件
+### Events
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public event EventHandler CommitRequested` | 缺少 XML 文档 | [`L22`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L22) |
-| `public event EventHandler CancelRequested` | 缺少 XML 文档 | [`L25`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L25) |
+| `public event EventHandler CommitRequested` | Raised when the user confirms and commits (Enter while not in an IME composition state). | [`L43`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L43) |
+| `public event EventHandler CancelRequested` | Raised when the user cancels editing (Escape). | [`L46`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L46) |
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `public  DeleModifyTextFont ModifyTextFontHandler` | `-` | 缺少 XML 文档 | [`L19`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L19) |
+| `public  DeleModifyTextFont ModifyTextFontHandler` | `-` | Gets or sets the value of ModifyTextFontHandler. | [`L40`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L40) |
 
 ---
 
 # PdfiumViewer.UControl.TextEditTool
 
-- **程序集**：PdfiumViewer
-- **命名空间**：PdfiumViewer.UControl
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L12](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L12)
-- **继承/实现**：Form
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: PdfiumViewer
+- **Namespace**: PdfiumViewer.UControl
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L15](/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L15)
+- **Inheritance / Implements**: Form
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF text edit toolbar component.
 
-## 声明
+## Declaration
 
 ```csharp
 public partial class TextEditTool
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public TextEditTool()` | 缺少 XML 文档 | [`L16`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L16) |
+| `public TextEditTool()` | Initializes a new instance of the <see cref="TextEditTool"/> class. | [`L30`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L30) |
 
-### 方法
+### Methods
 
 #### `SetData`
 ```csharp
 public void SetData(Color color, float size)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Sets Data.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Color color`
   - `float size`
-- **源码**：[PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L20](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L20)
+- **Source**: [PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs:L39](/PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L39)
 
-### 字段 / 枚举成员
+### Fields / Enum Members
 
-| 声明 | 值 | XML 摘要 | 源码 |
+| Declaration | Value | XML Summary | Source |
 | --- | --- | --- | --- |
-| `public  DeleChangeTextFont ChangeTextFontHandle` | `-` | 缺少 XML 文档 | [`L15`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L15) |
+| `public  DeleChangeTextFont ChangeTextFontHandle` | `-` | Gets or sets the value of ChangeTextFontHandle. | [`L26`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L26) |
 

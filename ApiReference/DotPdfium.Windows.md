@@ -1,43 +1,45 @@
-﻿# DotPdfium.Windows 公共 API 声明清单
+﻿English | [简体中文](./DotPdfium.Windows.zh-CN)
 
-- **程序集**：`DotPdfium.Windows`
-- **目标框架**：`net40; net45; net5.0-windows; net8.0-windows`
-- **平台标识**：`windows`
+# DotPdfium.Windows Public API Declaration Reference
+
+- **Assembly**: `DotPdfium.Windows`
+- **Target Frameworks**: `net40; net45; net5.0-windows; net8.0-windows`
+- **Platform Identifier**: `windows`
 
 ---
 
 # DotPdfium.PdfPrinter
 
-- **程序集**：DotPdfium.Windows
-- **命名空间**：DotPdfium
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L13](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L13)
-- **继承/实现**：无
-- **平台**：windows (条件编译: WINDOWS)
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: DotPdfium.Windows
+- **Namespace**: DotPdfium
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L16](/src/DotPdfium.Windows/PdfPrinter.cs#L16)
+- **Inheritance / Implements**: None
+- **Platform**: windows (conditional compilation: WINDOWS)
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: PDF print service helper class.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfPrinter
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public PdfPrinter(string printerName = null)` | Initializes a new instance of the <seealso cref="PdfPrinter"/>, which can be used to print pdf files to the specified printer. | [`L19`](src/DotPdfium.Windows/PdfPrinter.cs#L19) |
+| `public PdfPrinter(string printerName = null)` | Initializes a new instance of the <seealso cref="PdfPrinter"/>, which can be used to print pdf files to the specified printer. | [`L22`](src/DotPdfium.Windows/PdfPrinter.cs#L22) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public PageSettings PageSettings` | 缺少 XML 文档 | [`L104`](src/DotPdfium.Windows/PdfPrinter.cs#L104) |
-| `public PrinterSettings Settings` | 缺少 XML 文档 | [`L105`](src/DotPdfium.Windows/PdfPrinter.cs#L105) |
+| `public PageSettings PageSettings` | Gets the print page settings. | [`L110`](src/DotPdfium.Windows/PdfPrinter.cs#L110) |
+| `public PrinterSettings Settings` | Gets the printer settings. | [`L115`](src/DotPdfium.Windows/PdfPrinter.cs#L115) |
 
-### 方法
+### Methods
 
 #### `Print`
 ```csharp
@@ -47,14 +49,14 @@ public void Print(
             PdfPrintMode printMode = PdfPrintMode.CutMargin
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Prints the specified PDF document.
+- **Is Extension Method**: No
+- **Parameters**:
   - `IPdfDocument pdfDocument`
   - `short copies = 1`
   - `PdfPrintMode printMode = PdfPrintMode.CutMargin`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L31](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L31)
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L34](/src/DotPdfium.Windows/PdfPrinter.cs#L34)
 
 #### `Print`
 ```csharp
@@ -65,15 +67,15 @@ public void Print(
             PdfPrintMode printMode = PdfPrintMode.CutMargin
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：Will print a file read from the stream using the specified printer previously defined.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Will print a file read from the stream using the specified printer previously defined.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Stream fileStream`
   - `short copies = 1`
   - `string documentName = null`
   - `PdfPrintMode printMode = PdfPrintMode.CutMargin`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L54](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L54)
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L57](/src/DotPdfium.Windows/PdfPrinter.cs#L57)
 
 #### `Print`
 ```csharp
@@ -84,98 +86,98 @@ public void Print(
             PdfPrintMode printMode = PdfPrintMode.CutMargin
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：Will print the file specified by a path using the printer priviously defined.
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Will print the file specified by a path using the printer priviously defined.
+- **Is Extension Method**: No
+- **Parameters**:
   - `string fileName`
   - `short copies = 1`
   - `string documentName = null`
   - `PdfPrintMode printMode = PdfPrintMode.CutMargin`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L76](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L76)
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L79](/src/DotPdfium.Windows/PdfPrinter.cs#L79)
 
 #### `PrintRawFile`
 ```csharp
 public void PrintRawFile(string path, bool paused)
 ```
-- **返回值**：`void`
-- **XML 摘要**：Print file stream
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Print file stream
+- **Is Extension Method**: No
+- **Parameters**:
   - `string path`
   - `bool paused`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L113](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L113)
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L123](/src/DotPdfium.Windows/PdfPrinter.cs#L123)
 
 #### `PrintRawFile`
 ```csharp
 public void PrintRawFile(string path, string documentName, bool paused)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Prints the file at the specified path in raw format directly.
+- **Is Extension Method**: No
+- **Parameters**:
   - `string path`
   - `string documentName`
   - `bool paused`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L124](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L124)
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L134](/src/DotPdfium.Windows/PdfPrinter.cs#L134)
 
 #### `PrintRawStream`
 ```csharp
 public void PrintRawStream(Stream stream, string documentName, bool paused)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Prints the specified stream in raw format directly.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Stream stream`
   - `string documentName`
   - `bool paused`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L138](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L138)
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L148](/src/DotPdfium.Windows/PdfPrinter.cs#L148)
 
 #### `PrintRawStream`
 ```csharp
 public void PrintRawStream(Stream stream, string documentName, bool paused, int pagecount)
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：否
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Prints the specified stream and page count in raw format directly.
+- **Is Extension Method**: No
+- **Parameters**:
   - `Stream stream`
   - `string documentName`
   - `bool paused`
   - `int pagecount`
-- **源码**：[src/DotPdfium.Windows/PdfPrinter.cs:L150](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrinter.cs#L150)
+- **Source**: [src/DotPdfium.Windows/PdfPrinter.cs:L160](/src/DotPdfium.Windows/PdfPrinter.cs#L160)
 
 ---
 
 # DotPdfium.PdfPrintMultiplePages
 
-- **程序集**：DotPdfium.Windows
-- **命名空间**：DotPdfium
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[src/DotPdfium.Windows/PdfPrintMultiplePages.cs:L9](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrintMultiplePages.cs#L9)
-- **继承/实现**：无
-- **平台**：windows (条件编译: WINDOWS)
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Configuration for printing multiple PDF pages on a single page.
+- **Assembly**: DotPdfium.Windows
+- **Namespace**: DotPdfium
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [src/DotPdfium.Windows/PdfPrintMultiplePages.cs:L9](/src/DotPdfium.Windows/PdfPrintMultiplePages.cs#L9)
+- **Inheritance / Implements**: None
+- **Platform**: windows (conditional compilation: WINDOWS)
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Configuration for printing multiple PDF pages on a single page.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfPrintMultiplePages
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
 | `public PdfPrintMultiplePages(             int horizontal,             int vertical,             PdfPrintSettings.Orientation orientation,             float margin         )` | Creates a new instance of the PdfPrintMultiplePages class.
 the physical page.</param> | [`L40`](src/DotPdfium.Windows/PdfPrintMultiplePages.cs#L40) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
 | `public int Horizontal` | Gets the number of pages to print horizontally. | [`L14`](src/DotPdfium.Windows/PdfPrintMultiplePages.cs#L14) |
 | `public int Vertical` | Gets the number of pages to print vertically. | [`L19`](src/DotPdfium.Windows/PdfPrintMultiplePages.cs#L19) |
@@ -187,57 +189,57 @@ physical page. | [`L25`](src/DotPdfium.Windows/PdfPrintMultiplePages.cs#L25) |
 
 # DotPdfium.PdfPrintSettings
 
-- **程序集**：DotPdfium.Windows
-- **命名空间**：DotPdfium
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[src/DotPdfium.Windows/PdfPrintSettings.cs:L8](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/PdfPrintSettings.cs#L8)
-- **继承/实现**：无
-- **平台**：windows (条件编译: WINDOWS)
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Configures the print document.
+- **Assembly**: DotPdfium.Windows
+- **Namespace**: DotPdfium
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [src/DotPdfium.Windows/PdfPrintSettings.cs:L8](/src/DotPdfium.Windows/PdfPrintSettings.cs#L8)
+- **Inheritance / Implements**: None
+- **Platform**: windows (conditional compilation: WINDOWS)
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Configures the print document.
 
-## 声明
+## Declaration
 
 ```csharp
 public  class PdfPrintSettings
 ```
 
-### 构造函数
+### Constructors
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
 | `public PdfPrintSettings(PdfPrintMode mode, PdfPrintMultiplePages multiplePages)` | Creates a new instance of the PdfPrintSettings class.
-pages on a single page.</param> | [`L32`](src/DotPdfium.Windows/PdfPrintSettings.cs#L32) |
+pages on a single page.</param> | [`L42`](src/DotPdfium.Windows/PdfPrintSettings.cs#L42) |
 
-### 属性 / 索引器
+### Properties / Indexers
 
-| 声明 | XML 摘要 | 源码 |
+| Declaration | XML Summary | Source |
 | --- | --- | --- |
-| `public PdfPrintMode Mode` | Gets the mode used to print margins. | [`L19`](src/DotPdfium.Windows/PdfPrintSettings.cs#L19) |
-| `public PdfPrintMultiplePages MultiplePages` | Gets configuration for printing multiple PDF pages on a single page. | [`L24`](src/DotPdfium.Windows/PdfPrintSettings.cs#L24) |
+| `public PdfPrintMode Mode` | Gets the mode used to print margins. | [`L29`](src/DotPdfium.Windows/PdfPrintSettings.cs#L29) |
+| `public PdfPrintMultiplePages MultiplePages` | Gets configuration for printing multiple PDF pages on a single page. | [`L34`](src/DotPdfium.Windows/PdfPrintSettings.cs#L34) |
 
 ---
 
 # DotPdfium.WindowsRenderExtensions
 
-- **程序集**：DotPdfium.Windows
-- **命名空间**：DotPdfium
-- **类型**：`class`
-- **可见性**：`public`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L23](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L23)
-- **继承/实现**：无
-- **平台**：windows
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：缺少 XML 文档
+- **Assembly**: DotPdfium.Windows
+- **Namespace**: DotPdfium
+- **Type**: `class`
+- **Visibility**: `public`
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L26](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L26)
+- **Inheritance / Implements**: None
+- **Platform**: windows
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Windows GDI/GDI+ PDF rendering and HDC drawing extension methods.
 
-## 声明
+## Declaration
 
 ```csharp
 public static class WindowsRenderExtensions
 ```
 
-### 方法
+### Methods
 
 #### `Render`
 ```csharp
@@ -251,10 +253,10 @@ public static void Render(
             bool forPrinting
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `Graphics graphics`
   - `float dpiX`
@@ -262,7 +264,7 @@ public static void Render(
   - `Rectangle bounds`
   - `PdfRotation rotation`
   - `bool forPrinting`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L27](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L27)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L40](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L40)
 
 #### `Render`
 ```csharp
@@ -276,10 +278,10 @@ public static void Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `Graphics graphics`
   - `float dpiX`
@@ -287,7 +289,7 @@ public static void Render(
   - `Rectangle bounds`
   - `PdfRotation rotation`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L47](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L47)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L70](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L70)
 
 #### `Render`
 ```csharp
@@ -300,17 +302,17 @@ public static Image Render(
             bool forPrinting
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `int width`
   - `int height`
   - `float dpiX`
   - `float dpiY`
   - `bool forPrinting`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L95](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L95)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L128](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L128)
 
 #### `Render`
 ```csharp
@@ -324,10 +326,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `int width`
   - `int height`
@@ -335,7 +337,7 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L114](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L114)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L158](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L158)
 
 #### `RenderToBitmap`
 ```csharp
@@ -349,10 +351,10 @@ public static Bitmap RenderToBitmap(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Bitmap`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `Bitmap`
+- **XML Summary**: Renders ToBitmap.
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `int width`
   - `int height`
@@ -360,7 +362,7 @@ public static Bitmap RenderToBitmap(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L127](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L127)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L182](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L182)
 
 #### `Render`
 ```csharp
@@ -378,10 +380,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `int width`
   - `int height`
@@ -393,7 +395,7 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L194](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L194)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L264](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L264)
 
 #### `Render`
 ```csharp
@@ -408,10 +410,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `int width`
   - `int height`
@@ -420,7 +422,7 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L219](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L219)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L301](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L301)
 
 #### `Render`
 ```csharp
@@ -435,10 +437,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `int width`
   - `int height`
@@ -447,18 +449,18 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L241](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L241)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L335](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L335)
 
 #### `RenderThumbnail`
 ```csharp
 public static Image RenderThumbnail(this IPdfPage page)
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders Thumbnail.
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L332](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L332)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L431](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L431)
 
 #### `AddImage`
 ```csharp
@@ -471,17 +473,17 @@ public static void AddImage(
             float height = 0
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfPage`)
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Adds Image.
+- **Is Extension Method**: Yes (Extension Target: `IPdfPage`)
+- **Parameters**:
   - `this IPdfPage page`
   - `Image image`
   - `float x`
   - `float y`
   - `float width = 0`
   - `float height = 0`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L355](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L355)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L463](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L463)
 
 #### `Render`
 ```csharp
@@ -495,10 +497,10 @@ public static void Render(
             bool forPrinting
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `Graphics graphics`
@@ -506,7 +508,7 @@ public static void Render(
   - `float dpiY`
   - `Rectangle bounds`
   - `bool forPrinting`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L384](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L384)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L502](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L502)
 
 #### `Render`
 ```csharp
@@ -520,10 +522,10 @@ public static void Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`void`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `void`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `Graphics graphics`
@@ -531,7 +533,7 @@ public static void Render(
   - `float dpiY`
   - `Rectangle bounds`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L397](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L397)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L525](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L525)
 
 #### `Render`
 ```csharp
@@ -543,16 +545,16 @@ public static Image Render(
             bool forPrinting
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `float dpiX`
   - `float dpiY`
   - `bool forPrinting`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L410](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L410)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L547](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L547)
 
 #### `Render`
 ```csharp
@@ -564,16 +566,16 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `float dpiX`
   - `float dpiY`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L423](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L423)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L569](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L569)
 
 #### `Render`
 ```csharp
@@ -587,10 +589,10 @@ public static Image Render(
             bool forPrinting
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
@@ -598,7 +600,7 @@ public static Image Render(
   - `float dpiX`
   - `float dpiY`
   - `bool forPrinting`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L436](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L436)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L593](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L593)
 
 #### `Render`
 ```csharp
@@ -612,10 +614,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
@@ -623,7 +625,7 @@ public static Image Render(
   - `float dpiX`
   - `float dpiY`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L449](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L449)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L617](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L617)
 
 #### `Render`
 ```csharp
@@ -638,10 +640,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
@@ -650,7 +652,7 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L462](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L462)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L642](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L642)
 
 #### `Render`
 ```csharp
@@ -661,15 +663,15 @@ public static Image Render(
             int height
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
   - `int height`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L476](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L476)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L664](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L664)
 
 #### `Render`
 ```csharp
@@ -682,17 +684,17 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
   - `int height`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L486](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L486)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L684](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L684)
 
 #### `Render`
 ```csharp
@@ -709,10 +711,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
@@ -723,7 +725,7 @@ public static Image Render(
   - `int clipHeight`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L498](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L498)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L710](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L710)
 
 #### `Render`
 ```csharp
@@ -742,10 +744,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
@@ -758,7 +760,7 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L514](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L514)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L742](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L742)
 
 #### `Render`
 ```csharp
@@ -774,10 +776,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
@@ -787,7 +789,7 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L532](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L532)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L773](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L773)
 
 #### `Render`
 ```csharp
@@ -803,10 +805,10 @@ public static Image Render(
             PdfRenderFlags flags
         )
 ```
-- **返回值**：`Image`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `Image`
+- **XML Summary**: Renders  .
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument doc`
   - `int page`
   - `int width`
@@ -816,232 +818,232 @@ public static Image Render(
   - `float dpiY`
   - `PdfRotation rotate`
   - `PdfRenderFlags flags`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L547](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L547)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L801](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L801)
 
 #### `GetPrinter`
 ```csharp
 public static DotPdfium.Printing.IPdfPrintService GetPrinter(this IPdfDocument document)
 ```
-- **返回值**：`DotPdfium.Printing.IPdfPrintService`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `DotPdfium.Printing.IPdfPrintService`
+- **XML Summary**: Gets Printer.
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument document`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L562](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L562)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L821](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L821)
 
 #### `GetPrintService`
 ```csharp
 public static DotPdfium.Printing.IPdfPrintService GetPrintService(this IPdfDocument document)
 ```
-- **返回值**：`DotPdfium.Printing.IPdfPrintService`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `DotPdfium.Printing.IPdfPrintService`
+- **XML Summary**: Gets PrintService.
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument document`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L567](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L567)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L831](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L831)
 
 #### `CreatePrintDocument`
 ```csharp
 public static PrintDocument CreatePrintDocument(this IPdfDocument document)
 ```
-- **返回值**：`PrintDocument`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `PrintDocument`
+- **XML Summary**: Creates a PrintDocument.
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument document`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L572](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L572)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L841](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L841)
 
 #### `CreatePrintDocument`
 ```csharp
 public static PrintDocument CreatePrintDocument(this IPdfDocument document, PdfPrintMode printMode)
 ```
-- **返回值**：`PrintDocument`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `PrintDocument`
+- **XML Summary**: Creates a PrintDocument.
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument document`
   - `PdfPrintMode printMode`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L577](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L577)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L852](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L852)
 
 #### `CreatePrintDocument`
 ```csharp
 public static PrintDocument CreatePrintDocument(this IPdfDocument document, PdfPrintSettings settings)
 ```
-- **返回值**：`PrintDocument`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `PrintDocument`
+- **XML Summary**: Creates a PrintDocument.
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument document`
   - `PdfPrintSettings settings`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L582](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L582)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L863](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L863)
 
 #### `ToDrawingSize`
 ```csharp
 public static SizeF ToDrawingSize(this PdfSize size)
 ```
-- **返回值**：`SizeF`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PdfSize`)
-- **参数说明**：
+- **Returns**: `SizeF`
+- **XML Summary**: Performs the ToDrawingSize operation.
+- **Is Extension Method**: Yes (Extension Target: `PdfSize`)
+- **Parameters**:
   - `this PdfSize size`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L591](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L591)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L877](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L877)
 
 #### `ToPdfSize`
 ```csharp
 public static PdfSize ToPdfSize(this SizeF size)
 ```
-- **返回值**：`PdfSize`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `SizeF`)
-- **参数说明**：
+- **Returns**: `PdfSize`
+- **XML Summary**: Performs the ToPdfSize operation.
+- **Is Extension Method**: Yes (Extension Target: `SizeF`)
+- **Parameters**:
   - `this SizeF size`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L592](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L592)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L883](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L883)
 
 #### `ToDrawingRectangle`
 ```csharp
 public static RectangleF ToDrawingRectangle(this PdfRectangle rect)
 ```
-- **返回值**：`RectangleF`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PdfRectangle`)
-- **参数说明**：
+- **Returns**: `RectangleF`
+- **XML Summary**: Performs the ToDrawingRectangle operation.
+- **Is Extension Method**: Yes (Extension Target: `PdfRectangle`)
+- **Parameters**:
   - `this PdfRectangle rect`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L593](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L593)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L889](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L889)
 
 #### `ToRectangle`
 ```csharp
 public static RectangleF ToRectangle(this PdfRectangle rect)
 ```
-- **返回值**：`RectangleF`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PdfRectangle`)
-- **参数说明**：
+- **Returns**: `RectangleF`
+- **XML Summary**: Performs the ToRectangle operation.
+- **Is Extension Method**: Yes (Extension Target: `PdfRectangle`)
+- **Parameters**:
   - `this PdfRectangle rect`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L594](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L594)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L895](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L895)
 
 #### `ToPdfRectangle`
 ```csharp
 public static PdfRectangle ToPdfRectangle(this RectangleF rect)
 ```
-- **返回值**：`PdfRectangle`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `RectangleF`)
-- **参数说明**：
+- **Returns**: `PdfRectangle`
+- **XML Summary**: Performs the ToPdfRectangle operation.
+- **Is Extension Method**: Yes (Extension Target: `RectangleF`)
+- **Parameters**:
   - `this RectangleF rect`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L597](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L597)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L903](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L903)
 
 #### `ToDrawingPoint`
 ```csharp
 public static PointF ToDrawingPoint(this PdfPoint pt)
 ```
-- **返回值**：`PointF`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PdfPoint`)
-- **参数说明**：
+- **Returns**: `PointF`
+- **XML Summary**: Performs the ToDrawingPoint operation.
+- **Is Extension Method**: Yes (Extension Target: `PdfPoint`)
+- **Parameters**:
   - `this PdfPoint pt`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L598](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L598)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L909](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L909)
 
 #### `ToPointF`
 ```csharp
 public static PointF ToPointF(this PdfPoint pt)
 ```
-- **返回值**：`PointF`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PdfPoint`)
-- **参数说明**：
+- **Returns**: `PointF`
+- **XML Summary**: Performs the ToPointF operation.
+- **Is Extension Method**: Yes (Extension Target: `PdfPoint`)
+- **Parameters**:
   - `this PdfPoint pt`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L599](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L599)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L915](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L915)
 
 #### `ToPoint`
 ```csharp
 public static Point ToPoint(this PdfPoint pt)
 ```
-- **返回值**：`Point`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PdfPoint`)
-- **参数说明**：
+- **Returns**: `Point`
+- **XML Summary**: Performs the ToPoint operation.
+- **Is Extension Method**: Yes (Extension Target: `PdfPoint`)
+- **Parameters**:
   - `this PdfPoint pt`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L600](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L600)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L921](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L921)
 
 #### `ToPdfPoint`
 ```csharp
 public static PdfPoint ToPdfPoint(this PointF pt)
 ```
-- **返回值**：`PdfPoint`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PointF`)
-- **参数说明**：
+- **Returns**: `PdfPoint`
+- **XML Summary**: Performs the ToPdfPoint operation.
+- **Is Extension Method**: Yes (Extension Target: `PointF`)
+- **Parameters**:
   - `this PointF pt`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L601](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L601)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L927](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L927)
 
 #### `ToDrawingColor`
 ```csharp
 public static Color ToDrawingColor(this PdfColor color)
 ```
-- **返回值**：`Color`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `PdfColor`)
-- **参数说明**：
+- **Returns**: `Color`
+- **XML Summary**: Performs the ToDrawingColor operation.
+- **Is Extension Method**: Yes (Extension Target: `PdfColor`)
+- **Parameters**:
   - `this PdfColor color`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L602](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L602)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L933](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L933)
 
 #### `ToPdfColor`
 ```csharp
 public static PdfColor ToPdfColor(this Color color)
 ```
-- **返回值**：`PdfColor`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `Color`)
-- **参数说明**：
+- **Returns**: `PdfColor`
+- **XML Summary**: Performs the ToPdfColor operation.
+- **Is Extension Method**: Yes (Extension Target: `Color`)
+- **Parameters**:
   - `this Color color`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L603](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L603)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L939](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L939)
 
 #### `GetCharacterIndexAtPosition`
 ```csharp
 public static int GetCharacterIndexAtPosition(this IPdfDocument document, int pageIndex, PointF location, float xTolerance = 4f, float yTolerance = 4f)
 ```
-- **返回值**：`int`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `int`
+- **XML Summary**: Gets CharacterIndexAtPosition.
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument document`
   - `int pageIndex`
   - `PointF location`
   - `float xTolerance = 4f`
   - `float yTolerance = 4f`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L605](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L605)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L950](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L950)
 
 #### `GetWordAtPosition`
 ```csharp
 public static bool GetWordAtPosition(this IPdfDocument document, int pageIndex, PointF location, float xTolerance, float yTolerance, out PdfTextSpan span)
 ```
-- **返回值**：`bool`
-- **XML 摘要**：缺少 XML 文档
-- **是否扩展方法**：是 (扩展目标: `IPdfDocument`)
-- **参数说明**：
+- **Returns**: `bool`
+- **XML Summary**: Gets WordAtPosition.
+- **Is Extension Method**: Yes (Extension Target: `IPdfDocument`)
+- **Parameters**:
   - `this IPdfDocument document`
   - `int pageIndex`
   - `PointF location`
   - `float xTolerance`
   - `float yTolerance`
   - `out PdfTextSpan span`
-- **源码**：[src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L611](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L611)
+- **Source**: [src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs:L966](/src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L966)
 
 ---
 
 # DotPdfium.Printing.IPdfPrintService
 
-- **程序集**：DotPdfium.Windows
-- **命名空间**：DotPdfium.Printing
-- **类型**：`interface`
-- **可见性**：`public`
-- **源码**：[src/DotPdfium.Windows/Printing/IPdfPrintService.cs:L10](file:///D:/NaLong/一些有用的Demo/pdf/PdfiumViewer/Pdfium.Net/DotPdfium/src/DotPdfium.Windows/Printing/IPdfPrintService.cs#L10)
-- **继承/实现**：无
-- **平台**：windows (条件编译: WINDOWS)
-- **目标框架**：net40, net45, net5.0-windows, net8.0-windows
-- **XML 摘要**：Provides printing services for a PDF document on Windows platforms.
+- **Assembly**: DotPdfium.Windows
+- **Namespace**: DotPdfium.Printing
+- **Type**: `interface`
+- **Visibility**: `public`
+- **Source**: [src/DotPdfium.Windows/Printing/IPdfPrintService.cs:L10](/src/DotPdfium.Windows/Printing/IPdfPrintService.cs#L10)
+- **Inheritance / Implements**: None
+- **Platform**: windows (conditional compilation: WINDOWS)
+- **Target Frameworks**: net40, net45, net5.0-windows, net8.0-windows
+- **XML Summary**: Provides printing services for a PDF document on Windows platforms.
 
-## 声明
+## Declaration
 
 ```csharp
 public  interface IPdfPrintService

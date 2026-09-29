@@ -1,52 +1,54 @@
-﻿# 内部实现 API 索引 (Internal API Index)
+﻿English | [简体中文](./Internal-API-Index.zh-CN)
+
+# Internal Implementation API Index
 
 > [!IMPORTANT]
-> 本文档罗列的声明属于 `internal`、`private protected` 或 `private` 内部实现 API，不属于稳定的公共 API 契约，外部调用方请勿直接依赖。
+> The declarations listed in this document are `internal`, `private protected` or `private` internal implementation APIs. They are not part of the stable public API contract, so external callers must not depend on them directly.
 
-## 程序集：AvaloniaPdfiumViewer
+## Assembly: AvaloniaPdfiumViewer
 
 ### `AvaloniaPdfiumViewer.RelayCommand`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`Avalonia/AvaloniaPdfiumViewer/PdfViewerCommands.cs:L5`](Avalonia/AvaloniaPdfiumViewer/PdfViewerCommands.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`Avalonia/AvaloniaPdfiumViewer/PdfViewerCommands.cs:L5`](Avalonia/AvaloniaPdfiumViewer/PdfViewerCommands.cs#L5)
 
 ```csharp
 internal sealed class RelayCommand
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly Action _execute` | `private` | L7 |
 | `field` | `private readonly Func<bool>? _canExecute` | `private` | L8 |
-| `constructor` | `public RelayCommand(Action execute, Func<bool>? canExecute = null)` | `public` | L10 |
-| `method` | `public bool CanExecute(object? parameter)` | `public` | L16 |
-| `method` | `public void Execute(object? parameter)` | `public` | L18 |
-| `event` | `public event EventHandler? CanExecuteChanged` | `public` | L20 |
-| `method` | `public void RaiseCanExecuteChanged()` | `public` | L22 |
+| `constructor` | `public RelayCommand(Action execute, Func<bool>? canExecute = null)` | `public` | L15 |
+| `method` | `public bool CanExecute(object? parameter)` | `public` | L26 |
+| `method` | `public void Execute(object? parameter)` | `public` | L32 |
+| `event` | `public event EventHandler? CanExecuteChanged` | `public` | L37 |
+| `method` | `public void RaiseCanExecuteChanged()` | `public` | L42 |
 
 ### `AvaloniaPdfiumViewer.TextSelectionState`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`Avalonia/AvaloniaPdfiumViewer/TextSelectionState.cs:L7`](Avalonia/AvaloniaPdfiumViewer/TextSelectionState.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`Avalonia/AvaloniaPdfiumViewer/TextSelectionState.cs:L7`](Avalonia/AvaloniaPdfiumViewer/TextSelectionState.cs#L7)
 
 ```csharp
 internal sealed class TextSelectionState
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public int StartPage` | `public` | L9 |
-| `property` | `public int StartIndex` | `public` | L10 |
-| `property` | `public int EndPage` | `public` | L11 |
-| `property` | `public int EndIndex` | `public` | L12 |
-| `method` | `public TextSelectionState? GetNormalized()` | `public` | L19 |
+| `property` | `public int StartPage` | `public` | L12 |
+| `property` | `public int StartIndex` | `public` | L16 |
+| `property` | `public int EndPage` | `public` | L20 |
+| `property` | `public int EndIndex` | `public` | L24 |
+| `method` | `public TextSelectionState? GetNormalized()` | `public` | L31 |
 
-## 程序集：DotPdfium.Core
+## Assembly: DotPdfium.Core
 
 ### `DotPdfium.PdfDocumentOperations`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/PdfDocumentOperations.cs:L14`](src/DotPdfium.Core/PdfDocumentOperations.cs#L14)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/PdfDocumentOperations.cs:L14`](src/DotPdfium.Core/PdfDocumentOperations.cs#L14)
 
 ```csharp
 internal  class PdfDocumentOperations
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `property` | `public static IPdfDocumentOperations Default` | `public` | L19 |
 | `method` | `public IPdfDocument Merge(IEnumerable<IPdfDocument> documents)` | `public` | L22 |
@@ -57,60 +59,60 @@ internal  class PdfDocumentOperations
 | `method` | `private static PdfDocument EnsurePdfDocument(IPdfDocument doc, string paramName)` | `private` | L171 |
 
 ### `DotPdfium.PdfiumDocumentFactory`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/PdfiumDocumentFactory.cs:L9`](src/DotPdfium.Core/PdfiumDocumentFactory.cs#L9)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/PdfiumDocumentFactory.cs:L9`](src/DotPdfium.Core/PdfiumDocumentFactory.cs#L9)
 
 ```csharp
 internal sealed class PdfiumDocumentFactory
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public IPdfDocument Open(string path, PdfOpenOptions options = null)` | `public` | L11 |
-| `method` | `public IPdfDocument Open(string path, string password)` | `public` | L16 |
-| `method` | `public IPdfDocument Open(Stream stream, PdfOpenOptions options = null)` | `public` | L21 |
-| `method` | `public IPdfDocument Open(Stream stream, string password, bool leaveOpen = false)` | `public` | L26 |
-| `method` | `public IPdfDocument Open(byte[] buffer, PdfOpenOptions options = null)` | `public` | L31 |
-| `method` | `public IPdfDocument Open(byte[] buffer, string password)` | `public` | L36 |
-| `method` | `public IPdfDocument CreateNew()` | `public` | L53 |
-| `method` | `public IPdfDocument CreateEmpty()` | `public` | L58 |
+| `method` | `public IPdfDocument Open(string path, PdfOpenOptions options = null)` | `public` | L17 |
+| `method` | `public IPdfDocument Open(string path, string password)` | `public` | L28 |
+| `method` | `public IPdfDocument Open(Stream stream, PdfOpenOptions options = null)` | `public` | L39 |
+| `method` | `public IPdfDocument Open(Stream stream, string password, bool leaveOpen = false)` | `public` | L51 |
+| `method` | `public IPdfDocument Open(byte[] buffer, PdfOpenOptions options = null)` | `public` | L62 |
+| `method` | `public IPdfDocument Open(byte[] buffer, string password)` | `public` | L73 |
+| `method` | `public IPdfDocument CreateNew()` | `public` | L94 |
+| `method` | `public IPdfDocument CreateEmpty()` | `public` | L103 |
 
 ### `DotPdfium.PdfSupport`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/PdfSupport.cs:L6`](src/DotPdfium.Core/PdfSupport.cs#L6)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/PdfSupport.cs:L6`](src/DotPdfium.Core/PdfSupport.cs#L6)
 
 ```csharp
 internal static class PdfSupport
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `public static PdfDocument GetPage(this PdfDocument src_doc, params int[] srcPageIndices)` | `public` | L14 |
 | `method` | `public static void MergePage(this PdfDocument dest_doc, params PdfDocument[] src_docs)` | `public` | L30 |
 | `method` | `public static void ImportPage(this PdfDocument dest_doc, PdfDocument src_doc, int index)` | `public` | L56 |
 
 ### `DotPdfium.StreamManager`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/StreamManager.cs:L7`](src/DotPdfium.Core/StreamManager.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/StreamManager.cs:L7`](src/DotPdfium.Core/StreamManager.cs#L7)
 
 ```csharp
 internal static class StreamManager
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private static readonly object _syncRoot` | `private` | L9 |
 | `field` | `private static int _nextId` | `private` | L10 |
 | `field` | `private static readonly Dictionary<int, Stream> _files` | `private` | L11 |
-| `method` | `public static int Register(Stream stream)` | `public` | L13 |
-| `method` | `public static void Unregister(int id, bool disposeStream = true)` | `public` | L26 |
-| `method` | `public static Stream Get(int id)` | `public` | L39 |
+| `method` | `public static int Register(Stream stream)` | `public` | L18 |
+| `method` | `public static void Unregister(int id, bool disposeStream = true)` | `public` | L36 |
+| `method` | `public static Stream Get(int id)` | `public` | L54 |
 
 ### `DotPdfium.Annotations.PdfAnnotationCollection`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Annotations/PdfAnnotationCollection.cs:L16`](src/DotPdfium.Core/Annotations/PdfAnnotationCollection.cs#L16)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Annotations/PdfAnnotationCollection.cs:L16`](src/DotPdfium.Core/Annotations/PdfAnnotationCollection.cs#L16)
 
 ```csharp
 internal  class PdfAnnotationCollection
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfPage _page` | `private` | L18 |
 | `field` | `private readonly List<PdfAnnotation> _cachedAnnotations` | `private` | L19 |
@@ -123,16 +125,16 @@ internal  class PdfAnnotationCollection
 | `method` | `public IEnumerator<IPdfAnnotation> GetEnumerator()` | `public` | L93 |
 | `method` | `IEnumerator IEnumerable.GetEnumerator()` | `private` | L102 |
 | `method` | `private void ThrowIfDisposed()` | `private` | L104 |
-| `method` | `public void Dispose()` | `public` | L111 |
+| `method` | `public void Dispose()` | `public` | L114 |
 
 ### `DotPdfium.Attachments.PdfAttachmentCollection`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Attachments/PdfAttachmentCollection.cs:L15`](src/DotPdfium.Core/Attachments/PdfAttachmentCollection.cs#L15)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Attachments/PdfAttachmentCollection.cs:L15`](src/DotPdfium.Core/Attachments/PdfAttachmentCollection.cs#L15)
 
 ```csharp
 internal  class PdfAttachmentCollection
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _doc` | `private` | L17 |
 | `constructor` | `internal PdfAttachmentCollection(PdfDocument doc)` | `internal` | L19 |
@@ -144,13 +146,13 @@ internal  class PdfAttachmentCollection
 | `method` | `IEnumerator IEnumerable.GetEnumerator()` | `private` | L101 |
 
 ### `DotPdfium.Bookmarks.PdfDocumentBookmarks`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Bookmarks/PdfDocumentBookmarks.cs:L14`](src/DotPdfium.Core/Bookmarks/PdfDocumentBookmarks.cs#L14)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Bookmarks/PdfDocumentBookmarks.cs:L14`](src/DotPdfium.Core/Bookmarks/PdfDocumentBookmarks.cs#L14)
 
 ```csharp
 internal  class PdfDocumentBookmarks
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _document` | `private` | L16 |
 | `field` | `private  PdfBookmarkCollection _bookmarks` | `private` | L17 |
@@ -166,145 +168,145 @@ internal  class PdfDocumentBookmarks
 | `method` | `private static void ClearBookMark(PdfBookmarkCollection bookmarks)` | `private` | L122 |
 
 ### `DotPdfium.Editor.PdfDocumentEditor`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Editor/PdfDocumentEditor.cs:L13`](src/DotPdfium.Core/Editor/PdfDocumentEditor.cs#L13)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Editor/PdfDocumentEditor.cs:L13`](src/DotPdfium.Core/Editor/PdfDocumentEditor.cs#L13)
 
 ```csharp
 internal sealed class PdfDocumentEditor
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _document` | `private` | L15 |
-| `constructor` | `public PdfDocumentEditor(PdfDocument document)` | `public` | L17 |
-| `method` | `public IPdfPage InsertBlankPage(int index, double width, double height)` | `public` | L23 |
-| `method` | `public IPdfPage AppendBlankPage(double width, double height)` | `public` | L37 |
-| `method` | `public IPdfPage AddPage(double width, double height)` | `public` | L43 |
-| `method` | `public void DeletePage(int index)` | `public` | L49 |
-| `method` | `public void MovePage(int sourceIndex, int destinationIndex)` | `public` | L58 |
-| `method` | `public void RotatePage(int index, PdfRotation rotation)` | `public` | L67 |
-| `method` | `public void ImportPages(IPdfDocument sourceDocument, IEnumerable<int> sourcePageIndices = null, int destinationIndex = -1)` | `public` | L76 |
-| `method` | `public IPdfDocument ImportNPagesToOne(float outputWidth, float outputHeight, int numPagesOnXAxis = 2, int numPagesOnYAxis = 1)` | `public` | L99 |
+| `constructor` | `public PdfDocumentEditor(PdfDocument document)` | `public` | L21 |
+| `method` | `public IPdfPage InsertBlankPage(int index, double width, double height)` | `public` | L27 |
+| `method` | `public IPdfPage AppendBlankPage(double width, double height)` | `public` | L41 |
+| `method` | `public IPdfPage AddPage(double width, double height)` | `public` | L47 |
+| `method` | `public void DeletePage(int index)` | `public` | L53 |
+| `method` | `public void MovePage(int sourceIndex, int destinationIndex)` | `public` | L62 |
+| `method` | `public void RotatePage(int index, PdfRotation rotation)` | `public` | L71 |
+| `method` | `public void ImportPages(IPdfDocument sourceDocument, IEnumerable<int> sourcePageIndices = null, int destinationIndex = -1)` | `public` | L80 |
+| `method` | `public IPdfDocument ImportNPagesToOne(float outputWidth, float outputHeight, int numPagesOnXAxis = 2, int numPagesOnYAxis = 1)` | `public` | L103 |
 
 ### `DotPdfium.Editor.PdfPageEditor`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Editor/PdfPageEditor.cs:L14`](src/DotPdfium.Core/Editor/PdfPageEditor.cs#L14)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Editor/PdfPageEditor.cs:L14`](src/DotPdfium.Core/Editor/PdfPageEditor.cs#L14)
 
 ```csharp
 internal sealed class PdfPageEditor
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfPage _page` | `private` | L16 |
-| `constructor` | `public PdfPageEditor(PdfPage page)` | `public` | L18 |
-| `method` | `public void AddText(string text, float posX, float posY, float fontSize, PdfColor fillColor, string fontName = "Helvetica")` | `public` | L24 |
-| `method` | `public void AddImage(string imagePath, float posX, float posY, float width, float height)` | `public` | L41 |
-| `method` | `public void AddImage(Stream imageStream, float posX, float posY, float width, float height)` | `public` | L55 |
-| `method` | `public void AddImage(byte[] imageData, float posX, float posY, float width, float height)` | `public` | L70 |
-| `method` | `public IPdfPageObject CreateTextObject(IPdfFont font, double fontSize)` | `public` | L84 |
-| `method` | `public IPdfPageObject CreateTextObject(string fontName, double fontSize)` | `public` | L97 |
-| `method` | `public bool InsertObject(IPdfPageObject obj)` | `public` | L107 |
-| `method` | `public bool InsertObject(IPdfPageObject obj, int index)` | `public` | L120 |
-| `method` | `public bool RemoveObject(IPdfPageObject obj)` | `public` | L133 |
-| `method` | `public bool GenerateContent()` | `public` | L146 |
-| `method` | `public void RefreshTextPage()` | `public` | L153 |
-| `method` | `public void Flatten(bool forPrinting = false)` | `public` | L160 |
-| `method` | `public void SetRotation(PdfRotation rotation)` | `public` | L173 |
+| `constructor` | `public PdfPageEditor(PdfPage page)` | `public` | L22 |
+| `method` | `public void AddText(string text, float posX, float posY, float fontSize, PdfColor fillColor, string fontName = "Helvetica")` | `public` | L28 |
+| `method` | `public void AddImage(string imagePath, float posX, float posY, float width, float height)` | `public` | L45 |
+| `method` | `public void AddImage(Stream imageStream, float posX, float posY, float width, float height)` | `public` | L59 |
+| `method` | `public void AddImage(byte[] imageData, float posX, float posY, float width, float height)` | `public` | L74 |
+| `method` | `public IPdfPageObject CreateTextObject(IPdfFont font, double fontSize)` | `public` | L88 |
+| `method` | `public IPdfPageObject CreateTextObject(string fontName, double fontSize)` | `public` | L101 |
+| `method` | `public bool InsertObject(IPdfPageObject obj)` | `public` | L111 |
+| `method` | `public bool InsertObject(IPdfPageObject obj, int index)` | `public` | L124 |
+| `method` | `public bool RemoveObject(IPdfPageObject obj)` | `public` | L137 |
+| `method` | `public bool GenerateContent()` | `public` | L150 |
+| `method` | `public void RefreshTextPage()` | `public` | L157 |
+| `method` | `public void Flatten(bool forPrinting = false)` | `public` | L164 |
+| `method` | `public void SetRotation(PdfRotation rotation)` | `public` | L177 |
 
 ### `DotPdfium.Extensions.BigEndian`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L925`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L925)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L1043`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L1043)
 
 ```csharp
 internal static class BigEndian
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static ushort ReadUInt16(byte[] data, int offset)` | `public` | L927 |
-| `method` | `public static short ReadInt16(byte[] data, int offset)` | `public` | L932 |
-| `method` | `public static uint ReadUInt32(byte[] data, int offset)` | `public` | L937 |
-| `method` | `public static void WriteUInt16(byte[] data, int offset, ushort value)` | `public` | L945 |
-| `method` | `public static void WriteUInt32(byte[] data, int offset, uint value)` | `public` | L951 |
+| `method` | `public static ushort ReadUInt16(byte[] data, int offset)` | `public` | L1051 |
+| `method` | `public static short ReadInt16(byte[] data, int offset)` | `public` | L1062 |
+| `method` | `public static uint ReadUInt32(byte[] data, int offset)` | `public` | L1073 |
+| `method` | `public static void WriteUInt16(byte[] data, int offset, ushort value)` | `public` | L1087 |
+| `method` | `public static void WriteUInt32(byte[] data, int offset, uint value)` | `public` | L1099 |
 
 ### `DotPdfium.Extensions.CmapBuilder`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L766`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L766)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L878`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L878)
 
 ```csharp
 internal static class CmapBuilder
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static byte[] Build(             Dictionary<int, ushort> unicodeToOldGlyph,             Dictionary<ushort, ushort> oldToNew         )` | `public` | L768 |
-| `method` | `private static byte[] BuildFormat4(CmapPair[] pairs)` | `private` | L807 |
-| `method` | `private static byte[] BuildFormat12(CmapPair[] pairs)` | `private` | L856 |
-| `method` | `private static void WriteU16(MemoryStream s, ushort v)` | `private` | L891 |
-| `method` | `private static void WriteU32(MemoryStream s, uint v)` | `private` | L897 |
-| `method` | `private static int HighestPowerOfTwo(int value)` | `private` | L905 |
-| `method` | `private static int Log2(int value)` | `private` | L913 |
+| `method` | `public static byte[] Build(             Dictionary<int, ushort> unicodeToOldGlyph,             Dictionary<ushort, ushort> oldToNew         )` | `public` | L886 |
+| `method` | `private static byte[] BuildFormat4(CmapPair[] pairs)` | `private` | L925 |
+| `method` | `private static byte[] BuildFormat12(CmapPair[] pairs)` | `private` | L974 |
+| `method` | `private static void WriteU16(MemoryStream s, ushort v)` | `private` | L1009 |
+| `method` | `private static void WriteU32(MemoryStream s, uint v)` | `private` | L1015 |
+| `method` | `private static int HighestPowerOfTwo(int value)` | `private` | L1023 |
+| `method` | `private static int Log2(int value)` | `private` | L1031 |
 
 ### `DotPdfium.Extensions.CmapGroup12`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L752`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L752)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L849`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L849)
 
 ```csharp
 internal readonly struct CmapGroup12
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public readonly uint Start` | `public` | L754 |
-| `field` | `public readonly uint End` | `public` | L755 |
-| `field` | `public readonly uint StartGlyph` | `public` | L756 |
-| `constructor` | `public CmapGroup12(uint start, uint end, uint startGlyph)` | `public` | L758 |
+| `field` | `public readonly uint Start` | `public` | L854 |
+| `field` | `public readonly uint End` | `public` | L858 |
+| `field` | `public readonly uint StartGlyph` | `public` | L862 |
+| `constructor` | `public CmapGroup12(uint start, uint end, uint startGlyph)` | `public` | L870 |
 
 ### `DotPdfium.Extensions.CmapPair`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L708`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L708)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L765`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L765)
 
 ```csharp
 internal readonly struct CmapPair
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public readonly int CodePoint` | `public` | L710 |
-| `field` | `public readonly ushort GlyphId` | `public` | L711 |
-| `constructor` | `public CmapPair(int codePoint, ushort glyphId)` | `public` | L713 |
-| `method` | `public bool Equals(CmapPair other)` | `public` | L719 |
-| `method` | `public override bool Equals(object obj)` | `public` | L724 |
-| `method` | `public override int GetHashCode()` | `public` | L729 |
+| `field` | `public readonly int CodePoint` | `public` | L770 |
+| `field` | `public readonly ushort GlyphId` | `public` | L774 |
+| `constructor` | `public CmapPair(int codePoint, ushort glyphId)` | `public` | L781 |
+| `method` | `public bool Equals(CmapPair other)` | `public` | L792 |
+| `method` | `public override bool Equals(object obj)` | `public` | L802 |
+| `method` | `public override int GetHashCode()` | `public` | L811 |
 
 ### `DotPdfium.Extensions.CmapSegment4`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L738`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L738)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L820`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L820)
 
 ```csharp
 internal readonly struct CmapSegment4
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public readonly ushort Start` | `public` | L740 |
-| `field` | `public readonly ushort End` | `public` | L741 |
-| `field` | `public readonly short Delta` | `public` | L742 |
-| `constructor` | `public CmapSegment4(ushort start, ushort end, short delta)` | `public` | L744 |
+| `field` | `public readonly ushort Start` | `public` | L825 |
+| `field` | `public readonly ushort End` | `public` | L829 |
+| `field` | `public readonly short Delta` | `public` | L833 |
+| `constructor` | `public CmapSegment4(ushort start, ushort end, short delta)` | `public` | L841 |
 
 ### `DotPdfium.Extensions.ColorExtension`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/ColorExtension.cs:L5`](src/DotPdfium.Core/Extensions/ColorExtension.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/ColorExtension.cs:L5`](src/DotPdfium.Core/Extensions/ColorExtension.cs#L5)
 
 ```csharp
 internal static class ColorExtension
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static int ToArgb(this PdfColor color)` | `public` | L7 |
+| `method` | `public static int ToArgb(this PdfColor color)` | `public` | L12 |
 
 ### `DotPdfium.Extensions.Extensions`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/Extensions.cs:L8`](src/DotPdfium.Core/Extensions/Extensions.cs#L8)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/Extensions.cs:L8`](src/DotPdfium.Core/Extensions/Extensions.cs#L8)
 
 ```csharp
 internal static class Extensions
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static FpdfRenderFlags ToFpdfRenderFlags(this PdfRenderFlags flags)` | `internal` | L10 |
 | `method` | `internal static T ToEnum<T>(this int obj)` | `internal` | L17 |
@@ -313,29 +315,29 @@ internal static class Extensions
 | `method` | `internal static uint ToUint<T>(this T enumValue)             where T : Enum` | `internal` | L33 |
 
 ### `DotPdfium.Extensions.FSRectFExtension`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/FSRectFExtension.cs:L6`](src/DotPdfium.Core/Extensions/FSRectFExtension.cs#L6)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/FSRectFExtension.cs:L6`](src/DotPdfium.Core/Extensions/FSRectFExtension.cs#L6)
 
 ```csharp
 internal static class FSRectFExtension
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static PdfRectangle ToPdfRectangle(this FSRectF rect)` | `public` | L8 |
-| `method` | `public static FSRectF ToFSRectF(this PdfRectangle rect)` | `public` | L13 |
-| `method` | `public static PdfPoint ToPdfPoint(this FSPointF point)` | `public` | L18 |
-| `method` | `public static FSPointF ToFSPointF(this PdfPoint point)` | `public` | L23 |
-| `method` | `public static PdfSize ToPdfSize(this FSSizeF size)` | `public` | L28 |
-| `method` | `public static FSSizeF ToFSSizeF(this PdfSize size)` | `public` | L33 |
+| `method` | `public static PdfRectangle ToPdfRectangle(this FSRectF rect)` | `public` | L13 |
+| `method` | `public static FSRectF ToFSRectF(this PdfRectangle rect)` | `public` | L23 |
+| `method` | `public static PdfPoint ToPdfPoint(this FSPointF point)` | `public` | L33 |
+| `method` | `public static FSPointF ToFSPointF(this PdfPoint point)` | `public` | L43 |
+| `method` | `public static PdfSize ToPdfSize(this FSSizeF size)` | `public` | L53 |
+| `method` | `public static FSSizeF ToFSSizeF(this PdfSize size)` | `public` | L63 |
 
 ### `DotPdfium.Extensions.PdfDocumentExtension`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/PdfDocumentExtension.cs:L9`](src/DotPdfium.Core/Extensions/PdfDocumentExtension.cs#L9)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/PdfDocumentExtension.cs:L9`](src/DotPdfium.Core/Extensions/PdfDocumentExtension.cs#L9)
 
 ```csharp
 internal static class PdfDocumentExtension
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `public static PdfFont FindFontSupportingText(             this PdfDocument document,             string text,             string preferredFontName = null         )` | `public` | L15 |
 | `method` | `public static bool SupportsText(this PdfFont font, string text)` | `public` | L43 |
@@ -343,124 +345,124 @@ internal static class PdfDocumentExtension
 | `method` | `public static void LoadFont(             this PdfDocument document,             string fontPath,             bool isSubSet,             string words,             PdfFontTypes fontTypes = PdfFontTypes.TrueType,             bool isVerification = false         )` | `public` | L87 |
 
 ### `DotPdfium.Extensions.SfntFont`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L160`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L160)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L178`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L178)
 
 ```csharp
 internal sealed class SfntFont
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `private static readonly byte[] EmptyBytes` | `private` | L162 |
-| `field` | `private readonly byte[] _raw` | `private` | L163 |
-| `field` | `private readonly uint _sfntVersion` | `private` | L164 |
-| `field` | `private readonly Dictionary<string, TableRecord> _tables` | `private` | L165 |
-| `constructor` | `private SfntFont(byte[] raw, uint sfntVersion, Dictionary<string, TableRecord> tables)` | `private` | L167 |
-| `method` | `public static SfntFont Parse(byte[] raw)` | `public` | L174 |
-| `method` | `public Dictionary<int, ushort> ReadBestCmap()` | `public` | L220 |
-| `method` | `public void AddCompositeClosure(HashSet<ushort> glyphIds)` | `public` | L276 |
-| `method` | `public byte[] BuildSubset(             ushort[] oldGlyphIds,             Dictionary<ushort, ushort> oldToNew,             Dictionary<int, ushort> unicodeToOldGlyph         )` | `public` | L311 |
-| `method` | `private Dictionary<string, byte[]> CopyTables()` | `private` | L367 |
-| `method` | `private uint[] ReadLoca()` | `private` | L378 |
-| `method` | `private byte[] BuildHmtx(ushort[] oldGlyphIds, out ushort numberOfHMetrics)` | `private` | L393 |
-| `method` | `private static byte[] BuildLoca(List<uint> loca, bool longFormat)` | `private` | L425 |
-| `method` | `private static byte[] BuildPost3()` | `private` | L438 |
-| `method` | `private static byte[] PatchHead(byte[] head, bool longLoca)` | `private` | L447 |
-| `method` | `private static byte[] PatchMaxp(byte[] maxp, ushort glyphCount)` | `private` | L456 |
-| `method` | `private static byte[] PatchHhea(byte[] hhea, ushort hMetrics)` | `private` | L463 |
-| `method` | `private static void RewriteCompositeGlyphIds(             byte[] glyph,             Dictionary<ushort, ushort> oldToNew         )` | `private` | L470 |
-| `method` | `private byte[] Assemble(Dictionary<string, byte[]> tables)` | `private` | L489 |
-| `method` | `private void ReadCmap4(uint off, Dictionary<int, ushort> result)` | `private` | L532 |
-| `method` | `private void ReadCmap12(uint off, Dictionary<int, ushort> result)` | `private` | L576 |
-| `method` | `private byte[] Slice(uint offset, uint length)` | `private` | L596 |
-| `method` | `private ushort ReadU16(uint off)` | `private` | L603 |
-| `method` | `private short ReadI16(uint off)` | `private` | L608 |
-| `method` | `private uint ReadU32(uint off)` | `private` | L613 |
-| `method` | `private static uint CompositeComponentSize(ushort flags)` | `private` | L618 |
-| `method` | `private static void WriteU16(MemoryStream s, ushort v)` | `private` | L631 |
-| `method` | `private static void WriteI16(MemoryStream s, short v)` | `private` | L637 |
-| `method` | `private static void WriteU32(MemoryStream s, uint v)` | `private` | L642 |
-| `method` | `private static void PadTo4(MemoryStream s)` | `private` | L650 |
-| `method` | `private static uint Checksum(byte[] data)` | `private` | L656 |
-| `method` | `private static int HighestPowerOfTwo(int value)` | `private` | L672 |
-| `method` | `private static int Log2(int value)` | `private` | L680 |
+| `field` | `private static readonly byte[] EmptyBytes` | `private` | L180 |
+| `field` | `private readonly byte[] _raw` | `private` | L181 |
+| `field` | `private readonly uint _sfntVersion` | `private` | L182 |
+| `field` | `private readonly Dictionary<string, TableRecord> _tables` | `private` | L183 |
+| `constructor` | `private SfntFont(byte[] raw, uint sfntVersion, Dictionary<string, TableRecord> tables)` | `private` | L185 |
+| `method` | `public static SfntFont Parse(byte[] raw)` | `public` | L197 |
+| `method` | `public Dictionary<int, ushort> ReadBestCmap()` | `public` | L247 |
+| `method` | `public void AddCompositeClosure(HashSet<ushort> glyphIds)` | `public` | L307 |
+| `method` | `public byte[] BuildSubset(             ushort[] oldGlyphIds,             Dictionary<ushort, ushort> oldToNew,             Dictionary<int, ushort> unicodeToOldGlyph         )` | `public` | L349 |
+| `method` | `private Dictionary<string, byte[]> CopyTables()` | `private` | L405 |
+| `method` | `private uint[] ReadLoca()` | `private` | L416 |
+| `method` | `private byte[] BuildHmtx(ushort[] oldGlyphIds, out ushort numberOfHMetrics)` | `private` | L431 |
+| `method` | `private static byte[] BuildLoca(List<uint> loca, bool longFormat)` | `private` | L463 |
+| `method` | `private static byte[] BuildPost3()` | `private` | L476 |
+| `method` | `private static byte[] PatchHead(byte[] head, bool longLoca)` | `private` | L485 |
+| `method` | `private static byte[] PatchMaxp(byte[] maxp, ushort glyphCount)` | `private` | L494 |
+| `method` | `private static byte[] PatchHhea(byte[] hhea, ushort hMetrics)` | `private` | L501 |
+| `method` | `private static void RewriteCompositeGlyphIds(             byte[] glyph,             Dictionary<ushort, ushort> oldToNew         )` | `private` | L508 |
+| `method` | `private byte[] Assemble(Dictionary<string, byte[]> tables)` | `private` | L527 |
+| `method` | `private void ReadCmap4(uint off, Dictionary<int, ushort> result)` | `private` | L570 |
+| `method` | `private void ReadCmap12(uint off, Dictionary<int, ushort> result)` | `private` | L614 |
+| `method` | `private byte[] Slice(uint offset, uint length)` | `private` | L634 |
+| `method` | `private ushort ReadU16(uint off)` | `private` | L641 |
+| `method` | `private short ReadI16(uint off)` | `private` | L646 |
+| `method` | `private uint ReadU32(uint off)` | `private` | L651 |
+| `method` | `private static uint CompositeComponentSize(ushort flags)` | `private` | L656 |
+| `method` | `private static void WriteU16(MemoryStream s, ushort v)` | `private` | L669 |
+| `method` | `private static void WriteI16(MemoryStream s, short v)` | `private` | L675 |
+| `method` | `private static void WriteU32(MemoryStream s, uint v)` | `private` | L680 |
+| `method` | `private static void PadTo4(MemoryStream s)` | `private` | L688 |
+| `method` | `private static uint Checksum(byte[] data)` | `private` | L694 |
+| `method` | `private static int HighestPowerOfTwo(int value)` | `private` | L710 |
+| `method` | `private static int Log2(int value)` | `private` | L718 |
 
 ### `DotPdfium.Extensions.TableRecord`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L692`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L692)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs:L730`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L730)
 
 ```csharp
 internal sealed class TableRecord
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public readonly string Tag` | `public` | L694 |
-| `field` | `public readonly uint Checksum` | `public` | L695 |
-| `field` | `public readonly uint Offset` | `public` | L696 |
-| `field` | `public readonly uint Length` | `public` | L697 |
-| `constructor` | `public TableRecord(string tag, uint checksum, uint offset, uint length)` | `public` | L699 |
+| `field` | `public readonly string Tag` | `public` | L735 |
+| `field` | `public readonly uint Checksum` | `public` | L739 |
+| `field` | `public readonly uint Offset` | `public` | L743 |
+| `field` | `public readonly uint Length` | `public` | L747 |
+| `constructor` | `public TableRecord(string tag, uint checksum, uint offset, uint length)` | `public` | L756 |
 
 ### `DotPdfium.Fonts.PdfFontResolver`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Fonts/PdfFontResolver.cs:L13`](src/DotPdfium.Core/Fonts/PdfFontResolver.cs#L13)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Fonts/PdfFontResolver.cs:L13`](src/DotPdfium.Core/Fonts/PdfFontResolver.cs#L13)
 
 ```csharp
 internal sealed class PdfFontResolver
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly ReaderWriterLockSlim _lock` | `private` | L15 |
 | `field` | `private readonly Dictionary<string, PdfSystemFont> _fonts` | `private` | L16 |
 | `field` | `private readonly Dictionary<string, PdfSystemFont> _fontsByPath` | `private` | L20 |
 | `field` | `private readonly List<PdfSystemFont> _items` | `private` | L28 |
 | `field` | `private  bool _defaultWasSet` | `private` | L29 |
-| `property` | `public PdfSystemFont DefaultFont` | `public` | L31 |
-| `method` | `public static PdfFontResolver CreateDefault(Action<string, Exception> onError = null)` | `public` | L34 |
-| `property` | `public PdfSystemFont[] Fonts` | `public` | L41 |
-| `method` | `public PdfSystemFont RegisterSubstitutionFont(string fontPath, params string[] aliases)` | `public` | L70 |
-| `method` | `public int RegisterDirectory(             string directory,             bool recursive = true,             Action<string, Exception> onError = null         )` | `public` | L146 |
-| `method` | `public int RegisterSystemFonts(Action<string, Exception> onError = null)` | `public` | L181 |
-| `method` | `public PdfSystemFont FindFont(string name, string familyName = null)` | `public` | L206 |
-| `method` | `public void SetMapping(string alias, PdfSystemFont font)` | `public` | L222 |
-| `method` | `public void SetDefaultFont(PdfSystemFont font)` | `public` | L239 |
-| `method` | `private void SelectPreferredDefault()` | `private` | L255 |
-| `method` | `private bool TryFind(string name, out PdfSystemFont font)` | `private` | L287 |
-| `method` | `private void AddName(string name, PdfSystemFont font, bool overwrite)` | `private` | L299 |
-| `method` | `private static string NormalizeName(string value)` | `private` | L308 |
-| `method` | `private static void AddDirectory(ISet<string> directories, string path)` | `private` | L311 |
-| `method` | `private static string First(Dictionary<int, string> names, int id)` | `private` | L317 |
-| `method` | `private static Dictionary<int, string> ReadNames(byte[] data)` | `private` | L323 |
+| `property` | `public PdfSystemFont DefaultFont` | `public` | L34 |
+| `method` | `public static PdfFontResolver CreateDefault(Action<string, Exception> onError = null)` | `public` | L37 |
+| `property` | `public PdfSystemFont[] Fonts` | `public` | L47 |
+| `method` | `public PdfSystemFont RegisterSubstitutionFont(string fontPath, params string[] aliases)` | `public` | L76 |
+| `method` | `public int RegisterDirectory(             string directory,             bool recursive = true,             Action<string, Exception> onError = null         )` | `public` | L159 |
+| `method` | `public int RegisterSystemFonts(Action<string, Exception> onError = null)` | `public` | L194 |
+| `method` | `public PdfSystemFont FindFont(string name, string familyName = null)` | `public` | L225 |
+| `method` | `public void SetMapping(string alias, PdfSystemFont font)` | `public` | L246 |
+| `method` | `public void SetDefaultFont(PdfSystemFont font)` | `public` | L267 |
+| `method` | `private void SelectPreferredDefault()` | `private` | L283 |
+| `method` | `private bool TryFind(string name, out PdfSystemFont font)` | `private` | L315 |
+| `method` | `private void AddName(string name, PdfSystemFont font, bool overwrite)` | `private` | L327 |
+| `method` | `private static string NormalizeName(string value)` | `private` | L336 |
+| `method` | `private static void AddDirectory(ISet<string> directories, string path)` | `private` | L339 |
+| `method` | `private static string First(Dictionary<int, string> names, int id)` | `private` | L345 |
+| `method` | `private static Dictionary<int, string> ReadNames(byte[] data)` | `private` | L351 |
 
 ### `DotPdfium.Fonts.PdfSystemFont`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Fonts/PdfSystemFont.cs:L9`](src/DotPdfium.Core/Fonts/PdfSystemFont.cs#L9)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Fonts/PdfSystemFont.cs:L9`](src/DotPdfium.Core/Fonts/PdfSystemFont.cs#L9)
 
 ```csharp
 internal sealed class PdfSystemFont
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  byte[] _data` | `private` | L11 |
 | `field` | `private readonly object _dataSync` | `private` | L12 |
 | `constructor` | `internal PdfSystemFont(string path, string familyName, string faceName, string styleName)` | `internal` | L14 |
-| `property` | `public string FilePath` | `public` | L22 |
-| `property` | `public string FamilyName` | `public` | L23 |
-| `property` | `public string FaceName` | `public` | L24 |
-| `property` | `public string StyleName` | `public` | L25 |
-| `property` | `public PdfCharacterSetTypes CharacterSet` | `public` | L26 |
-| `method` | `internal byte[] GetData()` | `internal` | L29 |
-| `method` | `internal byte[] GetTable(uint tag)` | `internal` | L41 |
-| `method` | `internal static ushort ReadUInt16(byte[] data, int offset)` | `internal` | L68 |
-| `method` | `internal static uint ReadUInt32(byte[] data, int offset)` | `internal` | L71 |
+| `property` | `public string FilePath` | `public` | L25 |
+| `property` | `public string FamilyName` | `public` | L29 |
+| `property` | `public string FaceName` | `public` | L33 |
+| `property` | `public string StyleName` | `public` | L37 |
+| `property` | `public PdfCharacterSetTypes CharacterSet` | `public` | L41 |
+| `method` | `internal byte[] GetData()` | `internal` | L44 |
+| `method` | `internal byte[] GetTable(uint tag)` | `internal` | L56 |
+| `method` | `internal static ushort ReadUInt16(byte[] data, int offset)` | `internal` | L83 |
+| `method` | `internal static uint ReadUInt32(byte[] data, int offset)` | `internal` | L86 |
 
 ### `DotPdfium.Fonts.PdfSystemFontInfo`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Fonts/PdfSystemFontInfo.cs:L15`](src/DotPdfium.Core/Fonts/PdfSystemFontInfo.cs#L15)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Fonts/PdfSystemFontInfo.cs:L15`](src/DotPdfium.Core/Fonts/PdfSystemFontInfo.cs#L15)
 
 ```csharp
 internal sealed class PdfSystemFontInfo
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private static readonly object InstallSync` | `private` | L17 |
 | `field` | `private static PdfSystemFontInfo _installedProvider` | `private` | L18 |
@@ -468,30 +470,30 @@ internal sealed class PdfSystemFontInfo
 | `field` | `private readonly FpdfSysfontinfo _callbacks` | `private` | L20 |
 | `field` | `private  IntPtr _nativeInfo` | `private` | L21 |
 | `field` | `private  bool _installed` | `private` | L22 |
-| `constructor` | `public PdfSystemFontInfo(PdfFontResolver environment)` | `public` | L24 |
-| `property` | `public PdfFontResolver Environment` | `public` | L41 |
-| `property` | `public bool IsInstalled` | `public` | L42 |
-| `method` | `public void Install()` | `public` | L44 |
-| `method` | `private void EnumFonts(IntPtr _, IntPtr mapper)` | `private` | L56 |
-| `method` | `private IntPtr MapFont(             IntPtr _,             int weight,             int italic,             int charset,             int pitchFamily,             IntPtr face,             IntPtr exact         )` | `private` | L69 |
-| `method` | `private IntPtr GetFont(IntPtr _, IntPtr face)` | `private` | L92 |
-| `method` | `private static IntPtr CreateHandle(PdfSystemFont font)` | `private` | L106 |
-| `method` | `private static PdfSystemFont FontFromHandle(IntPtr handle)` | `private` | L111 |
-| `method` | `private UIntPtr GetFontData(             IntPtr _,             IntPtr handle,             uint table,             IntPtr buffer,             UIntPtr bufferSize         )` | `private` | L125 |
-| `method` | `private UIntPtr GetFaceName(IntPtr _, IntPtr handle, IntPtr buffer, UIntPtr bufferSize)` | `private` | L150 |
-| `method` | `private int GetFontCharset(IntPtr _, IntPtr handle)` | `private` | L169 |
-| `method` | `private static void DeleteFont(IntPtr _, IntPtr handle)` | `private` | L175 |
-| `method` | `public void Dispose()` | `public` | L188 |
-| `method` | `private void ThrowIfDisposed()` | `private` | L207 |
+| `constructor` | `public PdfSystemFontInfo(PdfFontResolver environment)` | `public` | L28 |
+| `property` | `public PdfFontResolver Environment` | `public` | L48 |
+| `property` | `public bool IsInstalled` | `public` | L52 |
+| `method` | `public void Install()` | `public` | L57 |
+| `method` | `private void EnumFonts(IntPtr _, IntPtr mapper)` | `private` | L69 |
+| `method` | `private IntPtr MapFont(             IntPtr _,             int weight,             int italic,             int charset,             int pitchFamily,             IntPtr face,             IntPtr exact         )` | `private` | L82 |
+| `method` | `private IntPtr GetFont(IntPtr _, IntPtr face)` | `private` | L105 |
+| `method` | `private static IntPtr CreateHandle(PdfSystemFont font)` | `private` | L119 |
+| `method` | `private static PdfSystemFont FontFromHandle(IntPtr handle)` | `private` | L124 |
+| `method` | `private UIntPtr GetFontData(             IntPtr _,             IntPtr handle,             uint table,             IntPtr buffer,             UIntPtr bufferSize         )` | `private` | L138 |
+| `method` | `private UIntPtr GetFaceName(IntPtr _, IntPtr handle, IntPtr buffer, UIntPtr bufferSize)` | `private` | L163 |
+| `method` | `private int GetFontCharset(IntPtr _, IntPtr handle)` | `private` | L182 |
+| `method` | `private static void DeleteFont(IntPtr _, IntPtr handle)` | `private` | L188 |
+| `method` | `public void Dispose()` | `public` | L204 |
+| `method` | `private void ThrowIfDisposed()` | `private` | L223 |
 
 ### `DotPdfium.Forms.PdfForm`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Forms/PdfForm.cs:L14`](src/DotPdfium.Core/Forms/PdfForm.cs#L14)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Forms/PdfForm.cs:L14`](src/DotPdfium.Core/Forms/PdfForm.cs#L14)
 
 ```csharp
 internal  class PdfForm
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _doc` | `private` | L16 |
 | `constructor` | `internal PdfForm(PdfDocument doc)` | `internal` | L18 |
@@ -502,13 +504,13 @@ internal  class PdfForm
 | `method` | `public void ClearFocus()` | `public` | L96 |
 
 ### `DotPdfium.Forms.PdfFormField`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Forms/PdfFormField.cs:L13`](src/DotPdfium.Core/Forms/PdfFormField.cs#L13)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Forms/PdfFormField.cs:L13`](src/DotPdfium.Core/Forms/PdfFormField.cs#L13)
 
 ```csharp
 internal  class PdfFormField
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfPage _page` | `private` | L15 |
 | `field` | `private readonly PdfAnnotation _annot` | `private` | L16 |
@@ -528,66 +530,66 @@ internal  class PdfFormField
 | `method` | `public void SetSelectedIndex(int index)` | `public` | L127 |
 
 ### `DotPdfium.Internal.ArrayShim`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Internal/Net40Polyfills.cs:L95`](src/DotPdfium.Core/Internal/Net40Polyfills.cs#L95)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Internal/Net40Polyfills.cs:L105`](src/DotPdfium.Core/Internal/Net40Polyfills.cs#L105)
 
 ```csharp
 internal static class ArrayShim
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]         public static T[] Empty<T>()` | `public` | L97 |
+| `method` | `[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]         public static T[] Empty<T>()` | `public` | L111 |
 
 ### `DotPdfium.Internal.CollectionExtensions`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Internal/Net40Polyfills.cs:L68`](src/DotPdfium.Core/Internal/Net40Polyfills.cs#L68)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Internal/Net40Polyfills.cs:L68`](src/DotPdfium.Core/Internal/Net40Polyfills.cs#L68)
 
 ```csharp
 internal static class CollectionExtensions
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]         public static System.Collections.Generic.IReadOnlyList<T> AsReadOnlyList<T>(this System.Collections.Generic.IList<T> list)` | `public` | L70 |
-| `method` | `[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]         public static System.Collections.Generic.IReadOnlyList<T> AsReadOnlyList<T>(this T[] array)` | `public` | L76 |
+| `method` | `[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]         public static System.Collections.Generic.IReadOnlyList<T> AsReadOnlyList<T>(this System.Collections.Generic.IList<T> list)` | `public` | L75 |
+| `method` | `[System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]         public static System.Collections.Generic.IReadOnlyList<T> AsReadOnlyList<T>(this T[] array)` | `public` | L86 |
 
 ### `DotPdfium.Internal.IPdfiumDocumentInternal`
-- **可见性**：`internal` | **Kind**：`interface` | **源码**：[`src/DotPdfium.Core/Internal/IPdfiumInternal.cs:L20`](src/DotPdfium.Core/Internal/IPdfiumInternal.cs#L20)
+- **Visibility**: `internal` | **Kind**: `interface` | **Source**: [`src/DotPdfium.Core/Internal/IPdfiumInternal.cs:L63`](src/DotPdfium.Core/Internal/IPdfiumInternal.cs#L63)
 
 ```csharp
 internal  interface IPdfiumDocumentInternal
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `FpdfDocumentT DocumentHandle` | `private` | L22 |
-| `property` | `IntPtr FormHandlePtr` | `private` | L23 |
-| `method` | `void DrawForm(IntPtr bitmapHandle, IPdfPage page, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L24 |
+| `property` | `FpdfDocumentT DocumentHandle` | `private` | L68 |
+| `property` | `IntPtr FormHandlePtr` | `private` | L72 |
+| `method` | `void DrawForm(IntPtr bitmapHandle, IPdfPage page, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L84 |
 
 ### `DotPdfium.Internal.IPdfiumPageInternal`
-- **可见性**：`internal` | **Kind**：`interface` | **源码**：[`src/DotPdfium.Core/Internal/IPdfiumInternal.cs:L9`](src/DotPdfium.Core/Internal/IPdfiumInternal.cs#L9)
+- **Visibility**: `internal` | **Kind**: `interface` | **Source**: [`src/DotPdfium.Core/Internal/IPdfiumInternal.cs:L9`](src/DotPdfium.Core/Internal/IPdfiumInternal.cs#L9)
 
 ```csharp
 internal  interface IPdfiumPageInternal
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `FpdfPageT PageHandle` | `private` | L11 |
-| `property` | `IPdfiumDocumentInternal DocumentInternal` | `private` | L12 |
-| `property` | `PdfPage AsPdfPage` | `private` | L13 |
-| `method` | `void RenderToHdc(IntPtr hdc, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L14 |
-| `method` | `void RenderToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L15 |
-| `method` | `void DrawFormToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L16 |
-| `method` | `byte[] GetDecodedThumbnailData()` | `private` | L17 |
+| `property` | `FpdfPageT PageHandle` | `private` | L14 |
+| `property` | `IPdfiumDocumentInternal DocumentInternal` | `private` | L18 |
+| `property` | `PdfPage AsPdfPage` | `private` | L22 |
+| `method` | `void RenderToHdc(IntPtr hdc, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L33 |
+| `method` | `void RenderToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L44 |
+| `method` | `void DrawFormToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L55 |
+| `method` | `byte[] GetDecodedThumbnailData()` | `private` | L60 |
 
 ### `DotPdfium.IO.PdfDocumentIO`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/IO/PdfDocumentIO.cs:L13`](src/DotPdfium.Core/IO/PdfDocumentIO.cs#L13)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/IO/PdfDocumentIO.cs:L13`](src/DotPdfium.Core/IO/PdfDocumentIO.cs#L13)
 
 ```csharp
 internal  class PdfDocumentIO
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _document` | `private` | L15 |
 | `constructor` | `internal PdfDocumentIO(PdfDocument document)` | `internal` | L17 |
@@ -599,352 +601,352 @@ internal  class PdfDocumentIO
 | `method` | `public bool CopyViewerPreferences(PdfDocument src_doc)` | `public` | L120 |
 
 ### `DotPdfium.Metadata.PdfDocumentMetadata`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Metadata/PdfDocumentMetadata.cs:L18`](src/DotPdfium.Core/Metadata/PdfDocumentMetadata.cs#L18)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Metadata/PdfDocumentMetadata.cs:L18`](src/DotPdfium.Core/Metadata/PdfDocumentMetadata.cs#L18)
 
 ```csharp
 internal  class PdfDocumentMetadata
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _document` | `private` | L20 |
 | `field` | `private static readonly Regex PdfDateRegex` | `private` | L24 |
 | `constructor` | `internal PdfDocumentMetadata(PdfDocument document)` | `internal` | L29 |
-| `property` | `public string Title` | `public` | L34 |
-| `property` | `public string Author` | `public` | L35 |
-| `property` | `public string Subject` | `public` | L36 |
-| `property` | `public string Keywords` | `public` | L37 |
-| `property` | `public string Creator` | `public` | L38 |
-| `property` | `public string Producer` | `public` | L39 |
-| `property` | `public DateTime? CreationDate` | `public` | L40 |
-| `property` | `public DateTime? ModificationDate` | `public` | L41 |
-| `property` | `public string FileVersion` | `public` | L42 |
-| `property` | `public int FileVersionNumber` | `public` | L43 |
-| `property` | `public string Language` | `public` | L44 |
-| `method` | `public string GetCustom(string key)` | `public` | L45 |
-| `method` | `public Information GetInformation()` | `public` | L51 |
-| `method` | `public string GetMetaText(string tag)` | `public` | L75 |
-| `method` | `public int GetFileVersion()` | `public` | L84 |
-| `method` | `public string GetFileVersionString()` | `public` | L95 |
-| `method` | `public string GetFileIdentifier(PdfFileidType idType)` | `public` | L105 |
-| `method` | `public byte[] GetFileIdentifierBytes(PdfFileidType idType)` | `public` | L116 |
-| `method` | `public string GetPageLabel(int pageIndex)` | `public` | L126 |
-| `method` | `private DateTime? GetMetaTextAsDate(string tag)` | `private` | L135 |
+| `property` | `public string Title` | `public` | L37 |
+| `property` | `public string Author` | `public` | L41 |
+| `property` | `public string Subject` | `public` | L45 |
+| `property` | `public string Keywords` | `public` | L49 |
+| `property` | `public string Creator` | `public` | L53 |
+| `property` | `public string Producer` | `public` | L57 |
+| `property` | `public DateTime? CreationDate` | `public` | L61 |
+| `property` | `public DateTime? ModificationDate` | `public` | L65 |
+| `property` | `public string FileVersion` | `public` | L69 |
+| `property` | `public int FileVersionNumber` | `public` | L73 |
+| `property` | `public string Language` | `public` | L77 |
+| `method` | `public string GetCustom(string key)` | `public` | L83 |
+| `method` | `public Information GetInformation()` | `public` | L89 |
+| `method` | `public string GetMetaText(string tag)` | `public` | L113 |
+| `method` | `public int GetFileVersion()` | `public` | L122 |
+| `method` | `public string GetFileVersionString()` | `public` | L133 |
+| `method` | `public string GetFileIdentifier(PdfFileidType idType)` | `public` | L143 |
+| `method` | `public byte[] GetFileIdentifierBytes(PdfFileidType idType)` | `public` | L154 |
+| `method` | `public string GetPageLabel(int pageIndex)` | `public` | L164 |
+| `method` | `private DateTime? GetMetaTextAsDate(string tag)` | `private` | L173 |
 
 ### `DotPdfium.Native.AutoPinner`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/AutoPinner.cs:L6`](src/DotPdfium.Core/Native/AutoPinner.cs#L6)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/AutoPinner.cs:L6`](src/DotPdfium.Core/Native/AutoPinner.cs#L6)
 
 ```csharp
 internal  class AutoPinner
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  GCHandle _pinnedArray` | `private` | L8 |
-| `constructor` | `public AutoPinner(Object obj)` | `public` | L10 |
-| `operator` | `public static implicit operator IntPtr(AutoPinner ap)` | `public` | L15 |
-| `method` | `public void Dispose()` | `public` | L20 |
+| `constructor` | `public AutoPinner(Object obj)` | `public` | L14 |
+| `operator` | `public static implicit operator IntPtr(AutoPinner ap)` | `public` | L24 |
+| `method` | `public void Dispose()` | `public` | L32 |
 
 ### `DotPdfium.Native.IHandle<T>`
-- **可见性**：`internal` | **Kind**：`interface` | **源码**：[`src/DotPdfium.Core/Native/IHandle.cs:L3`](src/DotPdfium.Core/Native/IHandle.cs#L3)
+- **Visibility**: `internal` | **Kind**: `interface` | **Source**: [`src/DotPdfium.Core/Native/IHandle.cs:L3`](src/DotPdfium.Core/Native/IHandle.cs#L3)
 
 ```csharp
 internal  interface IHandle<T>
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `bool IsNull` | `private` | L5 |
-| `method` | `T SetToNull()` | `private` | L7 |
+| `property` | `bool IsNull` | `private` | L8 |
+| `method` | `T SetToNull()` | `private` | L14 |
 
 ### `DotPdfium.Native.NativeWrapper<T>`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/NativeWrapper.cs:L6`](src/DotPdfium.Core/Native/NativeWrapper.cs#L6)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/NativeWrapper.cs:L6`](src/DotPdfium.Core/Native/NativeWrapper.cs#L6)
 
 ```csharp
 internal abstract class NativeWrapper<T>
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `internal  bool _disposed` | `internal` | L9 |
 | `field` | `private  T _handle` | `private` | L10 |
 | `property` | `internal T Handle` | `internal` | L15 |
 | `property` | `internal bool HasValidHandle` | `internal` | L24 |
 | `property` | `public bool IsDisposed` | `public` | L30 |
-| `constructor` | `protected NativeWrapper(T handle)` | `protected` | L32 |
-| `constructor` | `protected NativeWrapper()` | `protected` | L37 |
-| `method` | `protected void SetHandle(T handle)` | `protected` | L39 |
-| `method` | `protected virtual void Dispose(bool disposing)` | `protected` | L49 |
-| `method` | `public void Close()` | `public` | L67 |
-| `method` | `public void Dispose()` | `public` | L72 |
+| `constructor` | `protected NativeWrapper(T handle)` | `protected` | L36 |
+| `constructor` | `protected NativeWrapper()` | `protected` | L44 |
+| `method` | `protected void SetHandle(T handle)` | `protected` | L50 |
+| `method` | `protected virtual void Dispose(bool disposing)` | `protected` | L60 |
+| `method` | `public void Close()` | `public` | L81 |
+| `method` | `public void Dispose()` | `public` | L89 |
 
 ### `DotPdfium.Native.PdfLibrary`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/PdfLibrary.cs:L6`](src/DotPdfium.Core/Native/PdfLibrary.cs#L6)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/PdfLibrary.cs:L6`](src/DotPdfium.Core/Native/PdfLibrary.cs#L6)
 
 ```csharp
 internal  class PdfLibrary
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private static readonly object _syncRoot` | `private` | L8 |
 | `field` | `private static PdfLibrary _library` | `private` | L9 |
-| `method` | `public static void EnsureLoaded()` | `public` | L11 |
-| `field` | `private  bool _disposed` | `private` | L19 |
-| `constructor` | `private PdfLibrary()` | `private` | L21 |
-| `method` | `public void Dispose()` | `public` | L31 |
-| `method` | `private void Dispose(bool disposing)` | `private` | L38 |
+| `method` | `public static void EnsureLoaded()` | `public` | L14 |
+| `field` | `private  bool _disposed` | `private` | L22 |
+| `constructor` | `private PdfLibrary()` | `private` | L24 |
+| `method` | `public void Dispose()` | `public` | L37 |
+| `method` | `private void Dispose(bool disposing)` | `private` | L44 |
 
 ### `DotPdfium.Native.Constant.Constants`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Constant/Constants.cs:L3`](src/DotPdfium.Core/Native/Constant/Constants.cs#L3)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Constant/Constants.cs:L3`](src/DotPdfium.Core/Native/Constant/Constants.cs#L3)
 
 ```csharp
 internal static class Constants
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public const int SW_ERASE` | `public` | L6 |
-| `field` | `public const int SW_SMOOTHSCROLL` | `public` | L7 |
-| `field` | `public const int WS_VSCROLL` | `public` | L8 |
-| `field` | `public const int WS_HSCROLL` | `public` | L9 |
-| `field` | `public const int WM_MOUSEWHEEL` | `public` | L10 |
-| `field` | `public const int SB_HORZ` | `public` | L11 |
-| `field` | `public const int SB_VERT` | `public` | L12 |
-| `field` | `public const int SW_INVALIDATE` | `public` | L13 |
-| `field` | `public const int SW_SCROLLCHILDREN` | `public` | L14 |
-| `field` | `public const int SB_LINEUP` | `public` | L15 |
-| `field` | `public const int SB_LINELEFT` | `public` | L16 |
-| `field` | `public const int SB_LINEDOWN` | `public` | L17 |
-| `field` | `public const int SB_LINERIGHT` | `public` | L18 |
-| `field` | `public const int SB_PAGEUP` | `public` | L19 |
-| `field` | `public const int SB_PAGELEFT` | `public` | L20 |
-| `field` | `public const int SB_PAGEDOWN` | `public` | L21 |
-| `field` | `public const int SB_PAGERIGHT` | `public` | L22 |
-| `field` | `public const int SB_THUMBPOSITION` | `public` | L23 |
-| `field` | `public const int SB_THUMBTRACK` | `public` | L24 |
-| `field` | `public const int SB_TOP` | `public` | L25 |
-| `field` | `public const int SB_LEFT` | `public` | L26 |
-| `field` | `public const int SB_BOTTOM` | `public` | L27 |
-| `field` | `public const int SB_RIGHT` | `public` | L28 |
-| `field` | `public const int SB_ENDSCROLL` | `public` | L29 |
-| `field` | `public const int WM_HSCROLL` | `public` | L30 |
-| `field` | `public const int WM_VSCROLL` | `public` | L31 |
-| `field` | `public const int WM_SETCURSOR` | `public` | L32 |
-| `field` | `public const int SIF_TRACKPOS` | `public` | L33 |
-| `field` | `public const int SIF_RANGE` | `public` | L34 |
-| `field` | `public const int SIF_POS` | `public` | L35 |
-| `field` | `public const int SIF_PAGE` | `public` | L36 |
-| `field` | `public const int SIF_ALL` | `public` | L37 |
-| `field` | `public const int LOGPIXELSX` | `public` | L38 |
-| `field` | `public const int LOGPIXELSY` | `public` | L39 |
-| `field` | `public const int GM_ADVANCED` | `public` | L40 |
-| `field` | `public const int MWT_LEFTMULTIPLY` | `public` | L41 |
+| `field` | `public const int SW_ERASE` | `public` | L9 |
+| `field` | `public const int SW_SMOOTHSCROLL` | `public` | L13 |
+| `field` | `public const int WS_VSCROLL` | `public` | L17 |
+| `field` | `public const int WS_HSCROLL` | `public` | L21 |
+| `field` | `public const int WM_MOUSEWHEEL` | `public` | L25 |
+| `field` | `public const int SB_HORZ` | `public` | L29 |
+| `field` | `public const int SB_VERT` | `public` | L33 |
+| `field` | `public const int SW_INVALIDATE` | `public` | L37 |
+| `field` | `public const int SW_SCROLLCHILDREN` | `public` | L41 |
+| `field` | `public const int SB_LINEUP` | `public` | L45 |
+| `field` | `public const int SB_LINELEFT` | `public` | L49 |
+| `field` | `public const int SB_LINEDOWN` | `public` | L53 |
+| `field` | `public const int SB_LINERIGHT` | `public` | L57 |
+| `field` | `public const int SB_PAGEUP` | `public` | L61 |
+| `field` | `public const int SB_PAGELEFT` | `public` | L65 |
+| `field` | `public const int SB_PAGEDOWN` | `public` | L69 |
+| `field` | `public const int SB_PAGERIGHT` | `public` | L73 |
+| `field` | `public const int SB_THUMBPOSITION` | `public` | L77 |
+| `field` | `public const int SB_THUMBTRACK` | `public` | L81 |
+| `field` | `public const int SB_TOP` | `public` | L85 |
+| `field` | `public const int SB_LEFT` | `public` | L89 |
+| `field` | `public const int SB_BOTTOM` | `public` | L93 |
+| `field` | `public const int SB_RIGHT` | `public` | L97 |
+| `field` | `public const int SB_ENDSCROLL` | `public` | L101 |
+| `field` | `public const int WM_HSCROLL` | `public` | L105 |
+| `field` | `public const int WM_VSCROLL` | `public` | L109 |
+| `field` | `public const int WM_SETCURSOR` | `public` | L113 |
+| `field` | `public const int SIF_TRACKPOS` | `public` | L117 |
+| `field` | `public const int SIF_RANGE` | `public` | L121 |
+| `field` | `public const int SIF_POS` | `public` | L125 |
+| `field` | `public const int SIF_PAGE` | `public` | L129 |
+| `field` | `public const int SIF_ALL` | `public` | L133 |
+| `field` | `public const int LOGPIXELSX` | `public` | L137 |
+| `field` | `public const int LOGPIXELSY` | `public` | L141 |
+| `field` | `public const int GM_ADVANCED` | `public` | L145 |
+| `field` | `public const int MWT_LEFTMULTIPLY` | `public` | L149 |
 
 ### `DotPdfium.Native.Enums.BlendMode`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Enums/BlendMode.cs:L3`](src/DotPdfium.Core/Native/Enums/BlendMode.cs#L3)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Enums/BlendMode.cs:L3`](src/DotPdfium.Core/Native/Enums/BlendMode.cs#L3)
 
 ```csharp
 internal  class BlendMode
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public const string Color` | `public` | L8 |
-| `field` | `public const string ColorBurn` | `public` | L9 |
-| `field` | `public const string ColorDodge` | `public` | L10 |
-| `field` | `public const string Darken` | `public` | L11 |
-| `field` | `public const string Difference` | `public` | L12 |
-| `field` | `public const string Exclusion` | `public` | L13 |
-| `field` | `public const string HardLight` | `public` | L14 |
-| `field` | `public const string Hue` | `public` | L15 |
-| `field` | `public const string Lighten` | `public` | L16 |
-| `field` | `public const string Luminosity` | `public` | L17 |
-| `field` | `public const string Multiply` | `public` | L18 |
-| `field` | `public const string Normal` | `public` | L19 |
-| `field` | `public const string Overlay` | `public` | L20 |
-| `field` | `public const string Saturation` | `public` | L21 |
-| `field` | `public const string Screen` | `public` | L22 |
-| `field` | `public const string SoftLight` | `public` | L23 |
+| `field` | `public const string Color` | `public` | L11 |
+| `field` | `public const string ColorBurn` | `public` | L15 |
+| `field` | `public const string ColorDodge` | `public` | L19 |
+| `field` | `public const string Darken` | `public` | L23 |
+| `field` | `public const string Difference` | `public` | L27 |
+| `field` | `public const string Exclusion` | `public` | L31 |
+| `field` | `public const string HardLight` | `public` | L35 |
+| `field` | `public const string Hue` | `public` | L39 |
+| `field` | `public const string Lighten` | `public` | L43 |
+| `field` | `public const string Luminosity` | `public` | L47 |
+| `field` | `public const string Multiply` | `public` | L51 |
+| `field` | `public const string Normal` | `public` | L55 |
+| `field` | `public const string Overlay` | `public` | L59 |
+| `field` | `public const string Saturation` | `public` | L63 |
+| `field` | `public const string Screen` | `public` | L67 |
+| `field` | `public const string SoftLight` | `public` | L71 |
 
 ### `DotPdfium.Native.Enums.FileMapAccess`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/FileMapAccess.cs:L5`](src/DotPdfium.Core/Native/Enums/FileMapAccess.cs#L5)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/FileMapAccess.cs:L5`](src/DotPdfium.Core/Native/Enums/FileMapAccess.cs#L5)
 
 ```csharp
 internal  enum FileMapAccess
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `FileMapCopy = 0x0001` | `internal` | L8 |
-| `enum-member` | `FileMapWrite = 0x0002` | `internal` | L9 |
-| `enum-member` | `FileMapRead = 0x0004` | `internal` | L10 |
-| `enum-member` | `FileMapAllAccess = 0x001f` | `internal` | L11 |
-| `enum-member` | `FileMapExecute = 0x0020` | `internal` | L12 |
+| `enum-member` | `FileMapCopy = 0x0001` | `internal` | L11 |
+| `enum-member` | `FileMapWrite = 0x0002` | `internal` | L15 |
+| `enum-member` | `FileMapRead = 0x0004` | `internal` | L19 |
+| `enum-member` | `FileMapAllAccess = 0x001f` | `internal` | L23 |
+| `enum-member` | `FileMapExecute = 0x0020` | `internal` | L27 |
 
 ### `DotPdfium.Native.Enums.FileSystemFeature`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/FileSystemFeature.cs:L5`](src/DotPdfium.Core/Native/Enums/FileSystemFeature.cs#L5)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/FileSystemFeature.cs:L5`](src/DotPdfium.Core/Native/Enums/FileSystemFeature.cs#L5)
 
 ```csharp
 internal  enum FileSystemFeature
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `None = 0U` | `internal` | L8 |
-| `enum-member` | `CasePreservedNames = 2U` | `internal` | L13 |
-| `enum-member` | `CaseSensitiveSearch = 1U` | `internal` | L18 |
-| `enum-member` | `DaxVolume = 536870912U` | `internal` | L23 |
-| `enum-member` | `FileCompression = 16U` | `internal` | L28 |
-| `enum-member` | `NamedStreams = 262144U` | `internal` | L33 |
-| `enum-member` | `PersistentACLS = 8U` | `internal` | L38 |
-| `enum-member` | `ReadOnlyVolume = 524288U` | `internal` | L43 |
-| `enum-member` | `SequentialWriteOnce = 1048576U` | `internal` | L48 |
-| `enum-member` | `SupportsEncryption = 131072U` | `internal` | L53 |
-| `enum-member` | `SupportsExtendedAttributes = 8388608U` | `internal` | L60 |
-| `enum-member` | `SupportsHardLinks = 4194304U` | `internal` | L65 |
-| `enum-member` | `SupportsObjectIDs = 65536U` | `internal` | L70 |
-| `enum-member` | `SupportsOpenByFileId = 16777216U` | `internal` | L75 |
-| `enum-member` | `SupportsReparsePoints = 128U` | `internal` | L80 |
-| `enum-member` | `SupportsSparseFiles = 64U` | `internal` | L85 |
-| `enum-member` | `SupportsTransactions = 2097152U` | `internal` | L90 |
-| `enum-member` | `SupportsUsnJournal = 33554432U` | `internal` | L96 |
-| `enum-member` | `UnicodeOnDisk = 4U` | `internal` | L101 |
-| `enum-member` | `VolumeIsCompressed = 32768U` | `internal` | L106 |
-| `enum-member` | `VolumeQuotas = 32U` | `internal` | L111 |
+| `enum-member` | `None = 0U` | `internal` | L11 |
+| `enum-member` | `CasePreservedNames = 2U` | `internal` | L16 |
+| `enum-member` | `CaseSensitiveSearch = 1U` | `internal` | L21 |
+| `enum-member` | `DaxVolume = 536870912U` | `internal` | L26 |
+| `enum-member` | `FileCompression = 16U` | `internal` | L31 |
+| `enum-member` | `NamedStreams = 262144U` | `internal` | L36 |
+| `enum-member` | `PersistentACLS = 8U` | `internal` | L41 |
+| `enum-member` | `ReadOnlyVolume = 524288U` | `internal` | L46 |
+| `enum-member` | `SequentialWriteOnce = 1048576U` | `internal` | L51 |
+| `enum-member` | `SupportsEncryption = 131072U` | `internal` | L56 |
+| `enum-member` | `SupportsExtendedAttributes = 8388608U` | `internal` | L63 |
+| `enum-member` | `SupportsHardLinks = 4194304U` | `internal` | L68 |
+| `enum-member` | `SupportsObjectIDs = 65536U` | `internal` | L73 |
+| `enum-member` | `SupportsOpenByFileId = 16777216U` | `internal` | L78 |
+| `enum-member` | `SupportsReparsePoints = 128U` | `internal` | L83 |
+| `enum-member` | `SupportsSparseFiles = 64U` | `internal` | L88 |
+| `enum-member` | `SupportsTransactions = 2097152U` | `internal` | L93 |
+| `enum-member` | `SupportsUsnJournal = 33554432U` | `internal` | L99 |
+| `enum-member` | `UnicodeOnDisk = 4U` | `internal` | L104 |
+| `enum-member` | `VolumeIsCompressed = 32768U` | `internal` | L109 |
+| `enum-member` | `VolumeQuotas = 32U` | `internal` | L114 |
 
 ### `DotPdfium.Native.Enums.PdfActionTypes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfActionTypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfActionTypes.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfActionTypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfActionTypes.cs#L3)
 
 ```csharp
 internal  enum PdfActionTypes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `UnSupported = 0` | `internal` | L6 |
-| `enum-member` | `GoTo = 1` | `internal` | L9 |
-| `enum-member` | `ReMoteGoTo = 2` | `internal` | L12 |
-| `enum-member` | `URI = 3` | `internal` | L15 |
-| `enum-member` | `Launch = 4` | `internal` | L18 |
-| `enum-member` | `EmbeddedGoTo = 5` | `internal` | L21 |
+| `enum-member` | `UnSupported = 0` | `internal` | L9 |
+| `enum-member` | `GoTo = 1` | `internal` | L15 |
+| `enum-member` | `ReMoteGoTo = 2` | `internal` | L21 |
+| `enum-member` | `URI = 3` | `internal` | L27 |
+| `enum-member` | `Launch = 4` | `internal` | L33 |
+| `enum-member` | `EmbeddedGoTo = 5` | `internal` | L39 |
 
 ### `DotPdfium.Native.Enums.PdfAnnotationKeys`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfAnnotationKeys.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAnnotationKeys.cs#L3)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfAnnotationKeys.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAnnotationKeys.cs#L3)
 
 ```csharp
 internal  class PdfAnnotationKeys
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public const string kAuthorKey` | `public` | L5 |
-| `field` | `public const string kType` | `public` | L9 |
-| `field` | `public const string kSubtype` | `public` | L10 |
-| `field` | `public const string kRect` | `public` | L11 |
-| `field` | `public const string kContents` | `public` | L12 |
-| `field` | `public const string kP` | `public` | L13 |
-| `field` | `public const string kNM` | `public` | L14 |
-| `field` | `public const string kM` | `public` | L15 |
-| `field` | `public const string kF` | `public` | L16 |
-| `field` | `public const string kAP` | `public` | L17 |
-| `field` | `public const string kAS` | `public` | L18 |
-| `field` | `public const string kBorder` | `public` | L19 |
-| `field` | `public const string kC` | `public` | L20 |
-| `field` | `public const string kStructParent` | `public` | L21 |
-| `field` | `public const string kOC` | `public` | L22 |
-| `field` | `public const string kVertices` | `public` | L25 |
-| `field` | `public const string kInkList` | `public` | L28 |
-| `field` | `public const string kL` | `public` | L31 |
+| `field` | `public const string kAuthorKey` | `public` | L8 |
+| `field` | `public const string kType` | `public` | L15 |
+| `field` | `public const string kSubtype` | `public` | L19 |
+| `field` | `public const string kRect` | `public` | L23 |
+| `field` | `public const string kContents` | `public` | L27 |
+| `field` | `public const string kP` | `public` | L31 |
+| `field` | `public const string kNM` | `public` | L35 |
+| `field` | `public const string kM` | `public` | L39 |
+| `field` | `public const string kF` | `public` | L43 |
+| `field` | `public const string kAP` | `public` | L47 |
+| `field` | `public const string kAS` | `public` | L51 |
+| `field` | `public const string kBorder` | `public` | L55 |
+| `field` | `public const string kC` | `public` | L59 |
+| `field` | `public const string kStructParent` | `public` | L63 |
+| `field` | `public const string kOC` | `public` | L67 |
+| `field` | `public const string kVertices` | `public` | L73 |
+| `field` | `public const string kInkList` | `public` | L79 |
+| `field` | `public const string kL` | `public` | L85 |
 
 ### `DotPdfium.Native.Enums.PdfAnnotColorType`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfAnnotColorType.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAnnotColorType.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfAnnotColorType.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAnnotColorType.cs#L3)
 
 ```csharp
 internal  enum PdfAnnotColorType
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Color = 0` | `internal` | L5 |
-| `enum-member` | `InteriorColor = 1` | `internal` | L6 |
+| `enum-member` | `Color = 0` | `internal` | L8 |
+| `enum-member` | `InteriorColor = 1` | `internal` | L12 |
 
 ### `DotPdfium.Native.Enums.PdfAnnotSubtypes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfAnnotSubtypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAnnotSubtypes.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfAnnotSubtypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAnnotSubtypes.cs#L3)
 
 ```csharp
 internal  enum PdfAnnotSubtypes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `UnKnown = 0` | `internal` | L6 |
-| `enum-member` | `Text = 1` | `internal` | L9 |
-| `enum-member` | `Link = 2` | `internal` | L12 |
-| `enum-member` | `FreeText = 3` | `internal` | L15 |
-| `enum-member` | `Line = 4` | `internal` | L18 |
-| `enum-member` | `Square = 5` | `internal` | L21 |
-| `enum-member` | `Circle = 6` | `internal` | L24 |
-| `enum-member` | `Polygon = 7` | `internal` | L27 |
-| `enum-member` | `Plyline = 8` | `internal` | L30 |
-| `enum-member` | `Highlight = 9` | `internal` | L33 |
-| `enum-member` | `Underline = 10` | `internal` | L36 |
-| `enum-member` | `Squiggle = 11` | `internal` | L39 |
-| `enum-member` | `Strikeout = 12` | `internal` | L42 |
-| `enum-member` | `Stamp = 13` | `internal` | L45 |
-| `enum-member` | `Caret = 14` | `internal` | L48 |
-| `enum-member` | `Ink = 15` | `internal` | L51 |
-| `enum-member` | `Popup = 16` | `internal` | L54 |
-| `enum-member` | `FileAttachment = 17` | `internal` | L57 |
-| `enum-member` | `Sound = 18` | `internal` | L60 |
-| `enum-member` | `Movie = 19` | `internal` | L63 |
-| `enum-member` | `Widget = 20` | `internal` | L66 |
-| `enum-member` | `SCREEN = 21` | `internal` | L69 |
-| `enum-member` | `PrinterMark = 22` | `internal` | L72 |
-| `enum-member` | `TrapNet = 23` | `internal` | L75 |
-| `enum-member` | `Watermark = 24` | `internal` | L78 |
-| `enum-member` | `Threed = 25` | `internal` | L79 |
-| `enum-member` | `RichMedia = 26` | `internal` | L82 |
-| `enum-member` | `XFAwidget = 27` | `internal` | L83 |
-| `enum-member` | `Redact = 28` | `internal` | L84 |
+| `enum-member` | `UnKnown = 0` | `internal` | L9 |
+| `enum-member` | `Text = 1` | `internal` | L15 |
+| `enum-member` | `Link = 2` | `internal` | L21 |
+| `enum-member` | `FreeText = 3` | `internal` | L27 |
+| `enum-member` | `Line = 4` | `internal` | L33 |
+| `enum-member` | `Square = 5` | `internal` | L39 |
+| `enum-member` | `Circle = 6` | `internal` | L45 |
+| `enum-member` | `Polygon = 7` | `internal` | L51 |
+| `enum-member` | `Plyline = 8` | `internal` | L57 |
+| `enum-member` | `Highlight = 9` | `internal` | L63 |
+| `enum-member` | `Underline = 10` | `internal` | L69 |
+| `enum-member` | `Squiggle = 11` | `internal` | L75 |
+| `enum-member` | `Strikeout = 12` | `internal` | L81 |
+| `enum-member` | `Stamp = 13` | `internal` | L87 |
+| `enum-member` | `Caret = 14` | `internal` | L93 |
+| `enum-member` | `Ink = 15` | `internal` | L99 |
+| `enum-member` | `Popup = 16` | `internal` | L105 |
+| `enum-member` | `FileAttachment = 17` | `internal` | L111 |
+| `enum-member` | `Sound = 18` | `internal` | L117 |
+| `enum-member` | `Movie = 19` | `internal` | L123 |
+| `enum-member` | `Widget = 20` | `internal` | L129 |
+| `enum-member` | `SCREEN = 21` | `internal` | L135 |
+| `enum-member` | `PrinterMark = 22` | `internal` | L141 |
+| `enum-member` | `TrapNet = 23` | `internal` | L147 |
+| `enum-member` | `Watermark = 24` | `internal` | L153 |
+| `enum-member` | `Threed = 25` | `internal` | L157 |
+| `enum-member` | `RichMedia = 26` | `internal` | L163 |
+| `enum-member` | `XFAwidget = 27` | `internal` | L167 |
+| `enum-member` | `Redact = 28` | `internal` | L171 |
 
 ### `DotPdfium.Native.Enums.PdfAppearanceStreamModes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfAppearanceStreamModes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAppearanceStreamModes.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfAppearanceStreamModes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfAppearanceStreamModes.cs#L3)
 
 ```csharp
 internal  enum PdfAppearanceStreamModes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `Normal = 0` | `internal` | L9 |
 | `enum-member` | `Rollover = 1` | `internal` | L14 |
 | `enum-member` | `Down = 2` | `internal` | L19 |
 
 ### `DotPdfium.Native.Enums.PdfBitmapFormats`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfBitmapFormats.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfBitmapFormats.cs#L5)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfBitmapFormats.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfBitmapFormats.cs#L5)
 
 ```csharp
 internal  enum PdfBitmapFormats
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Unknown = 0` | `internal` | L9 |
-| `enum-member` | `Gray = 1` | `internal` | L12 |
-| `enum-member` | `BGR = 2` | `internal` | L15 |
-| `enum-member` | `BGRx = 3` | `internal` | L18 |
-| `enum-member` | `BGRA = 4` | `internal` | L21 |
-| `enum-member` | `BGRA_Premul = 5` | `internal` | L24 |
+| `enum-member` | `Unknown = 0` | `internal` | L12 |
+| `enum-member` | `Gray = 1` | `internal` | L18 |
+| `enum-member` | `BGR = 2` | `internal` | L24 |
+| `enum-member` | `BGRx = 3` | `internal` | L30 |
+| `enum-member` | `BGRA = 4` | `internal` | L36 |
+| `enum-member` | `BGRA_Premul = 5` | `internal` | L42 |
 
 ### `DotPdfium.Native.Enums.PdfCharacterSetTypes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfCharacterSetTypes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfCharacterSetTypes.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfCharacterSetTypes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfCharacterSetTypes.cs#L6)
 
 ```csharp
 internal  enum PdfCharacterSetTypes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `Ansi = 0` | `internal` | L11 |
 | `enum-member` | `Default = 1` | `internal` | L16 |
@@ -953,22 +955,22 @@ internal  enum PdfCharacterSetTypes
 | `enum-member` | `Hangeul = 129` | `internal` | L31 |
 | `enum-member` | `GB2312 = 134` | `internal` | L36 |
 | `enum-member` | `ChineseBig5 = 136` | `internal` | L41 |
-| `enum-member` | `Greek = 161` | `internal` | L42 |
-| `enum-member` | `Vietnamese = 163` | `internal` | L43 |
-| `enum-member` | `Hebrew = 177` | `internal` | L44 |
-| `enum-member` | `Arabic = 178` | `internal` | L45 |
-| `enum-member` | `Cyrillic = 204` | `internal` | L46 |
-| `enum-member` | `Thai = 222` | `internal` | L47 |
-| `enum-member` | `Easterneuropean = 238` | `internal` | L48 |
+| `enum-member` | `Greek = 161` | `internal` | L45 |
+| `enum-member` | `Vietnamese = 163` | `internal` | L49 |
+| `enum-member` | `Hebrew = 177` | `internal` | L53 |
+| `enum-member` | `Arabic = 178` | `internal` | L57 |
+| `enum-member` | `Cyrillic = 204` | `internal` | L61 |
+| `enum-member` | `Thai = 222` | `internal` | L65 |
+| `enum-member` | `Easterneuropean = 238` | `internal` | L69 |
 
 ### `DotPdfium.Native.Enums.PdfCursorTypes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfCursorTypes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfCursorTypes.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfCursorTypes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfCursorTypes.cs#L6)
 
 ```csharp
 internal  enum PdfCursorTypes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `Arrow = 0` | `internal` | L11 |
 | `enum-member` | `NESW = 1` | `internal` | L16 |
@@ -978,498 +980,498 @@ internal  enum PdfCursorTypes
 | `enum-member` | `Hand = 5` | `internal` | L36 |
 
 ### `DotPdfium.Native.Enums.PdfData`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfData.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfData.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfData.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfData.cs#L3)
 
 ```csharp
 internal  enum PdfData
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Error = -1` | `internal` | L5 |
-| `enum-member` | `NotAvail = 0` | `internal` | L6 |
-| `enum-member` | `Avail = 1` | `internal` | L7 |
+| `enum-member` | `Error = -1` | `internal` | L8 |
+| `enum-member` | `NotAvail = 0` | `internal` | L12 |
+| `enum-member` | `Avail = 1` | `internal` | L16 |
 
 ### `DotPdfium.Native.Enums.PdfDestView`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfDestView.cs:L4`](src/DotPdfium.Core/Native/Enums/PdfDestView.cs#L4)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfDestView.cs:L4`](src/DotPdfium.Core/Native/Enums/PdfDestView.cs#L4)
 
 ```csharp
 internal  enum PdfDestView
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `UnknownMode = 0` | `internal` | L6 |
-| `enum-member` | `XYZ = 1` | `internal` | L7 |
-| `enum-member` | `FIT = 2` | `internal` | L8 |
-| `enum-member` | `FITH = 3` | `internal` | L9 |
-| `enum-member` | `FITV = 4` | `internal` | L10 |
-| `enum-member` | `FITR = 5` | `internal` | L11 |
-| `enum-member` | `FITB = 6` | `internal` | L12 |
-| `enum-member` | `FITBH = 7` | `internal` | L13 |
-| `enum-member` | `FITBV = 8` | `internal` | L14 |
+| `enum-member` | `UnknownMode = 0` | `internal` | L9 |
+| `enum-member` | `XYZ = 1` | `internal` | L13 |
+| `enum-member` | `FIT = 2` | `internal` | L17 |
+| `enum-member` | `FITH = 3` | `internal` | L21 |
+| `enum-member` | `FITV = 4` | `internal` | L25 |
+| `enum-member` | `FITR = 5` | `internal` | L29 |
+| `enum-member` | `FITB = 6` | `internal` | L33 |
+| `enum-member` | `FITBH = 7` | `internal` | L37 |
+| `enum-member` | `FITBV = 8` | `internal` | L41 |
 
 ### `DotPdfium.Native.Enums.PdfDocAction`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfDocAction.cs:L9`](src/DotPdfium.Core/Native/Enums/PdfDocAction.cs#L9)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfDocAction.cs:L9`](src/DotPdfium.Core/Native/Enums/PdfDocAction.cs#L9)
 
 ```csharp
 internal  enum PdfDocAction
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `WC = 0x10` | `internal` | L11 |
-| `enum-member` | `WS = 0x11` | `internal` | L12 |
-| `enum-member` | `DS = 0x12` | `internal` | L13 |
-| `enum-member` | `WP = 0x13` | `internal` | L14 |
-| `enum-member` | `DP = 0x14` | `internal` | L15 |
+| `enum-member` | `WC = 0x10` | `internal` | L14 |
+| `enum-member` | `WS = 0x11` | `internal` | L18 |
+| `enum-member` | `DS = 0x12` | `internal` | L22 |
+| `enum-member` | `WP = 0x13` | `internal` | L26 |
+| `enum-member` | `DP = 0x14` | `internal` | L30 |
 
 ### `DotPdfium.Native.Enums.PdfDuplexType`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfDuplexType.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfDuplexType.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfDuplexType.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfDuplexType.cs#L3)
 
 ```csharp
 internal  enum PdfDuplexType
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `DuplexUndefined = 0` | `internal` | L5 |
-| `enum-member` | `Simplex = 1` | `internal` | L6 |
-| `enum-member` | `DuplexFlipShortEdge = 2` | `internal` | L7 |
-| `enum-member` | `DuplexFlipLongEdge = 3` | `internal` | L8 |
+| `enum-member` | `DuplexUndefined = 0` | `internal` | L8 |
+| `enum-member` | `Simplex = 1` | `internal` | L12 |
+| `enum-member` | `DuplexFlipShortEdge = 2` | `internal` | L16 |
+| `enum-member` | `DuplexFlipLongEdge = 3` | `internal` | L20 |
 
 ### `DotPdfium.Native.Enums.PdfError`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfError.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfError.cs#L5)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfError.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfError.cs#L5)
 
 ```csharp
 internal  enum PdfError
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Success = 0` | `internal` | L7 |
-| `enum-member` | `Unknown = 1` | `internal` | L10 |
-| `enum-member` | `File = 2` | `internal` | L13 |
-| `enum-member` | `Format = 3` | `internal` | L16 |
-| `enum-member` | `Password = 4` | `internal` | L19 |
-| `enum-member` | `Security = 5` | `internal` | L22 |
-| `enum-member` | `Page = 6` | `internal` | L25 |
-| `enum-member` | `XFALoad = 7` | `internal` | L28 |
-| `enum-member` | `XFALayout = 8` | `internal` | L31 |
+| `enum-member` | `Success = 0` | `internal` | L10 |
+| `enum-member` | `Unknown = 1` | `internal` | L16 |
+| `enum-member` | `File = 2` | `internal` | L22 |
+| `enum-member` | `Format = 3` | `internal` | L28 |
+| `enum-member` | `Password = 4` | `internal` | L34 |
+| `enum-member` | `Security = 5` | `internal` | L40 |
+| `enum-member` | `Page = 6` | `internal` | L46 |
+| `enum-member` | `XFALoad = 7` | `internal` | L52 |
+| `enum-member` | `XFALayout = 8` | `internal` | L58 |
 
 ### `DotPdfium.Native.Enums.PdfFillMode`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFillMode.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFillMode.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFillMode.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFillMode.cs#L3)
 
 ```csharp
 internal  enum PdfFillMode
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `None = 0` | `internal` | L5 |
-| `enum-member` | `Alternate = 1` | `internal` | L6 |
-| `enum-member` | `Winding = 2` | `internal` | L7 |
+| `enum-member` | `None = 0` | `internal` | L8 |
+| `enum-member` | `Alternate = 1` | `internal` | L12 |
+| `enum-member` | `Winding = 2` | `internal` | L16 |
 
 ### `DotPdfium.Native.Enums.PdfFlattenFlags`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFlattenFlags.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFlattenFlags.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFlattenFlags.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFlattenFlags.cs#L3)
 
 ```csharp
 internal  enum PdfFlattenFlags
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `NormalDisplay = 0` | `internal` | L8 |
 | `enum-member` | `FlatPrint = 1` | `internal` | L13 |
 
 ### `DotPdfium.Native.Enums.PdfFontBackendType`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFontBackendType.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFontBackendType.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFontBackendType.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFontBackendType.cs#L3)
 
 ```csharp
 internal  enum PdfFontBackendType
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `FreeType = 0` | `internal` | L6 |
-| `enum-member` | `Fontations = 1` | `internal` | L9 |
+| `enum-member` | `FreeType = 0` | `internal` | L9 |
+| `enum-member` | `Fontations = 1` | `internal` | L15 |
 
 ### `DotPdfium.Native.Enums.PdfFontTypes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFontTypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFontTypes.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFontTypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFontTypes.cs#L3)
 
 ```csharp
 internal  enum PdfFontTypes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Type1 = 1` | `internal` | L5 |
-| `enum-member` | `TrueType = 2` | `internal` | L6 |
+| `enum-member` | `Type1 = 1` | `internal` | L8 |
+| `enum-member` | `TrueType = 2` | `internal` | L12 |
 
 ### `DotPdfium.Native.Enums.PdfForm`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfForm.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfForm.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfForm.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfForm.cs#L3)
 
 ```csharp
 internal  enum PdfForm
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Error = -1` | `internal` | L5 |
-| `enum-member` | `NoTavail = 0` | `internal` | L6 |
-| `enum-member` | `Avail = 1` | `internal` | L7 |
-| `enum-member` | `NoTexist = 2` | `internal` | L8 |
+| `enum-member` | `Error = -1` | `internal` | L8 |
+| `enum-member` | `NoTavail = 0` | `internal` | L12 |
+| `enum-member` | `Avail = 1` | `internal` | L16 |
+| `enum-member` | `NoTexist = 2` | `internal` | L20 |
 
 ### `DotPdfium.Native.Enums.PdfFormField`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFormField.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFormField.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFormField.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFormField.cs#L3)
 
 ```csharp
 internal  enum PdfFormField
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Unknown = 0` | `internal` | L8 |
-| `enum-member` | `PushButton = 1` | `internal` | L9 |
-| `enum-member` | `CheckBox = 2` | `internal` | L10 |
-| `enum-member` | `RadioButton = 3` | `internal` | L11 |
-| `enum-member` | `ComboBox = 4` | `internal` | L12 |
-| `enum-member` | `ListBox = 5` | `internal` | L13 |
-| `enum-member` | `TextField = 6` | `internal` | L14 |
-| `enum-member` | `SignaTure = 7` | `internal` | L15 |
-| `enum-member` | `XFA = 8` | `internal` | L17 |
-| `enum-member` | `XFA_CheckBox = 9` | `internal` | L18 |
-| `enum-member` | `XFA_ComboBox = 10` | `internal` | L19 |
-| `enum-member` | `XFA_ImageField = 11` | `internal` | L20 |
-| `enum-member` | `XFA_ListBox = 12` | `internal` | L21 |
-| `enum-member` | `XFA_PushButton = 13` | `internal` | L22 |
-| `enum-member` | `XFA_SignaTure = 14` | `internal` | L23 |
-| `enum-member` | `XFA_TextField = 15` | `internal` | L24 |
+| `enum-member` | `Unknown = 0` | `internal` | L11 |
+| `enum-member` | `PushButton = 1` | `internal` | L15 |
+| `enum-member` | `CheckBox = 2` | `internal` | L19 |
+| `enum-member` | `RadioButton = 3` | `internal` | L23 |
+| `enum-member` | `ComboBox = 4` | `internal` | L27 |
+| `enum-member` | `ListBox = 5` | `internal` | L31 |
+| `enum-member` | `TextField = 6` | `internal` | L35 |
+| `enum-member` | `SignaTure = 7` | `internal` | L39 |
+| `enum-member` | `XFA = 8` | `internal` | L44 |
+| `enum-member` | `XFA_CheckBox = 9` | `internal` | L48 |
+| `enum-member` | `XFA_ComboBox = 10` | `internal` | L52 |
+| `enum-member` | `XFA_ImageField = 11` | `internal` | L56 |
+| `enum-member` | `XFA_ListBox = 12` | `internal` | L60 |
+| `enum-member` | `XFA_PushButton = 13` | `internal` | L64 |
+| `enum-member` | `XFA_SignaTure = 14` | `internal` | L68 |
+| `enum-member` | `XFA_TextField = 15` | `internal` | L72 |
 
 ### `DotPdfium.Native.Enums.PdfFormflags`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFormflags.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFormflags.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFormflags.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFormflags.cs#L3)
 
 ```csharp
 internal  enum PdfFormflags
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `None = 0` | `internal` | L7 |
-| `enum-member` | `ReadOnly = 1 << 0` | `internal` | L8 |
-| `enum-member` | `ReQuired = 1 << 1` | `internal` | L9 |
-| `enum-member` | `NoExport = 1 << 2` | `internal` | L10 |
-| `enum-member` | `TextMultiline = 1 << 12` | `internal` | L14 |
-| `enum-member` | `TextPassword = 1 << 13` | `internal` | L15 |
-| `enum-member` | `ChoiceCombo = 1 << 17` | `internal` | L19 |
-| `enum-member` | `ChoiceEdit = 1 << 18` | `internal` | L20 |
-| `enum-member` | `ChoiceMulitSelect = 1 << 21` | `internal` | L21 |
+| `enum-member` | `None = 0` | `internal` | L10 |
+| `enum-member` | `ReadOnly = 1 << 0` | `internal` | L14 |
+| `enum-member` | `ReQuired = 1 << 1` | `internal` | L18 |
+| `enum-member` | `NoExport = 1 << 2` | `internal` | L22 |
+| `enum-member` | `TextMultiline = 1 << 12` | `internal` | L29 |
+| `enum-member` | `TextPassword = 1 << 13` | `internal` | L33 |
+| `enum-member` | `ChoiceCombo = 1 << 17` | `internal` | L40 |
+| `enum-member` | `ChoiceEdit = 1 << 18` | `internal` | L44 |
+| `enum-member` | `ChoiceMulitSelect = 1 << 21` | `internal` | L48 |
 
 ### `DotPdfium.Native.Enums.PdfFwlEventFlags`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFwlEventFlags.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFwlEventFlags.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFwlEventFlags.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfFwlEventFlags.cs#L3)
 
 ```csharp
 internal  enum PdfFwlEventFlags
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `ShiftKey = 1 << 0` | `internal` | L5 |
-| `enum-member` | `ControlKey = 1 << 1` | `internal` | L6 |
-| `enum-member` | `AltKey = 1 << 2` | `internal` | L7 |
-| `enum-member` | `MetaKey = 1 << 3` | `internal` | L8 |
-| `enum-member` | `KeyPad = 1 << 4` | `internal` | L9 |
-| `enum-member` | `AutoRepeat = 1 << 5` | `internal` | L10 |
-| `enum-member` | `LeftButtonDown = 1 << 6` | `internal` | L11 |
-| `enum-member` | `MiddleButtonDown = 1 << 7` | `internal` | L12 |
-| `enum-member` | `RightButtonDown = 1 << 8` | `internal` | L13 |
+| `enum-member` | `ShiftKey = 1 << 0` | `internal` | L8 |
+| `enum-member` | `ControlKey = 1 << 1` | `internal` | L12 |
+| `enum-member` | `AltKey = 1 << 2` | `internal` | L16 |
+| `enum-member` | `MetaKey = 1 << 3` | `internal` | L20 |
+| `enum-member` | `KeyPad = 1 << 4` | `internal` | L24 |
+| `enum-member` | `AutoRepeat = 1 << 5` | `internal` | L28 |
+| `enum-member` | `LeftButtonDown = 1 << 6` | `internal` | L32 |
+| `enum-member` | `MiddleButtonDown = 1 << 7` | `internal` | L36 |
+| `enum-member` | `RightButtonDown = 1 << 8` | `internal` | L40 |
 
 ### `DotPdfium.Native.Enums.PdfFwlVkeyCodes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFwlVkeyCodes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfFwlVkeyCodes.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFwlVkeyCodes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfFwlVkeyCodes.cs#L6)
 
 ```csharp
 internal  enum PdfFwlVkeyCodes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Vkey_Back = 0x08` | `internal` | L8 |
-| `enum-member` | `Vkey_Tab = 0x09` | `internal` | L9 |
-| `enum-member` | `Vkey_NewLine = 0x0A` | `internal` | L10 |
-| `enum-member` | `Vkey_Clear = 0x0C` | `internal` | L11 |
-| `enum-member` | `Vkey_Return = 0x0D` | `internal` | L12 |
-| `enum-member` | `Vkey_Shift = 0x10` | `internal` | L13 |
-| `enum-member` | `Vkey_Control = 0x11` | `internal` | L14 |
-| `enum-member` | `Vkey_Menu = 0x12` | `internal` | L15 |
-| `enum-member` | `Vkey_Pause = 0x13` | `internal` | L16 |
-| `enum-member` | `Vkey_Capital = 0x14` | `internal` | L17 |
-| `enum-member` | `Vkey_Kana = 0x15` | `internal` | L18 |
-| `enum-member` | `Vkey_Hangul = 0x15` | `internal` | L19 |
-| `enum-member` | `Vkey_Junja = 0x17` | `internal` | L20 |
-| `enum-member` | `Vkey_Final = 0x18` | `internal` | L21 |
-| `enum-member` | `Vkey_Hanja = 0x19` | `internal` | L22 |
-| `enum-member` | `Vkey_Kanji = 0x19` | `internal` | L23 |
-| `enum-member` | `Vkey_Escape = 0x1B` | `internal` | L24 |
-| `enum-member` | `Vkey_Convert = 0x1C` | `internal` | L25 |
-| `enum-member` | `Vkey_NonConvert = 0x1D` | `internal` | L26 |
-| `enum-member` | `Vkey_Accept = 0x1E` | `internal` | L27 |
-| `enum-member` | `Vkey_ModeChange = 0x1F` | `internal` | L28 |
-| `enum-member` | `Vkey_Space = 0x20` | `internal` | L29 |
-| `enum-member` | `Vkey_Prior = 0x21` | `internal` | L30 |
-| `enum-member` | `Vkey_Next = 0x22` | `internal` | L31 |
-| `enum-member` | `Vkey_End = 0x23` | `internal` | L32 |
-| `enum-member` | `Vkey_Home = 0x24` | `internal` | L33 |
-| `enum-member` | `Vkey_Left = 0x25` | `internal` | L34 |
-| `enum-member` | `Vkey_Up = 0x26` | `internal` | L35 |
-| `enum-member` | `Vkey_Right = 0x27` | `internal` | L36 |
-| `enum-member` | `Vkey_Down = 0x28` | `internal` | L37 |
-| `enum-member` | `Vkey_Select = 0x29` | `internal` | L38 |
-| `enum-member` | `Vkey_Print = 0x2A` | `internal` | L39 |
-| `enum-member` | `Vkey_Execute = 0x2B` | `internal` | L40 |
-| `enum-member` | `Vkey_Snapshot = 0x2C` | `internal` | L41 |
-| `enum-member` | `Vkey_Insert = 0x2D` | `internal` | L42 |
-| `enum-member` | `Vkey_Delete = 0x2E` | `internal` | L43 |
-| `enum-member` | `Vkey_Help = 0x2F` | `internal` | L44 |
-| `enum-member` | `Vkey_0 = 0x30` | `internal` | L45 |
-| `enum-member` | `Vkey_1 = 0x31` | `internal` | L46 |
-| `enum-member` | `Vkey_2 = 0x32` | `internal` | L47 |
-| `enum-member` | `Vkey_3 = 0x33` | `internal` | L48 |
-| `enum-member` | `Vkey_4 = 0x34` | `internal` | L49 |
-| `enum-member` | `Vkey_5 = 0x35` | `internal` | L50 |
-| `enum-member` | `Vkey_6 = 0x36` | `internal` | L51 |
-| `enum-member` | `Vkey_7 = 0x37` | `internal` | L52 |
-| `enum-member` | `Vkey_8 = 0x38` | `internal` | L53 |
-| `enum-member` | `Vkey_9 = 0x39` | `internal` | L54 |
-| `enum-member` | `Vkey_A = 0x41` | `internal` | L55 |
-| `enum-member` | `Vkey_B = 0x42` | `internal` | L56 |
-| `enum-member` | `Vkey_C = 0x43` | `internal` | L57 |
-| `enum-member` | `Vkey_D = 0x44` | `internal` | L58 |
-| `enum-member` | `Vkey_E = 0x45` | `internal` | L59 |
-| `enum-member` | `Vkey_F = 0x46` | `internal` | L60 |
-| `enum-member` | `Vkey_G = 0x47` | `internal` | L61 |
-| `enum-member` | `Vkey_H = 0x48` | `internal` | L62 |
-| `enum-member` | `Vkey_I = 0x49` | `internal` | L63 |
-| `enum-member` | `Vkey_J = 0x4A` | `internal` | L64 |
-| `enum-member` | `Vkey_K = 0x4B` | `internal` | L65 |
-| `enum-member` | `Vkey_L = 0x4C` | `internal` | L66 |
-| `enum-member` | `Vkey_M = 0x4D` | `internal` | L67 |
-| `enum-member` | `Vkey_N = 0x4E` | `internal` | L68 |
-| `enum-member` | `Vkey_O = 0x4F` | `internal` | L69 |
-| `enum-member` | `Vkey_P = 0x50` | `internal` | L70 |
-| `enum-member` | `Vkey_Q = 0x51` | `internal` | L71 |
-| `enum-member` | `Vkey_R = 0x52` | `internal` | L72 |
-| `enum-member` | `Vkey_S = 0x53` | `internal` | L73 |
-| `enum-member` | `Vkey_T = 0x54` | `internal` | L74 |
-| `enum-member` | `Vkey_U = 0x55` | `internal` | L75 |
-| `enum-member` | `Vkey_V = 0x56` | `internal` | L76 |
-| `enum-member` | `Vkey_W = 0x57` | `internal` | L77 |
-| `enum-member` | `Vkey_X = 0x58` | `internal` | L78 |
-| `enum-member` | `Vkey_Y = 0x59` | `internal` | L79 |
-| `enum-member` | `Vkey_Z = 0x5A` | `internal` | L80 |
-| `enum-member` | `Vkey_LWin = 0x5B` | `internal` | L81 |
-| `enum-member` | `Vkey_Command = 0x5B` | `internal` | L82 |
-| `enum-member` | `Vkey_RWin = 0x5C` | `internal` | L83 |
-| `enum-member` | `Vkey_Apps = 0x5D` | `internal` | L84 |
-| `enum-member` | `Vkey_Sleep = 0x5F` | `internal` | L85 |
-| `enum-member` | `Vkey_NumPad0 = 0x60` | `internal` | L86 |
-| `enum-member` | `Vkey_NumPad1 = 0x61` | `internal` | L87 |
-| `enum-member` | `Vkey_NumPad2 = 0x62` | `internal` | L88 |
-| `enum-member` | `Vkey_NumPad3 = 0x63` | `internal` | L89 |
-| `enum-member` | `Vkey_NumPad4 = 0x64` | `internal` | L90 |
-| `enum-member` | `Vkey_NumPad5 = 0x65` | `internal` | L91 |
-| `enum-member` | `Vkey_NumPad6 = 0x66` | `internal` | L92 |
-| `enum-member` | `Vkey_NumPad7 = 0x67` | `internal` | L93 |
-| `enum-member` | `Vkey_NumPad8 = 0x68` | `internal` | L94 |
-| `enum-member` | `Vkey_NumPad9 = 0x69` | `internal` | L95 |
-| `enum-member` | `Vkey_Multiply = 0x6A` | `internal` | L96 |
-| `enum-member` | `Vkey_Add = 0x6B` | `internal` | L97 |
-| `enum-member` | `Vkey_Separator = 0x6C` | `internal` | L98 |
-| `enum-member` | `Vkey_Subtract = 0x6D` | `internal` | L99 |
-| `enum-member` | `Vkey_Decimal = 0x6E` | `internal` | L100 |
-| `enum-member` | `Vkey_Divide = 0x6F` | `internal` | L101 |
-| `enum-member` | `Vkey_F1 = 0x70` | `internal` | L102 |
-| `enum-member` | `Vkey_F2 = 0x71` | `internal` | L103 |
-| `enum-member` | `Vkey_F3 = 0x72` | `internal` | L104 |
-| `enum-member` | `Vkey_F4 = 0x73` | `internal` | L105 |
-| `enum-member` | `Vkey_F5 = 0x74` | `internal` | L106 |
-| `enum-member` | `Vkey_F6 = 0x75` | `internal` | L107 |
-| `enum-member` | `Vkey_F7 = 0x76` | `internal` | L108 |
-| `enum-member` | `Vkey_F8 = 0x77` | `internal` | L109 |
-| `enum-member` | `Vkey_F9 = 0x78` | `internal` | L110 |
-| `enum-member` | `Vkey_F10 = 0x79` | `internal` | L111 |
-| `enum-member` | `Vkey_F11 = 0x7A` | `internal` | L112 |
-| `enum-member` | `Vkey_F12 = 0x7B` | `internal` | L113 |
-| `enum-member` | `Vkey_F13 = 0x7C` | `internal` | L114 |
-| `enum-member` | `Vkey_F14 = 0x7D` | `internal` | L115 |
-| `enum-member` | `Vkey_F15 = 0x7E` | `internal` | L116 |
-| `enum-member` | `Vkey_F16 = 0x7F` | `internal` | L117 |
-| `enum-member` | `Vkey_F17 = 0x80` | `internal` | L118 |
-| `enum-member` | `Vkey_F18 = 0x81` | `internal` | L119 |
-| `enum-member` | `Vkey_F19 = 0x82` | `internal` | L120 |
-| `enum-member` | `Vkey_F20 = 0x83` | `internal` | L121 |
-| `enum-member` | `Vkey_F21 = 0x84` | `internal` | L122 |
-| `enum-member` | `Vkey_F22 = 0x85` | `internal` | L123 |
-| `enum-member` | `Vkey_F23 = 0x86` | `internal` | L124 |
-| `enum-member` | `Vkey_F24 = 0x87` | `internal` | L125 |
-| `enum-member` | `Vkey_NunLock = 0x90` | `internal` | L126 |
-| `enum-member` | `Vkey_Scroll = 0x91` | `internal` | L127 |
-| `enum-member` | `Vkey_LShift = 0xA0` | `internal` | L128 |
-| `enum-member` | `Vkey_RShift = 0xA1` | `internal` | L129 |
-| `enum-member` | `Vkey_LControl = 0xA2` | `internal` | L130 |
-| `enum-member` | `Vkey_RControl = 0xA3` | `internal` | L131 |
-| `enum-member` | `Vkey_LMenu = 0xA4` | `internal` | L132 |
-| `enum-member` | `Vkey_RMenu = 0xA5` | `internal` | L133 |
-| `enum-member` | `Vkey_BROWSER_Back = 0xA6` | `internal` | L134 |
-| `enum-member` | `Vkey_BROWSER_Forward = 0xA7` | `internal` | L135 |
-| `enum-member` | `Vkey_BROWSER_Refresh = 0xA8` | `internal` | L136 |
-| `enum-member` | `Vkey_BROWSER_Stop = 0xA9` | `internal` | L137 |
-| `enum-member` | `Vkey_BROWSER_Search = 0xAA` | `internal` | L138 |
-| `enum-member` | `Vkey_BROWSER_Favorites = 0xAB` | `internal` | L139 |
-| `enum-member` | `Vkey_BROWSER_Home = 0xAC` | `internal` | L140 |
-| `enum-member` | `Vkey_VOLUME_Mute = 0xAD` | `internal` | L141 |
-| `enum-member` | `Vkey_VOLUME_Down = 0xAE` | `internal` | L142 |
-| `enum-member` | `Vkey_VOLUME_Up = 0xAF` | `internal` | L143 |
-| `enum-member` | `Vkey_MEDIA_NEXT_Track = 0xB0` | `internal` | L144 |
-| `enum-member` | `Vkey_MEDIA_PREV_Track = 0xB1` | `internal` | L145 |
-| `enum-member` | `Vkey_MEDIA_Stop = 0xB2` | `internal` | L146 |
-| `enum-member` | `Vkey_MEDIA_PLAY_Pause = 0xB3` | `internal` | L147 |
-| `enum-member` | `Vkey_MEDIA_LAUNCH_Mail = 0xB4` | `internal` | L148 |
-| `enum-member` | `Vkey_MEDIA_LAUNCH_MEDIA_Select = 0xB5` | `internal` | L149 |
-| `enum-member` | `Vkey_MEDIA_LAUNCH_APP1 = 0xB6` | `internal` | L150 |
-| `enum-member` | `Vkey_MEDIA_LAUNCH_APP2 = 0xB7` | `internal` | L151 |
-| `enum-member` | `Vkey_OEM_1 = 0xBA` | `internal` | L152 |
-| `enum-member` | `Vkey_OEM_Plus = 0xBB` | `internal` | L153 |
-| `enum-member` | `Vkey_OEM_Comma = 0xBC` | `internal` | L154 |
-| `enum-member` | `Vkey_OEM_Minus = 0xBD` | `internal` | L155 |
-| `enum-member` | `Vkey_OEM_Period = 0xBE` | `internal` | L156 |
-| `enum-member` | `Vkey_OEM_2 = 0xBF` | `internal` | L157 |
-| `enum-member` | `Vkey_OEM_3 = 0xC0` | `internal` | L158 |
-| `enum-member` | `Vkey_OEM_4 = 0xDB` | `internal` | L159 |
-| `enum-member` | `Vkey_OEM_5 = 0xDC` | `internal` | L160 |
-| `enum-member` | `Vkey_OEM_6 = 0xDD` | `internal` | L161 |
-| `enum-member` | `Vkey_OEM_7 = 0xDE` | `internal` | L162 |
-| `enum-member` | `Vkey_OEM_8 = 0xDF` | `internal` | L163 |
-| `enum-member` | `Vkey_OEM_102 = 0xE2` | `internal` | L164 |
-| `enum-member` | `Vkey_ProcessKey = 0xE5` | `internal` | L165 |
-| `enum-member` | `Vkey_Packet = 0xE7` | `internal` | L166 |
-| `enum-member` | `Vkey_Attn = 0xF6` | `internal` | L167 |
-| `enum-member` | `Vkey_Crsel = 0xF7` | `internal` | L168 |
-| `enum-member` | `Vkey_Exsel = 0xF8` | `internal` | L169 |
-| `enum-member` | `Vkey_Ereof = 0xF9` | `internal` | L170 |
-| `enum-member` | `Vkey_Play = 0xFA` | `internal` | L171 |
-| `enum-member` | `Vkey_Zoom = 0xFB` | `internal` | L172 |
-| `enum-member` | `Vkey_NoName = 0xFC` | `internal` | L173 |
-| `enum-member` | `Vkey_PA1 = 0xFD` | `internal` | L174 |
-| `enum-member` | `Vkey_OEM_Clear = 0xFE` | `internal` | L175 |
-| `enum-member` | `Vkey_Unknown = 0` | `internal` | L176 |
+| `enum-member` | `Vkey_Back = 0x08` | `internal` | L11 |
+| `enum-member` | `Vkey_Tab = 0x09` | `internal` | L15 |
+| `enum-member` | `Vkey_NewLine = 0x0A` | `internal` | L19 |
+| `enum-member` | `Vkey_Clear = 0x0C` | `internal` | L23 |
+| `enum-member` | `Vkey_Return = 0x0D` | `internal` | L27 |
+| `enum-member` | `Vkey_Shift = 0x10` | `internal` | L31 |
+| `enum-member` | `Vkey_Control = 0x11` | `internal` | L35 |
+| `enum-member` | `Vkey_Menu = 0x12` | `internal` | L39 |
+| `enum-member` | `Vkey_Pause = 0x13` | `internal` | L43 |
+| `enum-member` | `Vkey_Capital = 0x14` | `internal` | L47 |
+| `enum-member` | `Vkey_Kana = 0x15` | `internal` | L51 |
+| `enum-member` | `Vkey_Hangul = 0x15` | `internal` | L55 |
+| `enum-member` | `Vkey_Junja = 0x17` | `internal` | L59 |
+| `enum-member` | `Vkey_Final = 0x18` | `internal` | L63 |
+| `enum-member` | `Vkey_Hanja = 0x19` | `internal` | L67 |
+| `enum-member` | `Vkey_Kanji = 0x19` | `internal` | L71 |
+| `enum-member` | `Vkey_Escape = 0x1B` | `internal` | L75 |
+| `enum-member` | `Vkey_Convert = 0x1C` | `internal` | L79 |
+| `enum-member` | `Vkey_NonConvert = 0x1D` | `internal` | L83 |
+| `enum-member` | `Vkey_Accept = 0x1E` | `internal` | L87 |
+| `enum-member` | `Vkey_ModeChange = 0x1F` | `internal` | L91 |
+| `enum-member` | `Vkey_Space = 0x20` | `internal` | L95 |
+| `enum-member` | `Vkey_Prior = 0x21` | `internal` | L99 |
+| `enum-member` | `Vkey_Next = 0x22` | `internal` | L103 |
+| `enum-member` | `Vkey_End = 0x23` | `internal` | L107 |
+| `enum-member` | `Vkey_Home = 0x24` | `internal` | L111 |
+| `enum-member` | `Vkey_Left = 0x25` | `internal` | L115 |
+| `enum-member` | `Vkey_Up = 0x26` | `internal` | L119 |
+| `enum-member` | `Vkey_Right = 0x27` | `internal` | L123 |
+| `enum-member` | `Vkey_Down = 0x28` | `internal` | L127 |
+| `enum-member` | `Vkey_Select = 0x29` | `internal` | L131 |
+| `enum-member` | `Vkey_Print = 0x2A` | `internal` | L135 |
+| `enum-member` | `Vkey_Execute = 0x2B` | `internal` | L139 |
+| `enum-member` | `Vkey_Snapshot = 0x2C` | `internal` | L143 |
+| `enum-member` | `Vkey_Insert = 0x2D` | `internal` | L147 |
+| `enum-member` | `Vkey_Delete = 0x2E` | `internal` | L151 |
+| `enum-member` | `Vkey_Help = 0x2F` | `internal` | L155 |
+| `enum-member` | `Vkey_0 = 0x30` | `internal` | L159 |
+| `enum-member` | `Vkey_1 = 0x31` | `internal` | L163 |
+| `enum-member` | `Vkey_2 = 0x32` | `internal` | L167 |
+| `enum-member` | `Vkey_3 = 0x33` | `internal` | L171 |
+| `enum-member` | `Vkey_4 = 0x34` | `internal` | L175 |
+| `enum-member` | `Vkey_5 = 0x35` | `internal` | L179 |
+| `enum-member` | `Vkey_6 = 0x36` | `internal` | L183 |
+| `enum-member` | `Vkey_7 = 0x37` | `internal` | L187 |
+| `enum-member` | `Vkey_8 = 0x38` | `internal` | L191 |
+| `enum-member` | `Vkey_9 = 0x39` | `internal` | L195 |
+| `enum-member` | `Vkey_A = 0x41` | `internal` | L199 |
+| `enum-member` | `Vkey_B = 0x42` | `internal` | L203 |
+| `enum-member` | `Vkey_C = 0x43` | `internal` | L207 |
+| `enum-member` | `Vkey_D = 0x44` | `internal` | L211 |
+| `enum-member` | `Vkey_E = 0x45` | `internal` | L215 |
+| `enum-member` | `Vkey_F = 0x46` | `internal` | L219 |
+| `enum-member` | `Vkey_G = 0x47` | `internal` | L223 |
+| `enum-member` | `Vkey_H = 0x48` | `internal` | L227 |
+| `enum-member` | `Vkey_I = 0x49` | `internal` | L231 |
+| `enum-member` | `Vkey_J = 0x4A` | `internal` | L235 |
+| `enum-member` | `Vkey_K = 0x4B` | `internal` | L239 |
+| `enum-member` | `Vkey_L = 0x4C` | `internal` | L243 |
+| `enum-member` | `Vkey_M = 0x4D` | `internal` | L247 |
+| `enum-member` | `Vkey_N = 0x4E` | `internal` | L251 |
+| `enum-member` | `Vkey_O = 0x4F` | `internal` | L255 |
+| `enum-member` | `Vkey_P = 0x50` | `internal` | L259 |
+| `enum-member` | `Vkey_Q = 0x51` | `internal` | L263 |
+| `enum-member` | `Vkey_R = 0x52` | `internal` | L267 |
+| `enum-member` | `Vkey_S = 0x53` | `internal` | L271 |
+| `enum-member` | `Vkey_T = 0x54` | `internal` | L275 |
+| `enum-member` | `Vkey_U = 0x55` | `internal` | L279 |
+| `enum-member` | `Vkey_V = 0x56` | `internal` | L283 |
+| `enum-member` | `Vkey_W = 0x57` | `internal` | L287 |
+| `enum-member` | `Vkey_X = 0x58` | `internal` | L291 |
+| `enum-member` | `Vkey_Y = 0x59` | `internal` | L295 |
+| `enum-member` | `Vkey_Z = 0x5A` | `internal` | L299 |
+| `enum-member` | `Vkey_LWin = 0x5B` | `internal` | L303 |
+| `enum-member` | `Vkey_Command = 0x5B` | `internal` | L307 |
+| `enum-member` | `Vkey_RWin = 0x5C` | `internal` | L311 |
+| `enum-member` | `Vkey_Apps = 0x5D` | `internal` | L315 |
+| `enum-member` | `Vkey_Sleep = 0x5F` | `internal` | L319 |
+| `enum-member` | `Vkey_NumPad0 = 0x60` | `internal` | L323 |
+| `enum-member` | `Vkey_NumPad1 = 0x61` | `internal` | L327 |
+| `enum-member` | `Vkey_NumPad2 = 0x62` | `internal` | L331 |
+| `enum-member` | `Vkey_NumPad3 = 0x63` | `internal` | L335 |
+| `enum-member` | `Vkey_NumPad4 = 0x64` | `internal` | L339 |
+| `enum-member` | `Vkey_NumPad5 = 0x65` | `internal` | L343 |
+| `enum-member` | `Vkey_NumPad6 = 0x66` | `internal` | L347 |
+| `enum-member` | `Vkey_NumPad7 = 0x67` | `internal` | L351 |
+| `enum-member` | `Vkey_NumPad8 = 0x68` | `internal` | L355 |
+| `enum-member` | `Vkey_NumPad9 = 0x69` | `internal` | L359 |
+| `enum-member` | `Vkey_Multiply = 0x6A` | `internal` | L363 |
+| `enum-member` | `Vkey_Add = 0x6B` | `internal` | L367 |
+| `enum-member` | `Vkey_Separator = 0x6C` | `internal` | L371 |
+| `enum-member` | `Vkey_Subtract = 0x6D` | `internal` | L375 |
+| `enum-member` | `Vkey_Decimal = 0x6E` | `internal` | L379 |
+| `enum-member` | `Vkey_Divide = 0x6F` | `internal` | L383 |
+| `enum-member` | `Vkey_F1 = 0x70` | `internal` | L387 |
+| `enum-member` | `Vkey_F2 = 0x71` | `internal` | L391 |
+| `enum-member` | `Vkey_F3 = 0x72` | `internal` | L395 |
+| `enum-member` | `Vkey_F4 = 0x73` | `internal` | L399 |
+| `enum-member` | `Vkey_F5 = 0x74` | `internal` | L403 |
+| `enum-member` | `Vkey_F6 = 0x75` | `internal` | L407 |
+| `enum-member` | `Vkey_F7 = 0x76` | `internal` | L411 |
+| `enum-member` | `Vkey_F8 = 0x77` | `internal` | L415 |
+| `enum-member` | `Vkey_F9 = 0x78` | `internal` | L419 |
+| `enum-member` | `Vkey_F10 = 0x79` | `internal` | L423 |
+| `enum-member` | `Vkey_F11 = 0x7A` | `internal` | L427 |
+| `enum-member` | `Vkey_F12 = 0x7B` | `internal` | L431 |
+| `enum-member` | `Vkey_F13 = 0x7C` | `internal` | L435 |
+| `enum-member` | `Vkey_F14 = 0x7D` | `internal` | L439 |
+| `enum-member` | `Vkey_F15 = 0x7E` | `internal` | L443 |
+| `enum-member` | `Vkey_F16 = 0x7F` | `internal` | L447 |
+| `enum-member` | `Vkey_F17 = 0x80` | `internal` | L451 |
+| `enum-member` | `Vkey_F18 = 0x81` | `internal` | L455 |
+| `enum-member` | `Vkey_F19 = 0x82` | `internal` | L459 |
+| `enum-member` | `Vkey_F20 = 0x83` | `internal` | L463 |
+| `enum-member` | `Vkey_F21 = 0x84` | `internal` | L467 |
+| `enum-member` | `Vkey_F22 = 0x85` | `internal` | L471 |
+| `enum-member` | `Vkey_F23 = 0x86` | `internal` | L475 |
+| `enum-member` | `Vkey_F24 = 0x87` | `internal` | L479 |
+| `enum-member` | `Vkey_NunLock = 0x90` | `internal` | L483 |
+| `enum-member` | `Vkey_Scroll = 0x91` | `internal` | L487 |
+| `enum-member` | `Vkey_LShift = 0xA0` | `internal` | L491 |
+| `enum-member` | `Vkey_RShift = 0xA1` | `internal` | L495 |
+| `enum-member` | `Vkey_LControl = 0xA2` | `internal` | L499 |
+| `enum-member` | `Vkey_RControl = 0xA3` | `internal` | L503 |
+| `enum-member` | `Vkey_LMenu = 0xA4` | `internal` | L507 |
+| `enum-member` | `Vkey_RMenu = 0xA5` | `internal` | L511 |
+| `enum-member` | `Vkey_BROWSER_Back = 0xA6` | `internal` | L515 |
+| `enum-member` | `Vkey_BROWSER_Forward = 0xA7` | `internal` | L519 |
+| `enum-member` | `Vkey_BROWSER_Refresh = 0xA8` | `internal` | L523 |
+| `enum-member` | `Vkey_BROWSER_Stop = 0xA9` | `internal` | L527 |
+| `enum-member` | `Vkey_BROWSER_Search = 0xAA` | `internal` | L531 |
+| `enum-member` | `Vkey_BROWSER_Favorites = 0xAB` | `internal` | L535 |
+| `enum-member` | `Vkey_BROWSER_Home = 0xAC` | `internal` | L539 |
+| `enum-member` | `Vkey_VOLUME_Mute = 0xAD` | `internal` | L543 |
+| `enum-member` | `Vkey_VOLUME_Down = 0xAE` | `internal` | L547 |
+| `enum-member` | `Vkey_VOLUME_Up = 0xAF` | `internal` | L551 |
+| `enum-member` | `Vkey_MEDIA_NEXT_Track = 0xB0` | `internal` | L555 |
+| `enum-member` | `Vkey_MEDIA_PREV_Track = 0xB1` | `internal` | L559 |
+| `enum-member` | `Vkey_MEDIA_Stop = 0xB2` | `internal` | L563 |
+| `enum-member` | `Vkey_MEDIA_PLAY_Pause = 0xB3` | `internal` | L567 |
+| `enum-member` | `Vkey_MEDIA_LAUNCH_Mail = 0xB4` | `internal` | L571 |
+| `enum-member` | `Vkey_MEDIA_LAUNCH_MEDIA_Select = 0xB5` | `internal` | L575 |
+| `enum-member` | `Vkey_MEDIA_LAUNCH_APP1 = 0xB6` | `internal` | L579 |
+| `enum-member` | `Vkey_MEDIA_LAUNCH_APP2 = 0xB7` | `internal` | L583 |
+| `enum-member` | `Vkey_OEM_1 = 0xBA` | `internal` | L587 |
+| `enum-member` | `Vkey_OEM_Plus = 0xBB` | `internal` | L591 |
+| `enum-member` | `Vkey_OEM_Comma = 0xBC` | `internal` | L595 |
+| `enum-member` | `Vkey_OEM_Minus = 0xBD` | `internal` | L599 |
+| `enum-member` | `Vkey_OEM_Period = 0xBE` | `internal` | L603 |
+| `enum-member` | `Vkey_OEM_2 = 0xBF` | `internal` | L607 |
+| `enum-member` | `Vkey_OEM_3 = 0xC0` | `internal` | L611 |
+| `enum-member` | `Vkey_OEM_4 = 0xDB` | `internal` | L615 |
+| `enum-member` | `Vkey_OEM_5 = 0xDC` | `internal` | L619 |
+| `enum-member` | `Vkey_OEM_6 = 0xDD` | `internal` | L623 |
+| `enum-member` | `Vkey_OEM_7 = 0xDE` | `internal` | L627 |
+| `enum-member` | `Vkey_OEM_8 = 0xDF` | `internal` | L631 |
+| `enum-member` | `Vkey_OEM_102 = 0xE2` | `internal` | L635 |
+| `enum-member` | `Vkey_ProcessKey = 0xE5` | `internal` | L639 |
+| `enum-member` | `Vkey_Packet = 0xE7` | `internal` | L643 |
+| `enum-member` | `Vkey_Attn = 0xF6` | `internal` | L647 |
+| `enum-member` | `Vkey_Crsel = 0xF7` | `internal` | L651 |
+| `enum-member` | `Vkey_Exsel = 0xF8` | `internal` | L655 |
+| `enum-member` | `Vkey_Ereof = 0xF9` | `internal` | L659 |
+| `enum-member` | `Vkey_Play = 0xFA` | `internal` | L663 |
+| `enum-member` | `Vkey_Zoom = 0xFB` | `internal` | L667 |
+| `enum-member` | `Vkey_NoName = 0xFC` | `internal` | L671 |
+| `enum-member` | `Vkey_PA1 = 0xFD` | `internal` | L675 |
+| `enum-member` | `Vkey_OEM_Clear = 0xFE` | `internal` | L679 |
+| `enum-member` | `Vkey_Unknown = 0` | `internal` | L683 |
 
 ### `DotPdfium.Native.Enums.PdfFxfontFlags`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfFxfontFlags.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfFxfontFlags.cs#L5)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfFxfontFlags.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfFxfontFlags.cs#L5)
 
 ```csharp
 internal  enum PdfFxfontFlags
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `None = -1` | `internal` | L8 |
-| `enum-member` | `FF_FixedPitch = 1 << 0` | `internal` | L11 |
-| `enum-member` | `FF_Roman = 1 << 4` | `internal` | L12 |
-| `enum-member` | `FF_Script = 4 << 4` | `internal` | L13 |
-| `enum-member` | `FW_Normal = 400` | `internal` | L16 |
-| `enum-member` | `FW_Bold = 700` | `internal` | L17 |
-| `enum-member` | `FW_Bold_Bold = 900` | `internal` | L18 |
-| `enum-member` | `Normal = 0` | `internal` | L21 |
-| `enum-member` | `Fixed_Pitch = 1 << 0` | `internal` | L22 |
-| `enum-member` | `Serif = 1 << 1` | `internal` | L23 |
-| `enum-member` | `Symbolic = 1 << 2` | `internal` | L24 |
-| `enum-member` | `Script = 1 << 3` | `internal` | L25 |
-| `enum-member` | `NonSymbolic = 1 << 5` | `internal` | L26 |
-| `enum-member` | `Italic = 1 << 6` | `internal` | L27 |
-| `enum-member` | `AllCap = 1 << 16` | `internal` | L28 |
-| `enum-member` | `SmallCap = 1 << 17` | `internal` | L29 |
-| `enum-member` | `Force_Bold = 1 << 18` | `internal` | L30 |
-| `enum-member` | `UseExternAttr = 0x80000` | `internal` | L33 |
+| `enum-member` | `None = -1` | `internal` | L11 |
+| `enum-member` | `FF_FixedPitch = 1 << 0` | `internal` | L17 |
+| `enum-member` | `FF_Roman = 1 << 4` | `internal` | L21 |
+| `enum-member` | `FF_Script = 4 << 4` | `internal` | L25 |
+| `enum-member` | `FW_Normal = 400` | `internal` | L31 |
+| `enum-member` | `FW_Bold = 700` | `internal` | L35 |
+| `enum-member` | `FW_Bold_Bold = 900` | `internal` | L39 |
+| `enum-member` | `Normal = 0` | `internal` | L45 |
+| `enum-member` | `Fixed_Pitch = 1 << 0` | `internal` | L49 |
+| `enum-member` | `Serif = 1 << 1` | `internal` | L53 |
+| `enum-member` | `Symbolic = 1 << 2` | `internal` | L57 |
+| `enum-member` | `Script = 1 << 3` | `internal` | L61 |
+| `enum-member` | `NonSymbolic = 1 << 5` | `internal` | L65 |
+| `enum-member` | `Italic = 1 << 6` | `internal` | L69 |
+| `enum-member` | `AllCap = 1 << 16` | `internal` | L73 |
+| `enum-member` | `SmallCap = 1 << 17` | `internal` | L77 |
+| `enum-member` | `Force_Bold = 1 << 18` | `internal` | L81 |
+| `enum-member` | `UseExternAttr = 0x80000` | `internal` | L87 |
 
 ### `DotPdfium.Native.Enums.PdfLine`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfLine.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfLine.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfLine.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfLine.cs#L3)
 
 ```csharp
 internal  enum PdfLine
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Linearization_UnKnown = -1` | `internal` | L5 |
-| `enum-member` | `Not_Linearized = 0` | `internal` | L6 |
-| `enum-member` | `Linearized = 1` | `internal` | L7 |
+| `enum-member` | `Linearization_UnKnown = -1` | `internal` | L8 |
+| `enum-member` | `Not_Linearized = 0` | `internal` | L12 |
+| `enum-member` | `Linearized = 1` | `internal` | L16 |
 
 ### `DotPdfium.Native.Enums.PdfLineCap`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfLineCap.cs:L8`](src/DotPdfium.Core/Native/Enums/PdfLineCap.cs#L8)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfLineCap.cs:L8`](src/DotPdfium.Core/Native/Enums/PdfLineCap.cs#L8)
 
 ```csharp
 internal  enum PdfLineCap
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `Butt = 0` | `internal` | L13 |
 | `enum-member` | `Round = 1` | `internal` | L18 |
 | `enum-member` | `Square = 2` | `internal` | L23 |
 
 ### `DotPdfium.Native.Enums.PdfLineJoin`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfLineJoin.cs:L10`](src/DotPdfium.Core/Native/Enums/PdfLineJoin.cs#L10)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfLineJoin.cs:L10`](src/DotPdfium.Core/Native/Enums/PdfLineJoin.cs#L10)
 
 ```csharp
 internal  enum PdfLineJoin
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `Miter = 0` | `internal` | L15 |
 | `enum-member` | `Round = 1` | `internal` | L20 |
 | `enum-member` | `Bevel = 2` | `internal` | L25 |
 
 ### `DotPdfium.Native.Enums.PdfObjectTypes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfObjectTypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfObjectTypes.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfObjectTypes.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfObjectTypes.cs#L3)
 
 ```csharp
 internal  enum PdfObjectTypes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `UnKnown = 0` | `internal` | L6 |
-| `enum-member` | `Boolean = 1` | `internal` | L7 |
-| `enum-member` | `Number = 2` | `internal` | L8 |
-| `enum-member` | `String = 3` | `internal` | L9 |
-| `enum-member` | `Name = 4` | `internal` | L10 |
-| `enum-member` | `Array = 5` | `internal` | L11 |
-| `enum-member` | `Dictionary = 6` | `internal` | L12 |
-| `enum-member` | `Stream = 7` | `internal` | L13 |
-| `enum-member` | `NullObj = 8` | `internal` | L14 |
-| `enum-member` | `Reference = 9` | `internal` | L15 |
+| `enum-member` | `UnKnown = 0` | `internal` | L9 |
+| `enum-member` | `Boolean = 1` | `internal` | L13 |
+| `enum-member` | `Number = 2` | `internal` | L17 |
+| `enum-member` | `String = 3` | `internal` | L21 |
+| `enum-member` | `Name = 4` | `internal` | L25 |
+| `enum-member` | `Array = 5` | `internal` | L29 |
+| `enum-member` | `Dictionary = 6` | `internal` | L33 |
+| `enum-member` | `Stream = 7` | `internal` | L37 |
+| `enum-member` | `NullObj = 8` | `internal` | L41 |
+| `enum-member` | `Reference = 9` | `internal` | L45 |
 
 ### `DotPdfium.Native.Enums.PdfPageAction`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfPageAction.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfPageAction.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfPageAction.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfPageAction.cs#L3)
 
 ```csharp
 internal  enum PdfPageAction
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `Open = 0` | `internal` | L8 |
 | `enum-member` | `Close = 1` | `internal` | L13 |
 
 ### `DotPdfium.Native.Enums.PdfPageObjectOwnership`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfPageObjectOwnership.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfPageObjectOwnership.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfPageObjectOwnership.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfPageObjectOwnership.cs#L6)
 
 ```csharp
 internal  enum PdfPageObjectOwnership
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `OwnedByManaged = 0` | `internal` | L11 |
 | `enum-member` | `BorrowedFromNative = 1` | `internal` | L17 |
@@ -1477,65 +1479,65 @@ internal  enum PdfPageObjectOwnership
 | `enum-member` | `Released = 3` | `internal` | L29 |
 
 ### `DotPdfium.Native.Enums.PdfPageObjType`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfPageObjType.cs:L4`](src/DotPdfium.Core/Native/Enums/PdfPageObjType.cs#L4)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfPageObjType.cs:L4`](src/DotPdfium.Core/Native/Enums/PdfPageObjType.cs#L4)
 
 ```csharp
 internal  enum PdfPageObjType
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `UnKnown = 0` | `internal` | L6 |
-| `enum-member` | `Text = 1` | `internal` | L7 |
-| `enum-member` | `Path = 2` | `internal` | L8 |
-| `enum-member` | `Image = 3` | `internal` | L9 |
-| `enum-member` | `Shading = 4` | `internal` | L10 |
-| `enum-member` | `Form = 5` | `internal` | L11 |
+| `enum-member` | `UnKnown = 0` | `internal` | L9 |
+| `enum-member` | `Text = 1` | `internal` | L13 |
+| `enum-member` | `Path = 2` | `internal` | L17 |
+| `enum-member` | `Image = 3` | `internal` | L21 |
+| `enum-member` | `Shading = 4` | `internal` | L25 |
+| `enum-member` | `Form = 5` | `internal` | L29 |
 
 ### `DotPdfium.Native.Enums.PdfPitchFamilyFlags`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfPitchFamilyFlags.cs:L8`](src/DotPdfium.Core/Native/Enums/PdfPitchFamilyFlags.cs#L8)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfPitchFamilyFlags.cs:L8`](src/DotPdfium.Core/Native/Enums/PdfPitchFamilyFlags.cs#L8)
 
 ```csharp
 internal  enum PdfPitchFamilyFlags
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `FixedPitch = 1` | `internal` | L14 |
 | `enum-member` | `Roman = 16` | `internal` | L19 |
 | `enum-member` | `Script = 64` | `internal` | L24 |
 
 ### `DotPdfium.Native.Enums.PdfSandboxPolicies`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfSandboxPolicies.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfSandboxPolicies.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfSandboxPolicies.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfSandboxPolicies.cs#L6)
 
 ```csharp
 internal  enum PdfSandboxPolicies
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `MachineTime_Access = 0` | `internal` | L11 |
 
 ### `DotPdfium.Native.Enums.PdfSearchFlags`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfSearchFlags.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfSearchFlags.cs#L5)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfSearchFlags.cs:L5`](src/DotPdfium.Core/Native/Enums/PdfSearchFlags.cs#L5)
 
 ```csharp
 internal  enum PdfSearchFlags
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `MatchCase = 1` | `internal` | L8 |
-| `enum-member` | `MatchWholeWord = 2` | `internal` | L9 |
+| `enum-member` | `MatchCase = 1` | `internal` | L11 |
+| `enum-member` | `MatchWholeWord = 2` | `internal` | L15 |
 
 ### `DotPdfium.Native.Enums.PdfSystemTime`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfSystemTime.cs:L8`](src/DotPdfium.Core/Native/Enums/PdfSystemTime.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfSystemTime.cs:L8`](src/DotPdfium.Core/Native/Enums/PdfSystemTime.cs#L8)
 
 ```csharp
 internal  struct PdfSystemTime
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `public  short wYear` | `public` | L14 |
 | `field` | `public  short wMonth` | `public` | L20 |
@@ -1547,47 +1549,47 @@ internal  struct PdfSystemTime
 | `field` | `public  short wMilliseconds` | `public` | L56 |
 
 ### `DotPdfium.Native.Enums.PdfTextDirection`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfTextDirection.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfTextDirection.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfTextDirection.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfTextDirection.cs#L3)
 
 ```csharp
 internal  enum PdfTextDirection
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Unknown = 0` | `internal` | L6 |
-| `enum-member` | `Auto = 1` | `internal` | L9 |
-| `enum-member` | `Ltr = 2` | `internal` | L12 |
-| `enum-member` | `Rtl = 3` | `internal` | L15 |
+| `enum-member` | `Unknown = 0` | `internal` | L9 |
+| `enum-member` | `Auto = 1` | `internal` | L15 |
+| `enum-member` | `Ltr = 2` | `internal` | L21 |
+| `enum-member` | `Rtl = 3` | `internal` | L27 |
 
 ### `DotPdfium.Native.Enums.PdfTextRenderMode`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfTextRenderMode.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfTextRenderMode.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfTextRenderMode.cs:L3`](src/DotPdfium.Core/Native/Enums/PdfTextRenderMode.cs#L3)
 
 ```csharp
 internal  enum PdfTextRenderMode
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `UnKnown = -1` | `internal` | L5 |
-| `enum-member` | `Fill = 0` | `internal` | L6 |
-| `enum-member` | `Stroke = 1` | `internal` | L7 |
-| `enum-member` | `Fill_Stroke = 2` | `internal` | L8 |
-| `enum-member` | `Invisible = 3` | `internal` | L9 |
-| `enum-member` | `Fill_Clip = 4` | `internal` | L10 |
-| `enum-member` | `Stroke_Clip = 5` | `internal` | L11 |
-| `enum-member` | `Fill_Stroke_Clip = 6` | `internal` | L12 |
-| `enum-member` | `Clip = 7` | `internal` | L13 |
-| `enum-member` | `Last = 7` | `internal` | L14 |
+| `enum-member` | `UnKnown = -1` | `internal` | L8 |
+| `enum-member` | `Fill = 0` | `internal` | L12 |
+| `enum-member` | `Stroke = 1` | `internal` | L16 |
+| `enum-member` | `Fill_Stroke = 2` | `internal` | L20 |
+| `enum-member` | `Invisible = 3` | `internal` | L24 |
+| `enum-member` | `Fill_Clip = 4` | `internal` | L28 |
+| `enum-member` | `Stroke_Clip = 5` | `internal` | L32 |
+| `enum-member` | `Fill_Stroke_Clip = 6` | `internal` | L36 |
+| `enum-member` | `Clip = 7` | `internal` | L40 |
+| `enum-member` | `Last = 7` | `internal` | L44 |
 
 ### `DotPdfium.Native.Enums.PdfZoomTypes`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Enums/PdfZoomTypes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfZoomTypes.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Enums/PdfZoomTypes.cs:L6`](src/DotPdfium.Core/Native/Enums/PdfZoomTypes.cs#L6)
 
 ```csharp
 internal  enum PdfZoomTypes
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `XYZ = 1` | `internal` | L11 |
 | `enum-member` | `FitPage = 2` | `internal` | L16 |
@@ -1599,104 +1601,104 @@ internal  enum PdfZoomTypes
 | `enum-member` | `FitBvert = 8` | `internal` | L46 |
 
 ### `DotPdfium.Native.Enums.StandardPDFFonts`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Enums/StandardPDFFonts.cs:L3`](src/DotPdfium.Core/Native/Enums/StandardPDFFonts.cs#L3)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Enums/StandardPDFFonts.cs:L3`](src/DotPdfium.Core/Native/Enums/StandardPDFFonts.cs#L3)
 
 ```csharp
 internal  class StandardPDFFonts
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public const string Arial` | `public` | L5 |
-| `field` | `public const string ArialBold` | `public` | L6 |
-| `field` | `public const string ArialBoldItalic` | `public` | L7 |
-| `field` | `public const string ArialItalic` | `public` | L8 |
-| `field` | `public const string Courier` | `public` | L9 |
-| `field` | `public const string CourierBoldOblique` | `public` | L10 |
-| `field` | `public const string CourierOblique` | `public` | L11 |
-| `field` | `public const string CourierBold` | `public` | L12 |
-| `field` | `public const string CourierNew` | `public` | L13 |
-| `field` | `public const string CourierNewBold` | `public` | L14 |
-| `field` | `public const string CourierNewBoldItalic` | `public` | L15 |
-| `field` | `public const string CourierNewItalic` | `public` | L16 |
-| `field` | `public const string Helvetica` | `public` | L17 |
-| `field` | `public const string HelveticaBold` | `public` | L18 |
-| `field` | `public const string HelveticaBoldOblique` | `public` | L19 |
-| `field` | `public const string HelveticaOblique` | `public` | L20 |
-| `field` | `public const string Symbol` | `public` | L21 |
-| `field` | `public const string TimesNewRoman` | `public` | L22 |
-| `field` | `public const string TimesNewRomanBold` | `public` | L23 |
-| `field` | `public const string TimesNewRomanBoldItalic` | `public` | L24 |
-| `field` | `public const string TimesNewRomanItalic` | `public` | L25 |
-| `field` | `public const string ZapfDingbats` | `public` | L26 |
+| `field` | `public const string Arial` | `public` | L8 |
+| `field` | `public const string ArialBold` | `public` | L12 |
+| `field` | `public const string ArialBoldItalic` | `public` | L16 |
+| `field` | `public const string ArialItalic` | `public` | L20 |
+| `field` | `public const string Courier` | `public` | L24 |
+| `field` | `public const string CourierBoldOblique` | `public` | L28 |
+| `field` | `public const string CourierOblique` | `public` | L32 |
+| `field` | `public const string CourierBold` | `public` | L36 |
+| `field` | `public const string CourierNew` | `public` | L40 |
+| `field` | `public const string CourierNewBold` | `public` | L44 |
+| `field` | `public const string CourierNewBoldItalic` | `public` | L48 |
+| `field` | `public const string CourierNewItalic` | `public` | L52 |
+| `field` | `public const string Helvetica` | `public` | L56 |
+| `field` | `public const string HelveticaBold` | `public` | L60 |
+| `field` | `public const string HelveticaBoldOblique` | `public` | L64 |
+| `field` | `public const string HelveticaOblique` | `public` | L68 |
+| `field` | `public const string Symbol` | `public` | L72 |
+| `field` | `public const string TimesNewRoman` | `public` | L76 |
+| `field` | `public const string TimesNewRomanBold` | `public` | L80 |
+| `field` | `public const string TimesNewRomanBoldItalic` | `public` | L84 |
+| `field` | `public const string TimesNewRomanItalic` | `public` | L88 |
+| `field` | `public const string ZapfDingbats` | `public` | L92 |
 
 ### `DotPdfium.Native.Pdfium.FPDF_FILEACCESS`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1159`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1159)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1159`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1159)
 
 ```csharp
 internal  class FPDF_FILEACCESS
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  uint m_FileLen` | `public` | L1162 |
-| `field` | `public  IntPtr m_GetBlock` | `public` | L1163 |
-| `field` | `public  IntPtr m_Param` | `public` | L1164 |
+| `field` | `public  uint m_FileLen` | `public` | L1165 |
+| `field` | `public  IntPtr m_GetBlock` | `public` | L1169 |
+| `field` | `public  IntPtr m_Param` | `public` | L1173 |
 
 ### `DotPdfium.Native.Pdfium.FPDF_FILEWRITE`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1167`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1167)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1176`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1176)
 
 ```csharp
 internal  class FPDF_FILEWRITE
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int Version` | `public` | L1170 |
-| `field` | `public  IntPtr WriteBlock` | `public` | L1171 |
-| `field` | `public  IntPtr Stream` | `public` | L1172 |
+| `field` | `public  int Version` | `public` | L1182 |
+| `field` | `public  IntPtr WriteBlock` | `public` | L1186 |
+| `field` | `public  IntPtr Stream` | `public` | L1190 |
 
 ### `DotPdfium.Native.Pdfium.FPDF_GetBlockDelegate`
-- **可见性**：`private` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1104`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1104)
+- **Visibility**: `private` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1104`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1104)
 
 ```csharp
 private  delegate FPDF_GetBlockDelegate
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]         private delegate int FPDF_GetBlockDelegate(             IntPtr param,             uint position,             IntPtr buffer,             uint size         );` | `private` | L1104 |
 
 ### `DotPdfium.Native.Pdfium.FPDF_SaveBlockDelegate`
-- **可见性**：`private` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1112`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1112)
+- **Visibility**: `private` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/FpdfView.cs:L1112`](src/DotPdfium.Core/Native/Pdfium/FpdfView.cs#L1112)
 
 ```csharp
 private  delegate FPDF_SaveBlockDelegate
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]         private delegate int FPDF_SaveBlockDelegate(IntPtr fileWrite, IntPtr data, uint size);` | `private` | L1112 |
 
 ### `DotPdfium.Native.Pdfium.GetStringHandler`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/NativeMethods.cs:L772`](src/DotPdfium.Core/Native/NativeMethods.cs#L772)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/NativeMethods.cs:L848`](src/DotPdfium.Core/Native/NativeMethods.cs#L848)
 
 ```csharp
 internal  delegate GetStringHandler
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `internal delegate int GetStringHandler(ref byte buffer, int length);` | `internal` | L772 |
+| `method` | `internal delegate int GetStringHandler(ref byte buffer, int length);` | `internal` | L848 |
 
 ### `DotPdfium.Native.Pdfium.Internal`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/FpdfAnnot.cs:L9`](src/DotPdfium.Core/Native/Pdfium/FpdfAnnot.cs#L9)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/FpdfAnnot.cs:L9`](src/DotPdfium.Core/Native/Pdfium/FpdfAnnot.cs#L9)
 
 ```csharp
 internal partial struct Internal
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[DllImport(                 "pdfium",                 EntryPoint = "FPDFAnnot_IsSupportedSubtype",                 CallingConvention = CallingConvention.Cdecl             )]             internal static extern bool FPDFAnnotIsSupportedSubtype(int subtype)` | `internal` | L19 |
 | `method` | `[DllImport(                 "pdfium",                 EntryPoint = "FPDFPage_CreateAnnot",                 CallingConvention = CallingConvention.Cdecl             )]             internal static extern FpdfAnnotationT FPDFPageCreateAnnot(FpdfPageT page, int subtype)` | `internal` | L37 |
@@ -2173,83 +2175,83 @@ internal partial struct Internal
 | `method` | `[DllImport(                 "pdfium",                 EntryPoint = "FPDF_GetXFAPacketContent",                 CallingConvention = CallingConvention.Cdecl             )]             internal static extern bool FPDF_GetXFAPacketContent(                 FpdfDocumentT document,                 int index,                 [MarshalAs(UnmanagedType.LPArray)] byte[] buffer,                 [MarshalAs(UnmanagedType.I4)] ref int buflen             )` | `internal` | L1090 |
 
 ### `DotPdfium.Native.Pdfium.MappedViewHandle`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Platform.cs:L34`](src/DotPdfium.Core/Native/Pdfium/Platform.cs#L34)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Platform.cs:L41`](src/DotPdfium.Core/Native/Pdfium/Platform.cs#L41)
 
 ```csharp
 internal  class MappedViewHandle
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `constructor` | `public MappedViewHandle()                 : base(true)` | `public` | L36 |
-| `method` | `protected override bool ReleaseHandle()` | `protected` | L39 |
+| `constructor` | `public MappedViewHandle()                 : base(true)` | `public` | L46 |
+| `method` | `protected override bool ReleaseHandle()` | `protected` | L53 |
 
 ### `DotPdfium.Native.Pdfium.MemoryMappedHandle`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Platform.cs:L17`](src/DotPdfium.Core/Native/Pdfium/Platform.cs#L17)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Platform.cs:L17`](src/DotPdfium.Core/Native/Pdfium/Platform.cs#L17)
 
 ```csharp
 internal  class MemoryMappedHandle
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `constructor` | `public MemoryMappedHandle()                 : base(true)` | `public` | L22 |
-| `method` | `[ReliabilityContract(Consistency.WillNotCorruptState, Cer.MayFail)] #endif             protected override bool ReleaseHandle()` | `protected` | L26 |
+| `constructor` | `public MemoryMappedHandle()                 : base(true)` | `public` | L25 |
+| `method` | `[ReliabilityContract(Consistency.WillNotCorruptState, Cer.MayFail)] #endif             protected override bool ReleaseHandle()` | `protected` | L33 |
 
 ### `DotPdfium.Native.Pdfium.NativeMethods`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/NativeMethods.cs:L18`](src/DotPdfium.Core/Native/NativeMethods.cs#L18)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/NativeMethods.cs:L18`](src/DotPdfium.Core/Native/NativeMethods.cs#L18)
 
 ```csharp
 internal partial class NativeMethods
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private static readonly string LockString` | `private` | L25 |
 | `constructor` | `static NativeMethods()` | `private` | L29 |
 | `field` | `private static OSPlatform? _currentPlatform` | `private` | L110 |
-| `property` | `public static OSPlatform CurrentPlatform` | `public` | L111 |
-| `method` | `private static OSPlatform DetectPlatform()` | `private` | L132 |
-| `method` | `[DllImport("libc", EntryPoint = "uname", CharSet = CharSet.Ansi)]         private static extern int uname_libc(IntPtr buf)` | `private` | L222 |
-| `method` | `private static string GetUnixKernelName()` | `private` | L226 |
-| `method` | `private static string GetUnixMachine()` | `private` | L252 |
-| `property` | `private static string PdfiumDllName` | `private` | L281 |
-| `method` | `public static IntPtr LoadLibrary(string path)` | `public` | L305 |
-| `method` | `public static bool FreeLibrary(IntPtr handle)` | `public` | L338 |
-| `method` | `public static IntPtr GetModuleHandle(string path)` | `public` | L363 |
-| `method` | `public static bool IsLibraryLoaded(string path)` | `public` | L396 |
-| `method` | `public static bool SetDllDirectory(string path)` | `public` | L406 |
-| `method` | `public static string GetModuleFileName(IntPtr hModule)` | `public` | L415 |
-| `method` | `public static void SetWorldTransform(IntPtr hdc, FSMatrix pMatrix)` | `public` | L445 |
-| `method` | `public static int IntersectClipRect(IntPtr hdc, int left, int top, int right, int bottom)` | `public` | L465 |
-| `method` | `public static int ToAscii(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int uFlags         )` | `public` | L474 |
-| `method` | `public static int ToUnicode(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int buflen,             int uFlags         )` | `public` | L489 |
-| `method` | `public static int SetGraphicsMode(IntPtr hdc, int iMode)` | `public` | L505 |
-| `method` | `public static int GetKeyboardState(byte[] pbKeyState)` | `public` | L514 |
-| `method` | `public static bool ModifyWorldTransform(IntPtr hdc, [In] ref XForm lpXform, int iMode)` | `public` | L523 |
-| `method` | `public static bool SetViewportOrgEx(IntPtr hdc, int X, int Y, out LPoint lpPoint)` | `public` | L532 |
-| `method` | `private static string GetArchFolder()` | `private` | L550 |
-| `method` | `private static string GetWindowsArchFolderLegacy()` | `private` | L587 |
-| `method` | `private static string GetUnixArchFolderLegacy()` | `private` | L619 |
-| `method` | `private static bool TryLoadNativeLibrary(string basePath)` | `private` | L666 |
-| `method` | `private static string GetPdfiumRuntimeIdentifier(string archFolder)` | `private` | L721 |
-| `method` | `public static bool IsArm64()` | `public` | L742 |
-| `method` | `public static void UnloadDllFromProcess()` | `public` | L747 |
-| `method` | `public static string GetUtf16String(             GetStringHandler handler,             int lengthUnit,             bool lengthIncludesTerminator         )` | `public` | L774 |
-| `method` | `public static string GetAsciiString(GetStringHandler handler)` | `public` | L792 |
-| `method` | `public static string GetUtf8String(GetStringHandler handler)` | `public` | L803 |
-| `method` | `public static byte[] GetHandlerByte(             GetStringHandler handler,             int lengthUnit,             bool lengthIncludesTerminator         )` | `public` | L814 |
-| `method` | `public static string GetUnicode(byte[] data, bool isNullTerminatedData = true)` | `public` | L832 |
-| `method` | `public static string GetUtf8(byte[] data)` | `public` | L841 |
-| `method` | `public static byte[] StringToAnsi(string text, Encoding enc)` | `public` | L846 |
-| `method` | `public static byte[] StringToUnicode(string text)` | `public` | L859 |
-| `method` | `public static string AnsiToString(byte[] zeroEndedText, Encoding enc)` | `public` | L871 |
-| `method` | `internal static IntPtr StringToUtf8Ptr(string text)` | `internal` | L881 |
-| `method` | `public static string UnicodeToString(byte[] zeroEndedText)` | `public` | L893 |
-| `method` | `public static char GetUnicodeCharacter(int uVirtKey)` | `public` | L902 |
-| `field` | `private static readonly object syncDefEnc` | `private` | L914 |
-| `field` | `private static Encoding defEnc` | `private` | L915 |
-| `property` | `public static Encoding DefaultAnsiEncoding` | `public` | L916 |
+| `property` | `public static OSPlatform CurrentPlatform` | `public` | L114 |
+| `method` | `private static OSPlatform DetectPlatform()` | `private` | L135 |
+| `method` | `[DllImport("libc", EntryPoint = "uname", CharSet = CharSet.Ansi)]         private static extern int uname_libc(IntPtr buf)` | `private` | L225 |
+| `method` | `private static string GetUnixKernelName()` | `private` | L229 |
+| `method` | `private static string GetUnixMachine()` | `private` | L255 |
+| `property` | `private static string PdfiumDllName` | `private` | L284 |
+| `method` | `public static IntPtr LoadLibrary(string path)` | `public` | L313 |
+| `method` | `public static bool FreeLibrary(IntPtr handle)` | `public` | L351 |
+| `method` | `public static IntPtr GetModuleHandle(string path)` | `public` | L381 |
+| `method` | `public static bool IsLibraryLoaded(string path)` | `public` | L419 |
+| `method` | `public static bool SetDllDirectory(string path)` | `public` | L429 |
+| `method` | `public static string GetModuleFileName(IntPtr hModule)` | `public` | L443 |
+| `method` | `public static void SetWorldTransform(IntPtr hdc, FSMatrix pMatrix)` | `public` | L473 |
+| `method` | `public static int IntersectClipRect(IntPtr hdc, int left, int top, int right, int bottom)` | `public` | L493 |
+| `method` | `public static int ToAscii(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int uFlags         )` | `public` | L511 |
+| `method` | `public static int ToUnicode(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int buflen,             int uFlags         )` | `public` | L536 |
+| `method` | `public static int SetGraphicsMode(IntPtr hdc, int iMode)` | `public` | L558 |
+| `method` | `public static int GetKeyboardState(byte[] pbKeyState)` | `public` | L572 |
+| `method` | `public static bool ModifyWorldTransform(IntPtr hdc, [In] ref XForm lpXform, int iMode)` | `public` | L588 |
+| `method` | `public static bool SetViewportOrgEx(IntPtr hdc, int X, int Y, out LPoint lpPoint)` | `public` | L605 |
+| `method` | `private static string GetArchFolder()` | `private` | L623 |
+| `method` | `private static string GetWindowsArchFolderLegacy()` | `private` | L660 |
+| `method` | `private static string GetUnixArchFolderLegacy()` | `private` | L692 |
+| `method` | `private static bool TryLoadNativeLibrary(string basePath)` | `private` | L739 |
+| `method` | `private static string GetPdfiumRuntimeIdentifier(string archFolder)` | `private` | L794 |
+| `method` | `public static bool IsArm64()` | `public` | L815 |
+| `method` | `public static void UnloadDllFromProcess()` | `public` | L823 |
+| `method` | `public static string GetUtf16String(             GetStringHandler handler,             int lengthUnit,             bool lengthIncludesTerminator         )` | `public` | L857 |
+| `method` | `public static string GetAsciiString(GetStringHandler handler)` | `public` | L880 |
+| `method` | `public static string GetUtf8String(GetStringHandler handler)` | `public` | L896 |
+| `method` | `public static byte[] GetHandlerByte(             GetStringHandler handler,             int lengthUnit,             bool lengthIncludesTerminator         )` | `public` | L914 |
+| `method` | `public static string GetUnicode(byte[] data, bool isNullTerminatedData = true)` | `public` | L938 |
+| `method` | `public static string GetUtf8(byte[] data)` | `public` | L952 |
+| `method` | `public static byte[] StringToAnsi(string text, Encoding enc)` | `public` | L963 |
+| `method` | `public static byte[] StringToUnicode(string text)` | `public` | L981 |
+| `method` | `public static string AnsiToString(byte[] zeroEndedText, Encoding enc)` | `public` | L999 |
+| `method` | `internal static IntPtr StringToUtf8Ptr(string text)` | `internal` | L1009 |
+| `method` | `public static string UnicodeToString(byte[] zeroEndedText)` | `public` | L1026 |
+| `method` | `public static char GetUnicodeCharacter(int uVirtKey)` | `public` | L1040 |
+| `field` | `private static readonly object syncDefEnc` | `private` | L1052 |
+| `field` | `private static Encoding defEnc` | `private` | L1053 |
+| `property` | `public static Encoding DefaultAnsiEncoding` | `public` | L1057 |
 | `nested-type` | `internal partial struct Internal` | `internal` | L9 |
 | `method` | `internal static bool FPDFAnnotIsSupportedSubtype(int subtype)` | `internal` | L1383 |
 | `method` | `internal static FpdfAnnotationT FPDFPageCreateAnnot(FpdfPageT page, int subtype)` | `internal` | L1402 |
@@ -2677,650 +2679,650 @@ internal partial class NativeMethods
 | `method` | `private static int FPDF_GetBlock(IntPtr param, uint position, IntPtr buffer, uint size)` | `private` | L1119 |
 | `method` | `private static int FPDF_SaveBlock(IntPtr fileWrite, IntPtr data, uint size)` | `private` | L1135 |
 | `nested-type` | `internal  class FPDF_FILEACCESS` | `internal` | L1159 |
-| `nested-type` | `internal  class FPDF_FILEWRITE` | `internal` | L1167 |
-| `method` | `internal static void FPDFInitLibraryWithConfig(FpdfLibraryConfig config)` | `internal` | L1184 |
-| `method` | `internal static void FPDFInitLibrary()` | `internal` | L1206 |
-| `method` | `internal static void FPDFDestroyLibrary()` | `internal` | L1229 |
-| `method` | `internal static void FPDFSetSandBoxPolicy(uint policy, bool enable)` | `internal` | L1253 |
-| `method` | `internal static FpdfDocumentT FPDFLoadDocument(string file_path, string password)` | `internal` | L1271 |
-| `method` | `internal static FpdfDocumentT FPDFLoadMemDocument(             [MarshalAs(UnmanagedType.LPArray)] byte[] data_buf,             int size,             string password         )` | `internal` | L1312 |
-| `method` | `internal static FpdfDocumentT FPDFLoadMemDocument64(             [MarshalAs(UnmanagedType.LPArray)] byte[] data_buf,             int size,             string password         )` | `internal` | L1353 |
-| `method` | `internal static FpdfDocumentT FPDFLoadCustomDocument(Stream input, string password, int id)` | `internal` | L1394 |
-| `method` | `internal static bool FPDFGetFileVersion(FpdfDocumentT doc, out int fileVersion)` | `internal` | L1440 |
-| `method` | `internal static uint FPDFGetLastError()` | `internal` | L1458 |
-| `method` | `internal static bool FPDFDocumentHasValidCrossReferenceTable(FpdfDocumentT document)` | `internal` | L1479 |
-| `method` | `internal static int[] FPDFGetTrailerEnds(FpdfDocumentT document) //, out uint buffer, uint length)` | `internal` | L1500 |
-| `method` | `internal static uint FPDFGetDocPermissions(FpdfDocumentT document)` | `internal` | L1530 |
-| `method` | `internal static int FPDFGetDocUserPermissions(FpdfDocumentT document)` | `internal` | L1549 |
-| `method` | `internal static int FPDFGetSecurityHandlerRevision(FpdfDocumentT document)` | `internal` | L1567 |
-| `method` | `internal static int FPDFGetPageCount(FpdfDocumentT document)` | `internal` | L1583 |
-| `method` | `internal static FpdfPageT FPDFLoadPage(FpdfDocumentT document, int page_index)` | `internal` | L1601 |
-| `method` | `internal static float FPDFGetPageWidthF(FpdfPageT page)` | `internal` | L1618 |
-| `method` | `internal static double FPDFGetPageWidth(FpdfPageT page)` | `internal` | L1638 |
-| `method` | `internal static float FPDFGetPageHeightF(FpdfPageT page)` | `internal` | L1655 |
-| `method` | `internal static double FPDFGetPageHeight(FpdfPageT page)` | `internal` | L1675 |
-| `method` | `internal static bool FPDFGetPageBoundingBox(FpdfPageT page, FSRectF rect)` | `internal` | L1693 |
-| `method` | `internal static bool FPDFGetPageSizeByIndexF(             FpdfDocumentT document,             int page_index,             FSSizeF size         )` | `internal` | L1718 |
-| `method` | `internal static int FPDFGetPageSizeByIndex(             FpdfDocumentT document,             int page_index,             out double width,             out double height         )` | `internal` | L1755 |
-| `method` | `internal static void FPDFRenderPage(             IntPtr dc,             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             FpdfRenderFlags flags         )` | `internal` | L1796 |
-| `method` | `internal static void FPDFRenderPageBitmap(             FpdfBitmapT bitmap,             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             FpdfRenderFlags flags         )` | `internal` | L1828 |
-| `method` | `internal static void FPDFRenderPageBitmapWithMatrix(             FpdfBitmapT bitmap,             FpdfPageT page,             FSMatrix matrix,             FSRectF clipping,             FpdfRenderFlags flags         )` | `internal` | L1866 |
-| `method` | `internal static void FPDFClosePage(FpdfPageT page)` | `internal` | L1900 |
-| `method` | `internal static void FPDFCloseDocument(FpdfDocumentT document)` | `internal` | L1916 |
-| `method` | `internal static bool FPDFDeviceToPage(             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             int device_x,             int device_y,             out double page_x,             out double page_y         )` | `internal` | L1946 |
-| `method` | `internal static bool FPDFPageToDevice(             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             double page_x,             double page_y,             out int device_x,             out int device_y         )` | `internal` | L1995 |
-| `method` | `internal static FpdfBitmapT FPDFBitmapCreate(int width, int height, int alpha)` | `internal` | L2041 |
-| `method` | `internal static FpdfBitmapT FPDFBitmapCreateEx(             int width,             int height,             int format,             IntPtr first_scan,             int stride         )` | `internal` | L2064 |
-| `method` | `internal static uint FPDFBitmapGetFormat(FpdfBitmapT bitmap)` | `internal` | L2087 |
-| `method` | `internal static void FPDFBitmapFillRect(             FpdfBitmapT bitmap,             int left,             int top,             int width,             int height,             int color         )` | `internal` | L2112 |
-| `method` | `internal static IntPtr FPDFBitmapGetBuffer(FpdfBitmapT bitmap)` | `internal` | L2138 |
-| `method` | `internal static int FPDFBitmapGetWidth(FpdfBitmapT bitmap)` | `internal` | L2155 |
-| `method` | `internal static int FPDFBitmapGetHeight(FpdfBitmapT bitmap)` | `internal` | L2172 |
-| `method` | `internal static int FPDFBitmapGetStride(FpdfBitmapT bitmap)` | `internal` | L2190 |
-| `method` | `internal static void FPDFBitmapDestroy(FpdfBitmapT bitmap)` | `internal` | L2208 |
-| `method` | `internal static bool FPDFVIEWERREFGetPrintScaling(FpdfDocumentT document)` | `internal` | L2224 |
-| `method` | `internal static int FPDFVIEWERREFGetNumCopies(FpdfDocumentT document)` | `internal` | L2240 |
-| `method` | `internal static FpdfPagerangeT FPDFVIEWERREFGetPrintPageRange(FpdfDocumentT document)` | `internal` | L2256 |
-| `method` | `internal static long FPDFVIEWERREFGetPrintPageRangeCount(FpdfPagerangeT pagerange)` | `internal` | L2272 |
-| `method` | `internal static int FPDFVIEWERREFGetPrintPageRangeElement(             FpdfPagerangeT pagerange,             ulong index         )` | `internal` | L2290 |
-| `method` | `internal static uint FPDFVIEWERREFGetDuplex(FpdfDocumentT document)` | `internal` | L2310 |
-| `method` | `internal static string FPDFVIEWERREFGetName(FpdfDocumentT document, string key) //, ref byte buffer, uint length)` | `internal` | L2334 |
-| `method` | `internal static int FPDFCountNamedDests(FpdfDocumentT document)` | `internal` | L2367 |
-| `method` | `internal static FpdfDestT FPDFGetNamedDestByName(FpdfDocumentT document, string name)` | `internal` | L2384 |
-| `method` | `internal static FpdfDestT FPDFGetNamedDest(             FpdfDocumentT document,             int index,             out string name         ) //, IntPtr buffer, out int buflen)` | `internal` | L2414 |
-| `method` | `internal static int FPDFGetXFAPacketCount(FpdfDocumentT document)` | `internal` | L2449 |
-| `method` | `internal static string FPDFGetXFAPacketName(FpdfDocumentT document, int index) //, IntPtr buffer, uint buflen)` | `internal` | L2473 |
-| `method` | `internal static string FPDFGetXFAPacketContent(FpdfDocumentT document, int index) //, IntPtr buffer, uint buflen, out uint out_buflen)` | `internal` | L2512 |
+| `nested-type` | `internal  class FPDF_FILEWRITE` | `internal` | L1176 |
+| `method` | `internal static void FPDFInitLibraryWithConfig(FpdfLibraryConfig config)` | `internal` | L1202 |
+| `method` | `internal static void FPDFInitLibrary()` | `internal` | L1224 |
+| `method` | `internal static void FPDFDestroyLibrary()` | `internal` | L1247 |
+| `method` | `internal static void FPDFSetSandBoxPolicy(uint policy, bool enable)` | `internal` | L1271 |
+| `method` | `internal static FpdfDocumentT FPDFLoadDocument(string file_path, string password)` | `internal` | L1289 |
+| `method` | `internal static FpdfDocumentT FPDFLoadMemDocument(             [MarshalAs(UnmanagedType.LPArray)] byte[] data_buf,             int size,             string password         )` | `internal` | L1330 |
+| `method` | `internal static FpdfDocumentT FPDFLoadMemDocument64(             [MarshalAs(UnmanagedType.LPArray)] byte[] data_buf,             int size,             string password         )` | `internal` | L1371 |
+| `method` | `internal static FpdfDocumentT FPDFLoadCustomDocument(Stream input, string password, int id)` | `internal` | L1412 |
+| `method` | `internal static bool FPDFGetFileVersion(FpdfDocumentT doc, out int fileVersion)` | `internal` | L1458 |
+| `method` | `internal static uint FPDFGetLastError()` | `internal` | L1476 |
+| `method` | `internal static bool FPDFDocumentHasValidCrossReferenceTable(FpdfDocumentT document)` | `internal` | L1497 |
+| `method` | `internal static int[] FPDFGetTrailerEnds(FpdfDocumentT document) //, out uint buffer, uint length)` | `internal` | L1518 |
+| `method` | `internal static uint FPDFGetDocPermissions(FpdfDocumentT document)` | `internal` | L1548 |
+| `method` | `internal static int FPDFGetDocUserPermissions(FpdfDocumentT document)` | `internal` | L1567 |
+| `method` | `internal static int FPDFGetSecurityHandlerRevision(FpdfDocumentT document)` | `internal` | L1585 |
+| `method` | `internal static int FPDFGetPageCount(FpdfDocumentT document)` | `internal` | L1601 |
+| `method` | `internal static FpdfPageT FPDFLoadPage(FpdfDocumentT document, int page_index)` | `internal` | L1619 |
+| `method` | `internal static float FPDFGetPageWidthF(FpdfPageT page)` | `internal` | L1636 |
+| `method` | `internal static double FPDFGetPageWidth(FpdfPageT page)` | `internal` | L1656 |
+| `method` | `internal static float FPDFGetPageHeightF(FpdfPageT page)` | `internal` | L1673 |
+| `method` | `internal static double FPDFGetPageHeight(FpdfPageT page)` | `internal` | L1693 |
+| `method` | `internal static bool FPDFGetPageBoundingBox(FpdfPageT page, FSRectF rect)` | `internal` | L1711 |
+| `method` | `internal static bool FPDFGetPageSizeByIndexF(             FpdfDocumentT document,             int page_index,             FSSizeF size         )` | `internal` | L1736 |
+| `method` | `internal static int FPDFGetPageSizeByIndex(             FpdfDocumentT document,             int page_index,             out double width,             out double height         )` | `internal` | L1773 |
+| `method` | `internal static void FPDFRenderPage(             IntPtr dc,             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             FpdfRenderFlags flags         )` | `internal` | L1814 |
+| `method` | `internal static void FPDFRenderPageBitmap(             FpdfBitmapT bitmap,             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             FpdfRenderFlags flags         )` | `internal` | L1846 |
+| `method` | `internal static void FPDFRenderPageBitmapWithMatrix(             FpdfBitmapT bitmap,             FpdfPageT page,             FSMatrix matrix,             FSRectF clipping,             FpdfRenderFlags flags         )` | `internal` | L1884 |
+| `method` | `internal static void FPDFClosePage(FpdfPageT page)` | `internal` | L1918 |
+| `method` | `internal static void FPDFCloseDocument(FpdfDocumentT document)` | `internal` | L1934 |
+| `method` | `internal static bool FPDFDeviceToPage(             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             int device_x,             int device_y,             out double page_x,             out double page_y         )` | `internal` | L1964 |
+| `method` | `internal static bool FPDFPageToDevice(             FpdfPageT page,             int start_x,             int start_y,             int size_x,             int size_y,             uint rotate,             double page_x,             double page_y,             out int device_x,             out int device_y         )` | `internal` | L2013 |
+| `method` | `internal static FpdfBitmapT FPDFBitmapCreate(int width, int height, int alpha)` | `internal` | L2059 |
+| `method` | `internal static FpdfBitmapT FPDFBitmapCreateEx(             int width,             int height,             int format,             IntPtr first_scan,             int stride         )` | `internal` | L2082 |
+| `method` | `internal static uint FPDFBitmapGetFormat(FpdfBitmapT bitmap)` | `internal` | L2105 |
+| `method` | `internal static void FPDFBitmapFillRect(             FpdfBitmapT bitmap,             int left,             int top,             int width,             int height,             int color         )` | `internal` | L2130 |
+| `method` | `internal static IntPtr FPDFBitmapGetBuffer(FpdfBitmapT bitmap)` | `internal` | L2156 |
+| `method` | `internal static int FPDFBitmapGetWidth(FpdfBitmapT bitmap)` | `internal` | L2173 |
+| `method` | `internal static int FPDFBitmapGetHeight(FpdfBitmapT bitmap)` | `internal` | L2190 |
+| `method` | `internal static int FPDFBitmapGetStride(FpdfBitmapT bitmap)` | `internal` | L2208 |
+| `method` | `internal static void FPDFBitmapDestroy(FpdfBitmapT bitmap)` | `internal` | L2226 |
+| `method` | `internal static bool FPDFVIEWERREFGetPrintScaling(FpdfDocumentT document)` | `internal` | L2242 |
+| `method` | `internal static int FPDFVIEWERREFGetNumCopies(FpdfDocumentT document)` | `internal` | L2258 |
+| `method` | `internal static FpdfPagerangeT FPDFVIEWERREFGetPrintPageRange(FpdfDocumentT document)` | `internal` | L2274 |
+| `method` | `internal static long FPDFVIEWERREFGetPrintPageRangeCount(FpdfPagerangeT pagerange)` | `internal` | L2290 |
+| `method` | `internal static int FPDFVIEWERREFGetPrintPageRangeElement(             FpdfPagerangeT pagerange,             ulong index         )` | `internal` | L2308 |
+| `method` | `internal static uint FPDFVIEWERREFGetDuplex(FpdfDocumentT document)` | `internal` | L2328 |
+| `method` | `internal static string FPDFVIEWERREFGetName(FpdfDocumentT document, string key) //, ref byte buffer, uint length)` | `internal` | L2352 |
+| `method` | `internal static int FPDFCountNamedDests(FpdfDocumentT document)` | `internal` | L2385 |
+| `method` | `internal static FpdfDestT FPDFGetNamedDestByName(FpdfDocumentT document, string name)` | `internal` | L2402 |
+| `method` | `internal static FpdfDestT FPDFGetNamedDest(             FpdfDocumentT document,             int index,             out string name         ) //, IntPtr buffer, out int buflen)` | `internal` | L2432 |
+| `method` | `internal static int FPDFGetXFAPacketCount(FpdfDocumentT document)` | `internal` | L2467 |
+| `method` | `internal static string FPDFGetXFAPacketName(FpdfDocumentT document, int index) //, IntPtr buffer, uint buflen)` | `internal` | L2491 |
+| `method` | `internal static string FPDFGetXFAPacketContent(FpdfDocumentT document, int index) //, IntPtr buffer, uint buflen, out uint out_buflen)` | `internal` | L2530 |
 | `nested-type` | `internal  class MemoryMappedHandle` | `internal` | L17 |
-| `nested-type` | `internal  class MappedViewHandle` | `internal` | L34 |
-| `method` | `[DllImport("kernel32.dll", SetLastError = true)]         private static extern bool IsWow64Process2(             IntPtr process,             out ushort processMachine,             out ushort nativeMachine         )` | `private` | L55 |
-| `method` | `[DllImport(             "kernel32",             EntryPoint = "LoadLibraryW",             SetLastError = true,             CharSet = CharSet.Auto         )]         private static extern IntPtr LoadLibraryWin(             [MarshalAs(UnmanagedType.LPTStr)] string lpFileName         )` | `private` | L71 |
-| `method` | `[DllImport("libdl.so.2", EntryPoint = "dlopen")]         private static extern IntPtr dlopenLinux(string filename, int flags)` | `private` | L90 |
-| `method` | `[DllImport("libdl.dylib", EntryPoint = "dlopen")]         private static extern IntPtr dlopenOSX(string filename, int flags)` | `private` | L102 |
-| `method` | `[DllImport("Kernel32.dll", EntryPoint = "FreeLibrary", SetLastError = true)]         private static extern bool FreeLibraryWin(IntPtr handle)` | `private` | L111 |
-| `method` | `[DllImport("libdl.so.2", EntryPoint = "dlclose")]         private static extern int dlcloseLinux(IntPtr handle)` | `private` | L119 |
-| `method` | `[DllImport("libdl.dylib", EntryPoint = "dlclose")]         private static extern int dlcloseOSX(IntPtr handle)` | `private` | L127 |
-| `method` | `[DllImport("Kernel32.dll", EntryPoint = "GetModuleHandleA", SetLastError = true)]         private static extern IntPtr GetModuleHandleWin(             [MarshalAs(UnmanagedType.LPStr)] string name         )` | `private` | L140 |
-| `method` | `[DllImport("Gdi32.dll", EntryPoint = "SetWorldTransform", SetLastError = true)]         private static extern void SetWorldTransformWin(             IntPtr hdc,             [MarshalAs(UnmanagedType.LPStruct)] FSMatrix pMatrix         )` | `private` | L159 |
-| `method` | `[DllImport("Gdi32.dll", EntryPoint = "IntersectClipRect", SetLastError = true)]         private static extern int IntersectClipRectWin(             IntPtr hdc,             int left,             int top,             int right,             int bottom         )` | `private` | L176 |
-| `method` | `[DllImport(             "kernel32.dll",             CharSet = CharSet.Unicode,             EntryPoint = "SetDllDirectoryW",             SetLastError = true         )]         [return: MarshalAs(UnmanagedType.Bool)]         private static extern bool SetDllDirectoryWin(string lpPathName)` | `private` | L196 |
-| `method` | `[DllImport("kernel32.dll", EntryPoint = "GetModuleFileNameW", SetLastError = true)]         private static extern int GetModuleFileNameWin(             [In] IntPtr hModule,             [MarshalAs(UnmanagedType.LPWStr)] [Out] StringBuilder lpFilename,             [MarshalAs(UnmanagedType.U4)] [In] int nSize         )` | `private` | L230 |
-| `method` | `[DllImport("libdl.dylib", EntryPoint = "dladdr")]         private static extern int dladdrOSX(IntPtr hModule, out DlInfo info)` | `private` | L249 |
-| `method` | `[DllImport(             "kernel32.dll",             EntryPoint = "CreateFileMapping",             SetLastError = true,             CharSet = CharSet.Auto         )]         private static extern MemoryMappedHandle CreateFileMappingWin(             SafeHandle hFile,             IntPtr lpFileMappingAttributes,             FileMapProtection flProtect,             uint dwMaximumSizeHigh,             uint dwMaximumSizeLow,             [MarshalAs(UnmanagedType.LPTStr)] string lpName         )` | `private` | L269 |
-| `method` | `[DllImport("kernel32.dll", EntryPoint = "CloseHandle", SetLastError = true)]         [return: MarshalAs(UnmanagedType.Bool)]         private static extern bool CloseHandleWin(IntPtr hObject)` | `private` | L290 |
-| `method` | `[DllImport("kernel32.dll", EntryPoint = "MapViewOfFile", SetLastError = true)]         private static extern MappedViewHandle MapViewOfFileWin(             SafeHandle hFileMappingObject,             FileMapAccess dwDesiredAccess,             uint dwFileOffsetHigh,             uint dwFileOffsetLow,             uint dwNumberOfBytesToMap         )` | `private` | L305 |
-| `method` | `[DllImport("kernel32.dll", EntryPoint = "UnmapViewOfFile", SetLastError = true)]         private static extern bool UnmapViewOfFileWin(IntPtr lpBaseAddress)` | `private` | L320 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "SetGraphicsMode")]         private static extern int SetGraphicsModeWin(IntPtr hdc, int iMode)` | `private` | L328 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "ModifyWorldTransform")]         private static extern bool ModifyWorldTransformWin(             IntPtr hdc,             [In] ref XForm lpXform,             uint iMode         )` | `private` | L340 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "SetViewportOrgEx")]         private static extern bool SetViewportOrgExWin(             IntPtr hdc,             int X,             int Y,             out LPoint lpPoint         )` | `private` | L358 |
-| `method` | `[DllImport("User32.dll", EntryPoint = "GetKeyboardState", SetLastError = true)]         private static extern int GetKeyboardStateWin(byte[] pbKeyState)` | `private` | L374 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "DeleteObject")]         [return: MarshalAs(UnmanagedType.Bool)]         private static extern bool DeleteObjectWin([In] IntPtr hObject)` | `private` | L382 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "GetDeviceCaps")]         private static extern int GetDeviceCapsWin(IntPtr hdc, int nIndex)` | `private` | L391 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "Rectangle")]         private static extern bool RectangleWin(             IntPtr hdc,             int nLeftRect,             int nTopRect,             int nRightRect,             int nBottomRect         )` | `private` | L406 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "CreateCompatibleDC", SetLastError = true)]         private static extern IntPtr CreateCompatibleDCWin([In] IntPtr hdc)` | `private` | L420 |
-| `method` | `[DllImport("user32.dll", EntryPoint = "GetDC")]         private static extern IntPtr GetDCWin(IntPtr hWnd)` | `private` | L428 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "CreateCompatibleBitmap")]         private static extern IntPtr CreateCompatibleBitmapWin(             [In] IntPtr hdc,             int nWidth,             int nHeight         )` | `private` | L440 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "SelectObject")]         private static extern IntPtr SelectObjectWin([In] IntPtr hdc, [In] IntPtr hgdiobj)` | `private` | L452 |
-| `method` | `[DllImport("gdi32.dll", EntryPoint = "CreateSolidBrush")]         private static extern IntPtr CreateSolidBrushWin(int crColor)` | `private` | L460 |
-| `method` | `[DllImport("User32.dll", EntryPoint = "ToAscii", SetLastError = true)]         private static extern int ToAsciiWin(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int uFlags         )` | `private` | L478 |
-| `method` | `[DllImport("User32.dll", EntryPoint = "ToUnicode", SetLastError = true)]         private static extern int ToUnicodeWin(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int buflen,             int uFlags         )` | `private` | L536 |
+| `nested-type` | `internal  class MappedViewHandle` | `internal` | L41 |
+| `method` | `[DllImport("kernel32.dll", SetLastError = true)]         private static extern bool IsWow64Process2(             IntPtr process,             out ushort processMachine,             out ushort nativeMachine         )` | `private` | L69 |
+| `method` | `[DllImport(             "kernel32",             EntryPoint = "LoadLibraryW",             SetLastError = true,             CharSet = CharSet.Auto         )]         private static extern IntPtr LoadLibraryWin(             [MarshalAs(UnmanagedType.LPTStr)] string lpFileName         )` | `private` | L85 |
+| `method` | `[DllImport("libdl.so.2", EntryPoint = "dlopen")]         private static extern IntPtr dlopenLinux(string filename, int flags)` | `private` | L104 |
+| `method` | `[DllImport("libdl.dylib", EntryPoint = "dlopen")]         private static extern IntPtr dlopenOSX(string filename, int flags)` | `private` | L116 |
+| `method` | `[DllImport("Kernel32.dll", EntryPoint = "FreeLibrary", SetLastError = true)]         private static extern bool FreeLibraryWin(IntPtr handle)` | `private` | L125 |
+| `method` | `[DllImport("libdl.so.2", EntryPoint = "dlclose")]         private static extern int dlcloseLinux(IntPtr handle)` | `private` | L133 |
+| `method` | `[DllImport("libdl.dylib", EntryPoint = "dlclose")]         private static extern int dlcloseOSX(IntPtr handle)` | `private` | L141 |
+| `method` | `[DllImport("Kernel32.dll", EntryPoint = "GetModuleHandleA", SetLastError = true)]         private static extern IntPtr GetModuleHandleWin(             [MarshalAs(UnmanagedType.LPStr)] string name         )` | `private` | L154 |
+| `method` | `[DllImport("Gdi32.dll", EntryPoint = "SetWorldTransform", SetLastError = true)]         private static extern void SetWorldTransformWin(             IntPtr hdc,             [MarshalAs(UnmanagedType.LPStruct)] FSMatrix pMatrix         )` | `private` | L173 |
+| `method` | `[DllImport("Gdi32.dll", EntryPoint = "IntersectClipRect", SetLastError = true)]         private static extern int IntersectClipRectWin(             IntPtr hdc,             int left,             int top,             int right,             int bottom         )` | `private` | L190 |
+| `method` | `[DllImport(             "kernel32.dll",             CharSet = CharSet.Unicode,             EntryPoint = "SetDllDirectoryW",             SetLastError = true         )]         [return: MarshalAs(UnmanagedType.Bool)]         private static extern bool SetDllDirectoryWin(string lpPathName)` | `private` | L210 |
+| `method` | `[DllImport("kernel32.dll", EntryPoint = "GetModuleFileNameW", SetLastError = true)]         private static extern int GetModuleFileNameWin(             [In] IntPtr hModule,             [MarshalAs(UnmanagedType.LPWStr)] [Out] StringBuilder lpFilename,             [MarshalAs(UnmanagedType.U4)] [In] int nSize         )` | `private` | L244 |
+| `method` | `[DllImport("libdl.dylib", EntryPoint = "dladdr")]         private static extern int dladdrOSX(IntPtr hModule, out DlInfo info)` | `private` | L263 |
+| `method` | `[DllImport(             "kernel32.dll",             EntryPoint = "CreateFileMapping",             SetLastError = true,             CharSet = CharSet.Auto         )]         private static extern MemoryMappedHandle CreateFileMappingWin(             SafeHandle hFile,             IntPtr lpFileMappingAttributes,             FileMapProtection flProtect,             uint dwMaximumSizeHigh,             uint dwMaximumSizeLow,             [MarshalAs(UnmanagedType.LPTStr)] string lpName         )` | `private` | L283 |
+| `method` | `[DllImport("kernel32.dll", EntryPoint = "CloseHandle", SetLastError = true)]         [return: MarshalAs(UnmanagedType.Bool)]         private static extern bool CloseHandleWin(IntPtr hObject)` | `private` | L304 |
+| `method` | `[DllImport("kernel32.dll", EntryPoint = "MapViewOfFile", SetLastError = true)]         private static extern MappedViewHandle MapViewOfFileWin(             SafeHandle hFileMappingObject,             FileMapAccess dwDesiredAccess,             uint dwFileOffsetHigh,             uint dwFileOffsetLow,             uint dwNumberOfBytesToMap         )` | `private` | L319 |
+| `method` | `[DllImport("kernel32.dll", EntryPoint = "UnmapViewOfFile", SetLastError = true)]         private static extern bool UnmapViewOfFileWin(IntPtr lpBaseAddress)` | `private` | L334 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "SetGraphicsMode")]         private static extern int SetGraphicsModeWin(IntPtr hdc, int iMode)` | `private` | L342 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "ModifyWorldTransform")]         private static extern bool ModifyWorldTransformWin(             IntPtr hdc,             [In] ref XForm lpXform,             uint iMode         )` | `private` | L354 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "SetViewportOrgEx")]         private static extern bool SetViewportOrgExWin(             IntPtr hdc,             int X,             int Y,             out LPoint lpPoint         )` | `private` | L372 |
+| `method` | `[DllImport("User32.dll", EntryPoint = "GetKeyboardState", SetLastError = true)]         private static extern int GetKeyboardStateWin(byte[] pbKeyState)` | `private` | L388 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "DeleteObject")]         [return: MarshalAs(UnmanagedType.Bool)]         private static extern bool DeleteObjectWin([In] IntPtr hObject)` | `private` | L396 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "GetDeviceCaps")]         private static extern int GetDeviceCapsWin(IntPtr hdc, int nIndex)` | `private` | L405 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "Rectangle")]         private static extern bool RectangleWin(             IntPtr hdc,             int nLeftRect,             int nTopRect,             int nRightRect,             int nBottomRect         )` | `private` | L420 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "CreateCompatibleDC", SetLastError = true)]         private static extern IntPtr CreateCompatibleDCWin([In] IntPtr hdc)` | `private` | L434 |
+| `method` | `[DllImport("user32.dll", EntryPoint = "GetDC")]         private static extern IntPtr GetDCWin(IntPtr hWnd)` | `private` | L442 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "CreateCompatibleBitmap")]         private static extern IntPtr CreateCompatibleBitmapWin(             [In] IntPtr hdc,             int nWidth,             int nHeight         )` | `private` | L454 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "SelectObject")]         private static extern IntPtr SelectObjectWin([In] IntPtr hdc, [In] IntPtr hgdiobj)` | `private` | L466 |
+| `method` | `[DllImport("gdi32.dll", EntryPoint = "CreateSolidBrush")]         private static extern IntPtr CreateSolidBrushWin(int crColor)` | `private` | L474 |
+| `method` | `[DllImport("User32.dll", EntryPoint = "ToAscii", SetLastError = true)]         private static extern int ToAsciiWin(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int uFlags         )` | `private` | L492 |
+| `method` | `[DllImport("User32.dll", EntryPoint = "ToUnicode", SetLastError = true)]         private static extern int ToUnicodeWin(             int uVirtKey,             int uScanCode,             byte[] lpbKeyState,             byte[] lpChar,             int buflen,             int uFlags         )` | `private` | L550 |
 
 ### `DotPdfium.Native.Pdfium.Enums.FpdfRenderFlags`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Enums/FpdfRenderFlags.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Enums/FpdfRenderFlags.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Enums/FpdfRenderFlags.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Enums/FpdfRenderFlags.cs#L6)
 
 ```csharp
 internal  enum FpdfRenderFlags
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `NONE = 0x00` | `internal` | L9 |
-| `enum-member` | `ANNOT = 0x01` | `internal` | L12 |
-| `enum-member` | `LCD_TEXT = 0x02` | `internal` | L15 |
-| `enum-member` | `NO_NATIVETEXT = 0x04` | `internal` | L18 |
-| `enum-member` | `GRAYSCALE = 0x08` | `internal` | L21 |
-| `enum-member` | `DEBUG_INFO = 0x80` | `internal` | L24 |
-| `enum-member` | `NO_CATCH = 0x100` | `internal` | L29 |
-| `enum-member` | `RENDER_LIMITEDIMAGECACHE = 0x200` | `internal` | L32 |
-| `enum-member` | `RENDER_FORCEHALFTONE = 0x400` | `internal` | L35 |
-| `enum-member` | `PRINTING = 0x800` | `internal` | L38 |
-| `enum-member` | `REVERSE_BYTE_ORDER = 0x10` | `internal` | L41 |
-| `enum-member` | `THUMBNAIL = 0x8000` | `internal` | L46 |
-| `enum-member` | `RENDER_NO_SMOOTHTEXT = 0x1000` | `internal` | L49 |
-| `enum-member` | `RENDER_NO_SMOOTHIMAGE = 0x2000` | `internal` | L52 |
-| `enum-member` | `RENDER_NO_SMOOTHPATH = 0x4000` | `internal` | L55 |
+| `enum-member` | `NONE = 0x00` | `internal` | L12 |
+| `enum-member` | `ANNOT = 0x01` | `internal` | L18 |
+| `enum-member` | `LCD_TEXT = 0x02` | `internal` | L24 |
+| `enum-member` | `NO_NATIVETEXT = 0x04` | `internal` | L30 |
+| `enum-member` | `GRAYSCALE = 0x08` | `internal` | L36 |
+| `enum-member` | `DEBUG_INFO = 0x80` | `internal` | L42 |
+| `enum-member` | `NO_CATCH = 0x100` | `internal` | L50 |
+| `enum-member` | `RENDER_LIMITEDIMAGECACHE = 0x200` | `internal` | L56 |
+| `enum-member` | `RENDER_FORCEHALFTONE = 0x400` | `internal` | L62 |
+| `enum-member` | `PRINTING = 0x800` | `internal` | L68 |
+| `enum-member` | `REVERSE_BYTE_ORDER = 0x10` | `internal` | L74 |
+| `enum-member` | `THUMBNAIL = 0x8000` | `internal` | L82 |
+| `enum-member` | `RENDER_NO_SMOOTHTEXT = 0x1000` | `internal` | L88 |
+| `enum-member` | `RENDER_NO_SMOOTHIMAGE = 0x2000` | `internal` | L94 |
+| `enum-member` | `RENDER_NO_SMOOTHPATH = 0x4000` | `internal` | L100 |
 
 ### `DotPdfium.Native.Pdfium.Enums.FpdfTypicalWeight`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Enums/FpdfTypicalWeight.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Enums/FpdfTypicalWeight.cs#L6)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Enums/FpdfTypicalWeight.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Enums/FpdfTypicalWeight.cs#L6)
 
 ```csharp
 internal  enum FpdfTypicalWeight
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Normal = 400` | `internal` | L8 |
-| `enum-member` | `FW_Bold = 700` | `internal` | L9 |
+| `enum-member` | `Normal = 400` | `internal` | L11 |
+| `enum-member` | `FW_Bold = 700` | `internal` | L15 |
 
 ### `DotPdfium.Native.Pdfium.Structs.ActionAddSegment`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs#L6)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs#L6)
 
 ```csharp
 internal  delegate ActionAddSegment
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void ActionAddSegment(IntPtr FX_DOWNLOADHINTS, long offset, long size);` | `internal` | L6 |
 
 ### `DotPdfium.Native.Pdfium.Structs.DeleteFontCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L118`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L118)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L118`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L118)
 
 ```csharp
 internal  delegate DeleteFontCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void DeleteFontCallback(IntPtr pThis, IntPtr hFont);` | `internal` | L118 |
 
 ### `DotPdfium.Native.Pdfium.Structs.EnumFontsCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L22`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L22)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L22`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L22)
 
 ```csharp
 internal  delegate EnumFontsCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void EnumFontsCallback(IntPtr pThis, IntPtr pMapper);` | `internal` | L22 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_DoGoToActionCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L230`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L230)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L230`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L230)
 
 ```csharp
 internal  delegate FFI_DoGoToActionCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_DoGoToActionCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         int nPageIndex,         PdfZoomTypes zoomMode,         [MarshalAs(UnmanagedType.LPArray, ArraySubType = UnmanagedType.R4, SizeParamIndex = 4)]             float[] fPosArray,         int sizeofArray     );` | `internal` | L230 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_DoURIActionCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L214`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L214)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L214`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L214)
 
 ```csharp
 internal  delegate FFI_DoURIActionCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_DoURIActionCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         [MarshalAs(UnmanagedType.LPStr)] string bsURI     );` | `internal` | L214 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_ExecuteNamedActionCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L183`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L183)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L183`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L183)
 
 ```csharp
 internal  delegate FFI_ExecuteNamedActionCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_ExecuteNamedActionCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         [MarshalAs(UnmanagedType.LPStr)] string namedAction     );` | `internal` | L183 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_GetCurrentPageCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L156`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L156)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L156`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L156)
 
 ```csharp
 internal  delegate FFI_GetCurrentPageCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate IntPtr FFI_GetCurrentPageCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         IntPtr document     );` | `internal` | L156 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_GetLocalTimeCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L117`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L117)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L117`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L117)
 
 ```csharp
 internal  delegate FFI_GetLocalTimeCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     [return: MarshalAs(UnmanagedType.Struct)]     internal delegate PdfSystemTime FFI_GetLocalTimeCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis     );` | `internal` | L117 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_GetPageCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L142`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L142)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L142`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L142)
 
 ```csharp
 internal  delegate FFI_GetPageCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate IntPtr FFI_GetPageCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         IntPtr document,         int nPageIndex     );` | `internal` | L142 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_GetRotationCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L169`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L169)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L169`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L169)
 
 ```csharp
 internal  delegate FFI_GetRotationCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate PdfRotation FFI_GetRotationCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         IntPtr page     );` | `internal` | L169 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_InvalidateCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L29`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L29)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L29`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L29)
 
 ```csharp
 internal  delegate FFI_InvalidateCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_InvalidateCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         IntPtr page,         [MarshalAs(UnmanagedType.R8)] double left,         [MarshalAs(UnmanagedType.R8)] double top,         [MarshalAs(UnmanagedType.R8)] double right,         [MarshalAs(UnmanagedType.R8)] double bottom     );` | `internal` | L29 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_KillTimerCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L105`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L105)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L105`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L105)
 
 ```csharp
 internal  delegate FFI_KillTimerCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_KillTimerCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         int nTimerID     );` | `internal` | L105 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_OnChangeCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L128`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L128)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L128`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L128)
 
 ```csharp
 internal  delegate FFI_OnChangeCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_OnChangeCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis     );` | `internal` | L128 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_OutputSelectedRectCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L51`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L51)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L51`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L51)
 
 ```csharp
 internal  delegate FFI_OutputSelectedRectCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_OutputSelectedRectCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         IntPtr page,         [MarshalAs(UnmanagedType.R8)] double left,         [MarshalAs(UnmanagedType.R8)] double top,         [MarshalAs(UnmanagedType.R8)] double right,         [MarshalAs(UnmanagedType.R8)] double bottom     );` | `internal` | L51 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_SetCursorCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L67`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L67)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L67`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L67)
 
 ```csharp
 internal  delegate FFI_SetCursorCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_SetCursorCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         PdfCursorTypes nCursorType     );` | `internal` | L67 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_SetTextFieldFocusCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L198`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L198)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L198`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L198)
 
 ```csharp
 internal  delegate FFI_SetTextFieldFocusCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void FFI_SetTextFieldFocusCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         [MarshalAs(UnmanagedType.LPWStr)] string value,         [MarshalAs(UnmanagedType.I4)] int valueLen,         [MarshalAs(UnmanagedType.Bool)] bool is_focus,         IntPtr field     );` | `internal` | L198 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FFI_SetTimerCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L92`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L92)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L92`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L92)
 
 ```csharp
 internal  delegate FFI_SetTimerCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate int FFI_SetTimerCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis,         int uElapse,         TimerCallback lpTimerFunc     );` | `internal` | L92 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FPDF_FORMFILLINFO1`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L354`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L354)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L357`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L357)
 
 ```csharp
 internal  class FPDF_FORMFILLINFO1
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int Version` | `public` | L360 |
-| `field` | `public  ReleaseCallback Release` | `public` | L367 |
-| `field` | `public  FFI_InvalidateCallback FFI_Invalidate` | `public` | L374 |
-| `field` | `public  FFI_OutputSelectedRectCallback FFI_OutputSelectedRect` | `public` | L381 |
-| `field` | `public  FFI_SetCursorCallback FFI_SetCursor` | `public` | L388 |
-| `field` | `public  FFI_SetTimerCallback FFI_SetTimer` | `public` | L395 |
-| `field` | `public  FFI_KillTimerCallback FFI_KillTimer` | `public` | L402 |
-| `field` | `public  FFI_GetLocalTimeCallback FFI_GetLocalTime` | `public` | L409 |
-| `field` | `public  FFI_OnChangeCallback FFI_OnChange` | `public` | L416 |
-| `field` | `public  FFI_GetPageCallback FFI_GetPage` | `public` | L423 |
-| `field` | `public  FFI_GetCurrentPageCallback FFI_GetCurrentPage` | `public` | L430 |
-| `field` | `public  FFI_GetRotationCallback FFI_GetRotation` | `public` | L437 |
-| `field` | `public  FFI_ExecuteNamedActionCallback FFI_ExecuteNamedAction` | `public` | L444 |
-| `field` | `public  FFI_SetTextFieldFocusCallback FFI_SetTextFieldFocus` | `public` | L451 |
-| `field` | `public  FFI_DoURIActionCallback FFI_DoURIAction` | `public` | L458 |
-| `field` | `public  FFI_DoGoToActionCallback FFI_DoGoToAction` | `public` | L465 |
-| `field` | `private  IntPtr m_pJsPlatform` | `private` | L470 |
+| `field` | `public  int Version` | `public` | L363 |
+| `field` | `public  ReleaseCallback Release` | `public` | L370 |
+| `field` | `public  FFI_InvalidateCallback FFI_Invalidate` | `public` | L377 |
+| `field` | `public  FFI_OutputSelectedRectCallback FFI_OutputSelectedRect` | `public` | L384 |
+| `field` | `public  FFI_SetCursorCallback FFI_SetCursor` | `public` | L391 |
+| `field` | `public  FFI_SetTimerCallback FFI_SetTimer` | `public` | L398 |
+| `field` | `public  FFI_KillTimerCallback FFI_KillTimer` | `public` | L405 |
+| `field` | `public  FFI_GetLocalTimeCallback FFI_GetLocalTime` | `public` | L412 |
+| `field` | `public  FFI_OnChangeCallback FFI_OnChange` | `public` | L419 |
+| `field` | `public  FFI_GetPageCallback FFI_GetPage` | `public` | L426 |
+| `field` | `public  FFI_GetCurrentPageCallback FFI_GetCurrentPage` | `public` | L433 |
+| `field` | `public  FFI_GetRotationCallback FFI_GetRotation` | `public` | L440 |
+| `field` | `public  FFI_ExecuteNamedActionCallback FFI_ExecuteNamedAction` | `public` | L447 |
+| `field` | `public  FFI_SetTextFieldFocusCallback FFI_SetTextFieldFocus` | `public` | L454 |
+| `field` | `public  FFI_DoURIActionCallback FFI_DoURIAction` | `public` | L461 |
+| `field` | `public  FFI_DoGoToActionCallback FFI_DoGoToAction` | `public` | L468 |
+| `field` | `private  IntPtr m_pJsPlatform` | `private` | L473 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfActionT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfActionT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfActionT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfActionT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfActionT.cs#L8)
 
 ```csharp
 internal  struct FpdfActionT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfActionT Null` | `public` | L19 |
-| `constructor` | `FpdfActionT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfActionT IHandle<FpdfActionT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfActionT Null` | `public` | L23 |
+| `constructor` | `FpdfActionT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfActionT IHandle<FpdfActionT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfAnnotationT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAnnotationT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAnnotationT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAnnotationT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAnnotationT.cs#L8)
 
 ```csharp
 internal  struct FpdfAnnotationT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfAnnotationT Null` | `public` | L19 |
-| `constructor` | `FpdfAnnotationT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfAnnotationT IHandle<FpdfAnnotationT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfAnnotationT Null` | `public` | L23 |
+| `constructor` | `FpdfAnnotationT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfAnnotationT IHandle<FpdfAnnotationT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfAttachmentT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAttachmentT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAttachmentT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAttachmentT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAttachmentT.cs#L8)
 
 ```csharp
 internal  struct FpdfAttachmentT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfAttachmentT Null` | `public` | L19 |
-| `constructor` | `FpdfAttachmentT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfAttachmentT IHandle<FpdfAttachmentT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfAttachmentT Null` | `public` | L23 |
+| `constructor` | `FpdfAttachmentT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfAttachmentT IHandle<FpdfAttachmentT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfAvailT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAvailT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAvailT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAvailT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfAvailT.cs#L8)
 
 ```csharp
 internal  struct FpdfAvailT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfAvailT Null` | `public` | L19 |
-| `constructor` | `FpdfAvailT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfAvailT IHandle<FpdfAvailT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfAvailT Null` | `public` | L23 |
+| `constructor` | `FpdfAvailT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfAvailT IHandle<FpdfAvailT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfBitmapT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBitmapT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBitmapT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBitmapT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBitmapT.cs#L8)
 
 ```csharp
 internal  struct FpdfBitmapT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfBitmapT Null` | `public` | L19 |
-| `property` | `internal IntPtr Handle` | `internal` | L21 |
-| `constructor` | `internal FpdfBitmapT(IntPtr ptr)` | `internal` | L27 |
-| `method` | `FpdfBitmapT IHandle<FpdfBitmapT>.SetToNull()` | `private` | L32 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfBitmapT Null` | `public` | L23 |
+| `property` | `internal IntPtr Handle` | `internal` | L25 |
+| `constructor` | `internal FpdfBitmapT(IntPtr ptr)` | `internal` | L31 |
+| `method` | `FpdfBitmapT IHandle<FpdfBitmapT>.SetToNull()` | `private` | L36 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfBookmarkT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBookmarkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBookmarkT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBookmarkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfBookmarkT.cs#L8)
 
 ```csharp
 internal  struct FpdfBookmarkT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfBookmarkT Null` | `public` | L19 |
-| `constructor` | `FpdfBookmarkT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfBookmarkT IHandle<FpdfBookmarkT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfBookmarkT Null` | `public` | L23 |
+| `constructor` | `FpdfBookmarkT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfBookmarkT IHandle<FpdfBookmarkT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfCharsetFontMap`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfCharsetFontMap.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfCharsetFontMap.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfCharsetFontMap.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfCharsetFontMap.cs#L5)
 
 ```csharp
 internal  class FpdfCharsetFontMap
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  short Charset` | `public` | L8 |
-| `field` | `public  string Fontname` | `public` | L9 |
+| `field` | `public  short Charset` | `public` | L11 |
+| `field` | `public  string Fontname` | `public` | L15 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfClippathT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfClippathT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfClippathT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfClippathT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfClippathT.cs#L8)
 
 ```csharp
 internal  struct FpdfClippathT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfClippathT Null` | `public` | L19 |
-| `constructor` | `FpdfClippathT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfClippathT IHandle<FpdfClippathT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfClippathT Null` | `public` | L23 |
+| `constructor` | `FpdfClippathT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfClippathT IHandle<FpdfClippathT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfColor`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColor.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColor.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColor.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColor.cs#L5)
 
 ```csharp
 internal  class FpdfColor
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public byte A` | `public` | L8 |
-| `property` | `public byte R` | `public` | L9 |
-| `property` | `public byte G` | `public` | L10 |
-| `property` | `public byte B` | `public` | L11 |
-| `property` | `public int ARGB` | `public` | L12 |
+| `property` | `public byte A` | `public` | L11 |
+| `property` | `public byte R` | `public` | L15 |
+| `property` | `public byte G` | `public` | L19 |
+| `property` | `public byte B` | `public` | L23 |
+| `property` | `public int ARGB` | `public` | L27 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfColorScheme`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColorScheme.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColorScheme.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColorScheme.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfColorScheme.cs#L5)
 
 ```csharp
 internal  class FpdfColorScheme
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int PathFillColor` | `public` | L8 |
-| `field` | `public  int PathStrokeColor` | `public` | L9 |
-| `field` | `public  int TextFillColor` | `public` | L10 |
-| `field` | `public  int TextStrokeColor` | `public` | L11 |
+| `field` | `public  int PathFillColor` | `public` | L11 |
+| `field` | `public  int PathStrokeColor` | `public` | L15 |
+| `field` | `public  int TextFillColor` | `public` | L19 |
+| `field` | `public  int TextStrokeColor` | `public` | L23 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfDestT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDestT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDestT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDestT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDestT.cs#L8)
 
 ```csharp
 internal  struct FpdfDestT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfDestT Null` | `public` | L19 |
-| `constructor` | `FpdfDestT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfDestT IHandle<FpdfDestT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfDestT Null` | `public` | L23 |
+| `constructor` | `FpdfDestT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfDestT IHandle<FpdfDestT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfDocumentT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDocumentT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDocumentT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDocumentT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfDocumentT.cs#L8)
 
 ```csharp
 internal  struct FpdfDocumentT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfDocumentT Null` | `public` | L19 |
-| `constructor` | `FpdfDocumentT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfDocumentT IHandle<FpdfDocumentT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfDocumentT Null` | `public` | L23 |
+| `constructor` | `FpdfDocumentT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfDocumentT IHandle<FpdfDocumentT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfFontT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFontT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFontT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFontT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFontT.cs#L8)
 
 ```csharp
 internal  struct FpdfFontT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfFontT Null` | `public` | L19 |
-| `constructor` | `FpdfFontT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfFontT IHandle<FpdfFontT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfFontT Null` | `public` | L23 |
+| `constructor` | `FpdfFontT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfFontT IHandle<FpdfFontT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfFormFillInfo`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L243`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L243)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L243`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L243)
 
 ```csharp
 internal  class FpdfFormFillInfo
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `constructor` | `public FpdfFormFillInfo()` | `public` | L246 |
-| `field` | `public  int Version` | `public` | L251 |
-| `field` | `public  IntPtr Release` | `public` | L257 |
-| `field` | `public  IntPtr FFI_Invalidate` | `public` | L263 |
-| `field` | `public  IntPtr FFI_OutputSelectedRect` | `public` | L269 |
-| `field` | `public  IntPtr FFI_SetCursor` | `public` | L275 |
-| `field` | `public  IntPtr FFI_SetTimer` | `public` | L281 |
-| `field` | `public  IntPtr FFI_KillTimer` | `public` | L287 |
-| `field` | `public  IntPtr FFI_GetLocalTime` | `public` | L293 |
-| `field` | `public  IntPtr FFI_OnChange` | `public` | L299 |
-| `field` | `public  IntPtr FFI_GetPage` | `public` | L305 |
-| `field` | `public  IntPtr FFI_GetCurrentPage` | `public` | L311 |
-| `field` | `public  IntPtr FFI_GetRotation` | `public` | L317 |
-| `field` | `public  IntPtr FFI_ExecuteNamedAction` | `public` | L323 |
-| `field` | `public  IntPtr FFI_SetTextFieldFocus` | `public` | L329 |
-| `field` | `public  IntPtr FFI_DoURIAction` | `public` | L335 |
-| `field` | `public  IntPtr FFI_DoGoToAction` | `public` | L341 |
-| `field` | `private  IntPtr m_pJsPlatform` | `private` | L346 |
-| `property` | `internal IntPtr JsPlatform` | `internal` | L348 |
+| `constructor` | `public FpdfFormFillInfo()` | `public` | L249 |
+| `field` | `public  int Version` | `public` | L254 |
+| `field` | `public  IntPtr Release` | `public` | L260 |
+| `field` | `public  IntPtr FFI_Invalidate` | `public` | L266 |
+| `field` | `public  IntPtr FFI_OutputSelectedRect` | `public` | L272 |
+| `field` | `public  IntPtr FFI_SetCursor` | `public` | L278 |
+| `field` | `public  IntPtr FFI_SetTimer` | `public` | L284 |
+| `field` | `public  IntPtr FFI_KillTimer` | `public` | L290 |
+| `field` | `public  IntPtr FFI_GetLocalTime` | `public` | L296 |
+| `field` | `public  IntPtr FFI_OnChange` | `public` | L302 |
+| `field` | `public  IntPtr FFI_GetPage` | `public` | L308 |
+| `field` | `public  IntPtr FFI_GetCurrentPage` | `public` | L314 |
+| `field` | `public  IntPtr FFI_GetRotation` | `public` | L320 |
+| `field` | `public  IntPtr FFI_ExecuteNamedAction` | `public` | L326 |
+| `field` | `public  IntPtr FFI_SetTextFieldFocus` | `public` | L332 |
+| `field` | `public  IntPtr FFI_DoURIAction` | `public` | L338 |
+| `field` | `public  IntPtr FFI_DoGoToAction` | `public` | L344 |
+| `field` | `private  IntPtr m_pJsPlatform` | `private` | L349 |
+| `property` | `internal IntPtr JsPlatform` | `internal` | L351 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfFormHandleT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormHandleT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormHandleT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormHandleT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormHandleT.cs#L8)
 
 ```csharp
 internal  struct FpdfFormHandleT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfFormHandleT Null` | `public` | L19 |
-| `property` | `internal IntPtr Handle` | `internal` | L21 |
-| `constructor` | `internal FpdfFormHandleT(IntPtr ptr)` | `internal` | L23 |
-| `method` | `FpdfFormHandleT IHandle<FpdfFormHandleT>.SetToNull()` | `private` | L28 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfFormHandleT Null` | `public` | L23 |
+| `property` | `internal IntPtr Handle` | `internal` | L25 |
+| `constructor` | `internal FpdfFormHandleT(IntPtr ptr)` | `internal` | L27 |
+| `method` | `FpdfFormHandleT IHandle<FpdfFormHandleT>.SetToNull()` | `private` | L32 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfGlyphpathT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfGlyphpathT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfGlyphpathT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfGlyphpathT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfGlyphpathT.cs#L8)
 
 ```csharp
 internal  struct FpdfGlyphpathT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfGlyphpathT Null` | `public` | L19 |
-| `constructor` | `FpdfGlyphpathT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfGlyphpathT IHandle<FpdfGlyphpathT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfGlyphpathT Null` | `public` | L23 |
+| `constructor` | `FpdfGlyphpathT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfGlyphpathT IHandle<FpdfGlyphpathT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfImageObjMetaData`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfImageObjMetaData.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfImageObjMetaData.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfImageObjMetaData.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfImageObjMetaData.cs#L5)
 
 ```csharp
 internal  class FpdfImageObjMetaData
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int Width` | `public` | L9 |
-| `field` | `public  int Height` | `public` | L12 |
-| `field` | `public  float Horizontal_dpi` | `public` | L15 |
-| `field` | `public  float Vertical_dpi` | `public` | L18 |
-| `field` | `public  int Bits_per_pixel` | `public` | L21 |
-| `field` | `public  int Colorspace` | `public` | L24 |
-| `field` | `public  int MarkedContentId` | `public` | L28 |
+| `field` | `public  int Width` | `public` | L12 |
+| `field` | `public  int Height` | `public` | L18 |
+| `field` | `public  float Horizontal_dpi` | `public` | L24 |
+| `field` | `public  float Vertical_dpi` | `public` | L30 |
+| `field` | `public  int Bits_per_pixel` | `public` | L36 |
+| `field` | `public  int Colorspace` | `public` | L42 |
+| `field` | `public  int MarkedContentId` | `public` | L49 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfJavascriptActionT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfJavascriptActionT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfJavascriptActionT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfJavascriptActionT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfJavascriptActionT.cs#L8)
 
 ```csharp
 internal  struct FpdfJavascriptActionT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfJavascriptActionT Null` | `public` | L19 |
-| `constructor` | `FpdfJavascriptActionT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfJavascriptActionT IHandle<FpdfJavascriptActionT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfJavascriptActionT Null` | `public` | L23 |
+| `constructor` | `FpdfJavascriptActionT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfJavascriptActionT IHandle<FpdfJavascriptActionT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfLibraryConfig`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLibraryConfig.cs:L7`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLibraryConfig.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLibraryConfig.cs:L7`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLibraryConfig.cs#L7)
 
 ```csharp
 internal  class FpdfLibraryConfig
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  int Version` | `private` | L12 |
 | `field` | `private  IntPtr MPUserFontPaths` | `private` | L18 |
@@ -3329,513 +3331,513 @@ internal  class FpdfLibraryConfig
 | `field` | `private  IntPtr MPPlatform` | `private` | L34 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfLinkT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLinkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLinkT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLinkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfLinkT.cs#L8)
 
 ```csharp
 internal  struct FpdfLinkT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfLinkT Null` | `public` | L19 |
-| `constructor` | `FpdfLinkT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfLinkT IHandle<FpdfLinkT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfLinkT Null` | `public` | L23 |
+| `constructor` | `FpdfLinkT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfLinkT IHandle<FpdfLinkT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfPagelinkT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagelinkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagelinkT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagelinkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagelinkT.cs#L8)
 
 ```csharp
 internal  struct FpdfPagelinkT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfPagelinkT Null` | `public` | L19 |
-| `constructor` | `FpdfPagelinkT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfPagelinkT IHandle<FpdfPagelinkT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfPagelinkT Null` | `public` | L23 |
+| `constructor` | `FpdfPagelinkT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfPagelinkT IHandle<FpdfPagelinkT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfPageobjectmarkT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectmarkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectmarkT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectmarkT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectmarkT.cs#L8)
 
 ```csharp
 internal  struct FpdfPageobjectmarkT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfPageobjectmarkT Null` | `public` | L19 |
-| `constructor` | `FpdfPageobjectmarkT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfPageobjectmarkT IHandle<FpdfPageobjectmarkT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfPageobjectmarkT Null` | `public` | L23 |
+| `constructor` | `FpdfPageobjectmarkT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfPageobjectmarkT IHandle<FpdfPageobjectmarkT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfPageobjectT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageobjectT.cs#L8)
 
 ```csharp
 internal  struct FpdfPageobjectT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfPageobjectT Null` | `public` | L19 |
-| `constructor` | `FpdfPageobjectT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfPageobjectT IHandle<FpdfPageobjectT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfPageobjectT Null` | `public` | L23 |
+| `constructor` | `FpdfPageobjectT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfPageobjectT IHandle<FpdfPageobjectT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfPagerangeT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagerangeT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagerangeT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagerangeT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPagerangeT.cs#L8)
 
 ```csharp
 internal  struct FpdfPagerangeT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfPagerangeT Null` | `public` | L19 |
-| `constructor` | `FpdfPagerangeT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfPagerangeT IHandle<FpdfPagerangeT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfPagerangeT Null` | `public` | L23 |
+| `constructor` | `FpdfPagerangeT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfPagerangeT IHandle<FpdfPagerangeT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfPageT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPageT.cs#L8)
 
 ```csharp
 internal  struct FpdfPageT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfPageT Null` | `public` | L19 |
-| `constructor` | `FpdfPageT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfPageT IHandle<FpdfPageT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfPageT Null` | `public` | L23 |
+| `constructor` | `FpdfPageT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfPageT IHandle<FpdfPageT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfPathsegmentT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPathsegmentT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPathsegmentT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPathsegmentT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfPathsegmentT.cs#L8)
 
 ```csharp
 internal  struct FpdfPathsegmentT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfPathsegmentT Null` | `public` | L19 |
-| `constructor` | `FpdfPathsegmentT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfPathsegmentT IHandle<FpdfPathsegmentT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfPathsegmentT Null` | `public` | L23 |
+| `constructor` | `FpdfPathsegmentT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfPathsegmentT IHandle<FpdfPathsegmentT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfSchhandleT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSchhandleT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSchhandleT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSchhandleT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSchhandleT.cs#L8)
 
 ```csharp
 internal  struct FpdfSchhandleT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfSchhandleT Null` | `public` | L19 |
-| `constructor` | `FpdfSchhandleT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfSchhandleT IHandle<FpdfSchhandleT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfSchhandleT Null` | `public` | L23 |
+| `constructor` | `FpdfSchhandleT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfSchhandleT IHandle<FpdfSchhandleT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfSignatureT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSignatureT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSignatureT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSignatureT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSignatureT.cs#L8)
 
 ```csharp
 internal  struct FpdfSignatureT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfSignatureT Null` | `public` | L19 |
-| `constructor` | `FpdfSignatureT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfSignatureT IHandle<FpdfSignatureT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfSignatureT Null` | `public` | L23 |
+| `constructor` | `FpdfSignatureT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfSignatureT IHandle<FpdfSignatureT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfStructelementAttrT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrT.cs#L8)
 
 ```csharp
 internal  struct FpdfStructelementAttrT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfStructelementAttrT Null` | `public` | L19 |
-| `constructor` | `FpdfStructelementAttrT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfStructelementAttrT IHandle<FpdfStructelementAttrT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfStructelementAttrT Null` | `public` | L23 |
+| `constructor` | `FpdfStructelementAttrT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfStructelementAttrT IHandle<FpdfStructelementAttrT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfStructelementAttrValueT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrValueT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrValueT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrValueT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementAttrValueT.cs#L8)
 
 ```csharp
 internal  struct FpdfStructelementAttrValueT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfStructelementAttrValueT Null` | `public` | L19 |
-| `constructor` | `FpdfStructelementAttrValueT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfStructelementAttrValueT IHandle<FpdfStructelementAttrValueT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfStructelementAttrValueT Null` | `public` | L23 |
+| `constructor` | `FpdfStructelementAttrValueT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfStructelementAttrValueT IHandle<FpdfStructelementAttrValueT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfStructelementT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructelementT.cs#L8)
 
 ```csharp
 internal  struct FpdfStructelementT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfStructelementT Null` | `public` | L19 |
-| `constructor` | `FpdfStructelementT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfStructelementT IHandle<FpdfStructelementT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfStructelementT Null` | `public` | L23 |
+| `constructor` | `FpdfStructelementT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfStructelementT IHandle<FpdfStructelementT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfStructtreeT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructtreeT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructtreeT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructtreeT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfStructtreeT.cs#L8)
 
 ```csharp
 internal  struct FpdfStructtreeT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfStructtreeT Null` | `public` | L19 |
-| `constructor` | `FpdfStructtreeT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfStructtreeT IHandle<FpdfStructtreeT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfStructtreeT Null` | `public` | L23 |
+| `constructor` | `FpdfStructtreeT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfStructtreeT IHandle<FpdfStructtreeT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfSysfontinfo`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L121`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L121)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L121`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L121)
 
 ```csharp
 internal  class FpdfSysfontinfo
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `constructor` | `public FpdfSysfontinfo()` | `public` | L125 |
-| `field` | `public  int Version` | `public` | L130 |
-| `field` | `public  ReleaseFontsCallback Release` | `public` | L137 |
-| `field` | `public  EnumFontsCallback EnumFonts` | `public` | L144 |
-| `field` | `public  MapFontCallback MapFont` | `public` | L151 |
-| `field` | `public  GetFontCallback GetFont` | `public` | L158 |
-| `field` | `public  GetFontDataCallback GetFontData` | `public` | L165 |
-| `field` | `public  GetFaceNameCallback GetFaceName` | `public` | L172 |
-| `field` | `public  GetFontCharsetCallback GetFontCharset` | `public` | L179 |
-| `field` | `public  DeleteFontCallback DeleteFont` | `public` | L186 |
+| `constructor` | `public FpdfSysfontinfo()` | `public` | L128 |
+| `field` | `public  int Version` | `public` | L133 |
+| `field` | `public  ReleaseFontsCallback Release` | `public` | L140 |
+| `field` | `public  EnumFontsCallback EnumFonts` | `public` | L147 |
+| `field` | `public  MapFontCallback MapFont` | `public` | L154 |
+| `field` | `public  GetFontCallback GetFont` | `public` | L161 |
+| `field` | `public  GetFontDataCallback GetFontData` | `public` | L168 |
+| `field` | `public  GetFaceNameCallback GetFaceName` | `public` | L175 |
+| `field` | `public  GetFontCharsetCallback GetFontCharset` | `public` | L182 |
+| `field` | `public  DeleteFontCallback DeleteFont` | `public` | L189 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfTextpageT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfTextpageT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfTextpageT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfTextpageT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfTextpageT.cs#L8)
 
 ```csharp
 internal  struct FpdfTextpageT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfTextpageT Null` | `public` | L19 |
-| `constructor` | `FpdfTextpageT(IntPtr ptr)` | `private` | L21 |
-| `method` | `FpdfTextpageT IHandle<FpdfTextpageT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfTextpageT Null` | `public` | L23 |
+| `constructor` | `FpdfTextpageT(IntPtr ptr)` | `private` | L25 |
+| `method` | `FpdfTextpageT IHandle<FpdfTextpageT>.SetToNull()` | `private` | L30 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FpdfXobjectT`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfXobjectT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfXobjectT.cs#L8)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfXobjectT.cs:L8`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfXobjectT.cs#L8)
 
 ```csharp
 internal  struct FpdfXobjectT
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  IntPtr _ptr` | `private` | L11 |
 | `property` | `public bool IsNull` | `public` | L14 |
-| `method` | `public override string ToString()` | `public` | L16 |
-| `property` | `public static FpdfXobjectT Null` | `public` | L19 |
-| `constructor` | `public FpdfXobjectT(IntPtr ptr)` | `public` | L21 |
-| `method` | `FpdfXobjectT IHandle<FpdfXobjectT>.SetToNull()` | `private` | L26 |
+| `method` | `public override string ToString()` | `public` | L20 |
+| `property` | `public static FpdfXobjectT Null` | `public` | L23 |
+| `constructor` | `public FpdfXobjectT(IntPtr ptr)` | `public` | L29 |
+| `method` | `FpdfXobjectT IHandle<FpdfXobjectT>.SetToNull()` | `private` | L34 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FSMatrix`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs#L6)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs#L6)
 
 ```csharp
 internal  class FSMatrix
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public float A` | `public` | L9 |
-| `property` | `public float B` | `public` | L10 |
-| `property` | `public float C` | `public` | L11 |
-| `property` | `public float D` | `public` | L12 |
-| `property` | `public float E` | `public` | L13 |
-| `property` | `public float F` | `public` | L14 |
-| `constructor` | `public FSMatrix(float a, float b, float c, float d, float e, float f)` | `public` | L16 |
-| `method` | `public override string ToString()` | `public` | L26 |
+| `property` | `public float A` | `public` | L12 |
+| `property` | `public float B` | `public` | L16 |
+| `property` | `public float C` | `public` | L20 |
+| `property` | `public float D` | `public` | L24 |
+| `property` | `public float E` | `public` | L28 |
+| `property` | `public float F` | `public` | L32 |
+| `constructor` | `public FSMatrix(float a, float b, float c, float d, float e, float f)` | `public` | L43 |
+| `method` | `public override string ToString()` | `public` | L57 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FSPointF`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FSPointF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSPointF.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FSPointF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSPointF.cs#L5)
 
 ```csharp
 internal  class FSPointF
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public float X` | `public` | L8 |
-| `property` | `public float Y` | `public` | L9 |
-| `constructor` | `public FSPointF()` | `public` | L11 |
-| `constructor` | `public FSPointF(float x, float y)` | `public` | L13 |
+| `property` | `public float X` | `public` | L11 |
+| `property` | `public float Y` | `public` | L15 |
+| `constructor` | `public FSPointF()` | `public` | L20 |
+| `constructor` | `public FSPointF(float x, float y)` | `public` | L27 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FSQuadPointsF`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FSQuadPointsF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSQuadPointsF.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FSQuadPointsF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSQuadPointsF.cs#L5)
 
 ```csharp
 internal  class FSQuadPointsF
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  float X1` | `public` | L8 |
-| `field` | `public  float Y1` | `public` | L9 |
-| `field` | `public  float X2` | `public` | L10 |
-| `field` | `public  float Y2` | `public` | L11 |
-| `field` | `public  float X3` | `public` | L12 |
-| `field` | `public  float Y3` | `public` | L13 |
-| `field` | `public  float X4` | `public` | L14 |
-| `field` | `public  float Y4` | `public` | L15 |
+| `field` | `public  float X1` | `public` | L11 |
+| `field` | `public  float Y1` | `public` | L15 |
+| `field` | `public  float X2` | `public` | L19 |
+| `field` | `public  float Y2` | `public` | L23 |
+| `field` | `public  float X3` | `public` | L27 |
+| `field` | `public  float Y3` | `public` | L31 |
+| `field` | `public  float X4` | `public` | L35 |
+| `field` | `public  float Y4` | `public` | L39 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FSRectF`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FSRectF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSRectF.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FSRectF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSRectF.cs#L5)
 
 ```csharp
 internal  class FSRectF
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public float Left` | `public` | L8 |
-| `property` | `public float Top` | `public` | L9 |
-| `property` | `public float Right` | `public` | L10 |
-| `property` | `public float Bottom` | `public` | L11 |
-| `constructor` | `public FSRectF(float left, float top, float right, float bottom)` | `public` | L13 |
-| `constructor` | `public FSRectF()` | `public` | L21 |
+| `property` | `public float Left` | `public` | L11 |
+| `property` | `public float Top` | `public` | L15 |
+| `property` | `public float Right` | `public` | L19 |
+| `property` | `public float Bottom` | `public` | L23 |
+| `constructor` | `public FSRectF(float left, float top, float right, float bottom)` | `public` | L32 |
+| `constructor` | `public FSRectF()` | `public` | L43 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FSSizeF`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FSSizeF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSSizeF.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FSSizeF.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FSSizeF.cs#L5)
 
 ```csharp
 internal  class FSSizeF
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public float Width` | `public` | L8 |
-| `property` | `public float Height` | `public` | L9 |
-| `constructor` | `public FSSizeF()` | `public` | L11 |
-| `constructor` | `public FSSizeF(float width, float height)` | `public` | L13 |
+| `property` | `public float Width` | `public` | L11 |
+| `property` | `public float Height` | `public` | L15 |
+| `constructor` | `public FSSizeF()` | `public` | L20 |
+| `constructor` | `public FSSizeF(float width, float height)` | `public` | L27 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FuncIsDataAvail`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs:L9`](src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs#L9)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs:L9`](src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs#L9)
 
 ```csharp
 internal  delegate FuncIsDataAvail
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate int FuncIsDataAvail(IntPtr FX_FILEAVAIL, long offset, long size);` | `internal` | L9 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FuncNeedToPauseNow`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs#L6)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs:L6`](src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs#L6)
 
 ```csharp
 internal  delegate FuncNeedToPauseNow
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate int FuncNeedToPauseNow(IntPtr clientData);` | `internal` | L6 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FXDownLoadHints`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FXDownLoadHints.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FXDownLoadHints.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FXDownLoadHints.cs:L5`](src/DotPdfium.Core/Native/Pdfium/Structs/FXDownLoadHints.cs#L5)
 
 ```csharp
 internal  class FXDownLoadHints
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int Version` | `public` | L9 |
-| `field` | `public  ActionAddSegment AddSegment` | `public` | L26 |
+| `field` | `public  int Version` | `public` | L12 |
+| `field` | `public  ActionAddSegment AddSegment` | `public` | L32 |
 
 ### `DotPdfium.Native.Pdfium.Structs.FXFileAvail`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs:L13`](src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs#L13)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs:L13`](src/DotPdfium.Core/Native/Pdfium/Structs/FXFileAvail.cs#L13)
 
 ```csharp
 internal  class FXFileAvail
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int Version` | `public` | L17 |
-| `field` | `public  FuncIsDataAvail IsDataAvail` | `public` | L34 |
+| `field` | `public  int Version` | `public` | L20 |
+| `field` | `public  FuncIsDataAvail IsDataAvail` | `public` | L40 |
 
 ### `DotPdfium.Native.Pdfium.Structs.GetFaceNameCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L93`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L93)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L93`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L93)
 
 ```csharp
 internal  delegate GetFaceNameCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     //[CLSCompliant(false)]     internal delegate UIntPtr GetFaceNameCallback(         IntPtr pThis,         IntPtr hFont,         IntPtr buffer,         UIntPtr buf_size     );` | `internal` | L93 |
 
 ### `DotPdfium.Native.Pdfium.Structs.GetFontCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L61`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L61)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L61`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L61)
 
 ```csharp
 internal  delegate GetFontCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate IntPtr GetFontCallback(IntPtr pThis, IntPtr face);` | `internal` | L61 |
 
 ### `DotPdfium.Native.Pdfium.Structs.GetFontCharsetCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L109`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L109)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L109`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L109)
 
 ```csharp
 internal  delegate GetFontCharsetCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate int GetFontCharsetCallback(IntPtr pThis, IntPtr hFont);` | `internal` | L109 |
 
 ### `DotPdfium.Native.Pdfium.Structs.GetFontDataCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L74`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L74)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L74`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L74)
 
 ```csharp
 internal  delegate GetFontDataCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     //[CLSCompliant(false)]     internal delegate UIntPtr GetFontDataCallback(         IntPtr pThis,         IntPtr hFont,         uint table,         IntPtr buffer,         UIntPtr buf_size     );` | `internal` | L74 |
 
 ### `DotPdfium.Native.Pdfium.Structs.IFSdkPause`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs:L9`](src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs#L9)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs:L9`](src/DotPdfium.Core/Native/Pdfium/Structs/IFSdkPause.cs#L9)
 
 ```csharp
 internal  class IFSdkPause
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int Version` | `public` | L12 |
-| `field` | `public  FuncNeedToPauseNow NeedToPauseNow` | `public` | L13 |
-| `field` | `public  IntPtr User` | `public` | L14 |
+| `field` | `public  int Version` | `public` | L15 |
+| `field` | `public  FuncNeedToPauseNow NeedToPauseNow` | `public` | L19 |
+| `field` | `public  IntPtr User` | `public` | L23 |
 
 ### `DotPdfium.Native.Pdfium.Structs.MapFontCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L42`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L42)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L42`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L42)
 
 ```csharp
 internal  delegate MapFontCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate IntPtr MapFontCallback(         IntPtr pThis,         int weight,         int bItalic,         int charset,         int pitch_family,         IntPtr face,         IntPtr bExact     );` | `internal` | L42 |
 
 ### `DotPdfium.Native.Pdfium.Structs.MatrixExpansion`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs:L32`](src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs#L32)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs:L63`](src/DotPdfium.Core/Native/Pdfium/Structs/FSMatrix.cs#L63)
 
 ```csharp
 internal static class MatrixExpansion
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static float[,] Add(this float[,] data, float[,] other)` | `public` | L34 |
-| `method` | `public static float[,] Multiply(this float[,] data, float[,] other)` | `public` | L53 |
-| `method` | `public static float[,] AsymmetricalMultiply(this float[,] data, float[,] other)` | `public` | L75 |
+| `method` | `public static float[,] Add(this float[,] data, float[,] other)` | `public` | L71 |
+| `method` | `public static float[,] Multiply(this float[,] data, float[,] other)` | `public` | L96 |
+| `method` | `public static float[,] AsymmetricalMultiply(this float[,] data, float[,] other)` | `public` | L124 |
 
 ### `DotPdfium.Native.Pdfium.Structs.ReleaseCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L14`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L14)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L14`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L14)
 
 ```csharp
 internal  delegate ReleaseCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void ReleaseCallback(         [MarshalAs(UnmanagedType.LPStruct)] FpdfFormFillInfo pThis     );` | `internal` | L14 |
 
 ### `DotPdfium.Native.Pdfium.Structs.ReleaseFontsCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L12`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L12)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs:L12`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfSysfontinfo.cs#L12)
 
 ```csharp
 internal  delegate ReleaseFontsCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void ReleaseFontsCallback(IntPtr pThis);` | `internal` | L12 |
 
 ### `DotPdfium.Native.Pdfium.Structs.TimerCallback`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L77`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L77)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs:L77`](src/DotPdfium.Core/Native/Pdfium/Structs/FpdfFormFillInfo.cs#L77)
 
 ```csharp
 internal  delegate TimerCallback
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `[UnmanagedFunctionPointer(CallingConvention.Cdecl)]     internal delegate void TimerCallback(int idEvent);` | `internal` | L77 |
 
 ### `DotPdfium.Native.Structs.DlInfo`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Structs/DlInfo.cs:L19`](src/DotPdfium.Core/Native/Structs/DlInfo.cs#L19)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Structs/DlInfo.cs:L19`](src/DotPdfium.Core/Native/Structs/DlInfo.cs#L19)
 
 ```csharp
 internal  class DlInfo
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  string Dli_Fname` | `private` | L22 |
 | `field` | `private  IntPtr Dli_Fbase` | `private` | L23 |
@@ -3847,439 +3849,439 @@ internal  class DlInfo
 | `property` | `internal IntPtr SymbolAddress` | `internal` | L32 |
 
 ### `DotPdfium.Native.Structs.FileMapProtection`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Structs/FileMapProtection.cs:L5`](src/DotPdfium.Core/Native/Structs/FileMapProtection.cs#L5)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Structs/FileMapProtection.cs:L5`](src/DotPdfium.Core/Native/Structs/FileMapProtection.cs#L5)
 
 ```csharp
 internal  enum FileMapProtection
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `PageReadonly = 0x02` | `internal` | L8 |
-| `enum-member` | `PageReadWrite = 0x04` | `internal` | L9 |
-| `enum-member` | `PageWriteCopy = 0x08` | `internal` | L10 |
-| `enum-member` | `PageExecuteRead = 0x20` | `internal` | L11 |
-| `enum-member` | `PageExecuteReadWrite = 0x40` | `internal` | L12 |
-| `enum-member` | `SectionCommit = 0x8000000` | `internal` | L13 |
-| `enum-member` | `SectionImage = 0x1000000` | `internal` | L14 |
-| `enum-member` | `SectionNoCache = 0x10000000` | `internal` | L15 |
-| `enum-member` | `SectionReserve = 0x4000000` | `internal` | L16 |
+| `enum-member` | `PageReadonly = 0x02` | `internal` | L11 |
+| `enum-member` | `PageReadWrite = 0x04` | `internal` | L15 |
+| `enum-member` | `PageWriteCopy = 0x08` | `internal` | L19 |
+| `enum-member` | `PageExecuteRead = 0x20` | `internal` | L23 |
+| `enum-member` | `PageExecuteReadWrite = 0x40` | `internal` | L27 |
+| `enum-member` | `SectionCommit = 0x8000000` | `internal` | L31 |
+| `enum-member` | `SectionImage = 0x1000000` | `internal` | L35 |
+| `enum-member` | `SectionNoCache = 0x10000000` | `internal` | L39 |
+| `enum-member` | `SectionReserve = 0x4000000` | `internal` | L43 |
 
 ### `DotPdfium.Native.Structs.HitTestValues`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Core/Native/Structs/HitTestValues.cs:L3`](src/DotPdfium.Core/Native/Structs/HitTestValues.cs#L3)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Core/Native/Structs/HitTestValues.cs:L3`](src/DotPdfium.Core/Native/Structs/HitTestValues.cs#L3)
 
 ```csharp
 internal  enum HitTestValues
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `HTERROR = -2` | `internal` | L5 |
-| `enum-member` | `HTTRANSPARENT = -1` | `internal` | L6 |
-| `enum-member` | `HTNOWHERE = 0` | `internal` | L7 |
-| `enum-member` | `HTCLIENT = 1` | `internal` | L8 |
-| `enum-member` | `HTCAPTION = 2` | `internal` | L9 |
-| `enum-member` | `HTSYSMENU = 3` | `internal` | L10 |
-| `enum-member` | `HTGROWBOX = 4` | `internal` | L11 |
-| `enum-member` | `HTMENU = 5` | `internal` | L12 |
-| `enum-member` | `HTHSCROLL = 6` | `internal` | L13 |
-| `enum-member` | `HTVSCROLL = 7` | `internal` | L14 |
-| `enum-member` | `HTMINBUTTON = 8` | `internal` | L15 |
-| `enum-member` | `HTMAXBUTTON = 9` | `internal` | L16 |
-| `enum-member` | `HTLEFT = 10` | `internal` | L17 |
-| `enum-member` | `HTRIGHT = 11` | `internal` | L18 |
-| `enum-member` | `HTTOP = 12` | `internal` | L19 |
-| `enum-member` | `HTTOPLEFT = 13` | `internal` | L20 |
-| `enum-member` | `HTTOPRIGHT = 14` | `internal` | L21 |
-| `enum-member` | `HTBOTTOM = 15` | `internal` | L22 |
-| `enum-member` | `HTBOTTOMLEFT = 16` | `internal` | L23 |
-| `enum-member` | `HTBOTTOMRIGHT = 17` | `internal` | L24 |
-| `enum-member` | `HTBORDER = 18` | `internal` | L25 |
-| `enum-member` | `HTOBJECT = 19` | `internal` | L26 |
-| `enum-member` | `HTCLOSE = 20` | `internal` | L27 |
-| `enum-member` | `HTHELP = 21` | `internal` | L28 |
+| `enum-member` | `HTERROR = -2` | `internal` | L8 |
+| `enum-member` | `HTTRANSPARENT = -1` | `internal` | L12 |
+| `enum-member` | `HTNOWHERE = 0` | `internal` | L16 |
+| `enum-member` | `HTCLIENT = 1` | `internal` | L20 |
+| `enum-member` | `HTCAPTION = 2` | `internal` | L24 |
+| `enum-member` | `HTSYSMENU = 3` | `internal` | L28 |
+| `enum-member` | `HTGROWBOX = 4` | `internal` | L32 |
+| `enum-member` | `HTMENU = 5` | `internal` | L36 |
+| `enum-member` | `HTHSCROLL = 6` | `internal` | L40 |
+| `enum-member` | `HTVSCROLL = 7` | `internal` | L44 |
+| `enum-member` | `HTMINBUTTON = 8` | `internal` | L48 |
+| `enum-member` | `HTMAXBUTTON = 9` | `internal` | L52 |
+| `enum-member` | `HTLEFT = 10` | `internal` | L56 |
+| `enum-member` | `HTRIGHT = 11` | `internal` | L60 |
+| `enum-member` | `HTTOP = 12` | `internal` | L64 |
+| `enum-member` | `HTTOPLEFT = 13` | `internal` | L68 |
+| `enum-member` | `HTTOPRIGHT = 14` | `internal` | L72 |
+| `enum-member` | `HTBOTTOM = 15` | `internal` | L76 |
+| `enum-member` | `HTBOTTOMLEFT = 16` | `internal` | L80 |
+| `enum-member` | `HTBOTTOMRIGHT = 17` | `internal` | L84 |
+| `enum-member` | `HTBORDER = 18` | `internal` | L88 |
+| `enum-member` | `HTOBJECT = 19` | `internal` | L92 |
+| `enum-member` | `HTCLOSE = 20` | `internal` | L96 |
+| `enum-member` | `HTHELP = 21` | `internal` | L100 |
 
 ### `DotPdfium.Native.Structs.LPoint`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Structs/LPoint.cs:L5`](src/DotPdfium.Core/Native/Structs/LPoint.cs#L5)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Structs/LPoint.cs:L5`](src/DotPdfium.Core/Native/Structs/LPoint.cs#L5)
 
 ```csharp
 internal  struct LPoint
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  int X` | `public` | L8 |
-| `field` | `public  int Y` | `public` | L9 |
+| `field` | `public  int X` | `public` | L11 |
+| `field` | `public  int Y` | `public` | L15 |
 
 ### `DotPdfium.Native.Structs.Util`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Native/Structs/Util.cs:L5`](src/DotPdfium.Core/Native/Structs/Util.cs#L5)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Native/Structs/Util.cs:L5`](src/DotPdfium.Core/Native/Structs/Util.cs#L5)
 
 ```csharp
 internal static class Util
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `private static int LOWORD(int n)` | `private` | L7 |
-| `method` | `public static int LOWORD(IntPtr n)` | `public` | L12 |
+| `method` | `public static int LOWORD(IntPtr n)` | `public` | L17 |
 
 ### `DotPdfium.Native.Structs.XForm`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Native/Structs/XForm.cs:L5`](src/DotPdfium.Core/Native/Structs/XForm.cs#L5)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Native/Structs/XForm.cs:L5`](src/DotPdfium.Core/Native/Structs/XForm.cs#L5)
 
 ```csharp
 internal  struct XForm
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  float eM11` | `public` | L8 |
-| `field` | `public  float eM12` | `public` | L9 |
-| `field` | `public  float eM21` | `public` | L10 |
-| `field` | `public  float eM22` | `public` | L11 |
-| `field` | `public  float eDx` | `public` | L12 |
-| `field` | `public  float eDy` | `public` | L13 |
+| `field` | `public  float eM11` | `public` | L11 |
+| `field` | `public  float eM12` | `public` | L15 |
+| `field` | `public  float eM21` | `public` | L19 |
+| `field` | `public  float eM22` | `public` | L23 |
+| `field` | `public  float eDx` | `public` | L27 |
+| `field` | `public  float eDy` | `public` | L31 |
 
 ### `DotPdfium.Rendering.PdfPageRenderer`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Rendering/PdfPageRenderer.cs:L16`](src/DotPdfium.Core/Rendering/PdfPageRenderer.cs#L16)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Rendering/PdfPageRenderer.cs:L16`](src/DotPdfium.Core/Rendering/PdfPageRenderer.cs#L16)
 
 ```csharp
 internal sealed class PdfPageRenderer
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfPage _page` | `private` | L18 |
 | `constructor` | `internal PdfPageRenderer(PdfPage page)` | `internal` | L20 |
-| `method` | `public int GetRenderBufferSize(int width, int height)` | `public` | L25 |
-| `method` | `public unsafe PdfRenderBufferInfo RenderToBuffer(             byte[] destination,             int width,             int height,             PdfRotation rotation = PdfRotation.Rotate0,             PdfRenderFlags flags = PdfRenderFlags.Annotations)` | `public` | L31 |
-| `method` | `public unsafe PdfRenderBufferInfo RenderToBuffer(byte[] destination, PdfRenderOptions options)` | `public` | L53 |
-| `method` | `public Stream RenderStream(             int width,             int height,             float dpiX = 72f,             float dpiY = 72f,             PdfRotation rotation = PdfRotation.Rotate0,             PdfRenderFlags flags = PdfRenderFlags.Annotations)` | `public` | L129 |
-| `method` | `public Stream RenderStream(PdfRenderOptions options)` | `public` | L167 |
-| `method` | `private PdfRenderBufferInfo RenderToBufferCore(             IntPtr destination,             int pixelWidth,             int pixelHeight,             int offsetX,             int offsetY,             int renderWidth,             int renderHeight,             PdfRotation rotation,             PdfRenderFlags flags,             PdfColor backgroundColor)` | `private` | L197 |
-| `method` | `private static void ValidateDimensions(int width, int height)` | `private` | L236 |
+| `method` | `public int GetRenderBufferSize(int width, int height)` | `public` | L31 |
+| `method` | `public unsafe PdfRenderBufferInfo RenderToBuffer(             byte[] destination,             int width,             int height,             PdfRotation rotation = PdfRotation.Rotate0,             PdfRenderFlags flags = PdfRenderFlags.Annotations)` | `public` | L46 |
+| `method` | `public unsafe PdfRenderBufferInfo RenderToBuffer(byte[] destination, PdfRenderOptions options)` | `public` | L74 |
+| `method` | `public Stream RenderStream(             int width,             int height,             float dpiX = 72f,             float dpiY = 72f,             PdfRotation rotation = PdfRotation.Rotate0,             PdfRenderFlags flags = PdfRenderFlags.Annotations)` | `public` | L160 |
+| `method` | `public Stream RenderStream(PdfRenderOptions options)` | `public` | L203 |
+| `method` | `private PdfRenderBufferInfo RenderToBufferCore(             IntPtr destination,             int pixelWidth,             int pixelHeight,             int offsetX,             int offsetY,             int renderWidth,             int renderHeight,             PdfRotation rotation,             PdfRenderFlags flags,             PdfColor backgroundColor)` | `private` | L233 |
+| `method` | `private static void ValidateDimensions(int width, int height)` | `private` | L272 |
 
 ### `DotPdfium.Wrapper.AnnotData`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PageLink.cs:L7`](src/DotPdfium.Core/Wrapper/PageLink.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PageLink.cs:L7`](src/DotPdfium.Core/Wrapper/PageLink.cs#L7)
 
 ```csharp
 internal  class AnnotData
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public string Author` | `public` | L9 |
-| `property` | `public string Content` | `public` | L10 |
-| `property` | `public PdfColor BackColor` | `public` | L11 |
-| `property` | `public string FontName` | `public` | L12 |
-| `property` | `public double FontSize` | `public` | L13 |
+| `property` | `public string Author` | `public` | L12 |
+| `property` | `public string Content` | `public` | L16 |
+| `property` | `public PdfColor BackColor` | `public` | L20 |
+| `property` | `public string FontName` | `public` | L24 |
+| `property` | `public double FontSize` | `public` | L28 |
 
 ### `DotPdfium.Wrapper.FpdfPageCollection`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfPage.cs:L23`](src/DotPdfium.Core/Wrapper/PdfPage.cs#L23)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfPage.cs:L23`](src/DotPdfium.Core/Wrapper/PdfPage.cs#L23)
 
 ```csharp
 internal  class FpdfPageCollection
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _doc` | `private` | L25 |
 | `field` | `private readonly List<PdfPage> _pages` | `private` | L26 |
 | `constructor` | `internal FpdfPageCollection(PdfDocument doc)` | `internal` | L28 |
-| `property` | `public int Count` | `public` | L39 |
-| `indexer` | `public PdfPage this[int index]` | `public` | L40 |
-| `method` | `public IEnumerator<PdfPage> GetEnumerator()` | `public` | L67 |
-| `method` | `IEnumerator<PdfPage> IEnumerable<PdfPage>.GetEnumerator()` | `private` | L73 |
-| `indexer` | `IPdfPage IPdfPageCollection.this[int index]` | `private` | L75 |
-| `method` | `IEnumerator<IPdfPage> IEnumerable<IPdfPage>.GetEnumerator()` | `private` | L77 |
-| `method` | `IEnumerator IEnumerable.GetEnumerator()` | `private` | L83 |
-| `method` | `public bool Insert(int index, PdfDocument sourceDocument, params int[] srcPageIndices)` | `public` | L85 |
-| `method` | `public bool Add(PdfDocument sourceDocument, params int[] srcPageIndices)` | `public` | L129 |
-| `method` | `public PdfPage Insert(int index, double width, double height)` | `public` | L137 |
-| `method` | `public PdfPage Add(double width, double height)` | `public` | L160 |
-| `method` | `public void RemoveAt(int index)` | `public` | L168 |
-| `method` | `public void Remove(PdfPage page)` | `public` | L184 |
-| `method` | `public void Move(int sourceIndex, int destinationIndex)` | `public` | L191 |
-| `method` | `public void Clear()` | `public` | L216 |
-| `method` | `bool IPdfPageCollection.Insert(int index, IPdfDocument sourceDocument, params int[] sourcePageIndices)` | `private` | L223 |
-| `method` | `bool IPdfPageCollection.Add(IPdfDocument sourceDocument, params int[] sourcePageIndices)` | `private` | L233 |
-| `method` | `IPdfPage IPdfPageCollection.Insert(int index, double width, double height)` | `private` | L238 |
-| `method` | `IPdfPage IPdfPageCollection.Add(double width, double height)` | `private` | L240 |
-| `method` | `void IPdfPageCollection.Remove(IPdfPage page)` | `private` | L242 |
-| `method` | `public void Dispose()` | `public` | L249 |
+| `property` | `public int Count` | `public` | L42 |
+| `indexer` | `public PdfPage this[int index]` | `public` | L48 |
+| `method` | `public IEnumerator<PdfPage> GetEnumerator()` | `public` | L79 |
+| `method` | `IEnumerator<PdfPage> IEnumerable<PdfPage>.GetEnumerator()` | `private` | L85 |
+| `indexer` | `IPdfPage IPdfPageCollection.this[int index]` | `private` | L87 |
+| `method` | `IEnumerator<IPdfPage> IEnumerable<IPdfPage>.GetEnumerator()` | `private` | L89 |
+| `method` | `IEnumerator IEnumerable.GetEnumerator()` | `private` | L95 |
+| `method` | `public bool Insert(int index, PdfDocument sourceDocument, params int[] srcPageIndices)` | `public` | L104 |
+| `method` | `public bool Add(PdfDocument sourceDocument, params int[] srcPageIndices)` | `public` | L148 |
+| `method` | `public PdfPage Insert(int index, double width, double height)` | `public` | L156 |
+| `method` | `public PdfPage Add(double width, double height)` | `public` | L179 |
+| `method` | `public void RemoveAt(int index)` | `public` | L187 |
+| `method` | `public void Remove(PdfPage page)` | `public` | L207 |
+| `method` | `public void Move(int sourceIndex, int destinationIndex)` | `public` | L219 |
+| `method` | `public void Clear()` | `public` | L247 |
+| `method` | `bool IPdfPageCollection.Insert(int index, IPdfDocument sourceDocument, params int[] sourcePageIndices)` | `private` | L254 |
+| `method` | `bool IPdfPageCollection.Add(IPdfDocument sourceDocument, params int[] sourcePageIndices)` | `private` | L264 |
+| `method` | `IPdfPage IPdfPageCollection.Insert(int index, double width, double height)` | `private` | L269 |
+| `method` | `IPdfPage IPdfPageCollection.Add(double width, double height)` | `private` | L271 |
+| `method` | `void IPdfPageCollection.Remove(IPdfPage page)` | `private` | L273 |
+| `method` | `public void Dispose()` | `public` | L283 |
 
 ### `DotPdfium.Wrapper.Information`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/Information.cs:L8`](src/DotPdfium.Core/Wrapper/Information.cs#L8)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/Information.cs:L8`](src/DotPdfium.Core/Wrapper/Information.cs#L8)
 
 ```csharp
 internal  class Information
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public string Author` | `public` | L10 |
-| `property` | `public string Creator` | `public` | L11 |
-| `property` | `public DateTime? CreationDate` | `public` | L12 |
-| `property` | `public string Keywords` | `public` | L13 |
-| `property` | `public DateTime? ModificationDate` | `public` | L14 |
-| `property` | `public string Producer` | `public` | L15 |
-| `property` | `public string Subject` | `public` | L16 |
-| `property` | `public string Title` | `public` | L17 |
-| `property` | `public string FileVersion` | `public` | L18 |
+| `property` | `public string Author` | `public` | L13 |
+| `property` | `public string Creator` | `public` | L17 |
+| `property` | `public DateTime? CreationDate` | `public` | L21 |
+| `property` | `public string Keywords` | `public` | L25 |
+| `property` | `public DateTime? ModificationDate` | `public` | L29 |
+| `property` | `public string Producer` | `public` | L33 |
+| `property` | `public string Subject` | `public` | L37 |
+| `property` | `public string Title` | `public` | L41 |
+| `property` | `public string FileVersion` | `public` | L45 |
 
 ### `DotPdfium.Wrapper.PageLink`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PageLink.cs:L19`](src/DotPdfium.Core/Wrapper/PageLink.cs#L19)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PageLink.cs:L34`](src/DotPdfium.Core/Wrapper/PageLink.cs#L34)
 
 ```csharp
 internal  class PageLink
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public PdfAnnotSubtypes Subtypes` | `public` | L21 |
-| `property` | `public PdfRectangle Bounds` | `public` | L26 |
-| `property` | `public int? TargetPage` | `public` | L31 |
-| `property` | `public int? DestinationPageIndex` | `public` | L33 |
-| `property` | `public PdfAnnotationType AnnotationType` | `public` | L35 |
-| `property` | `public string Uri` | `public` | L40 |
-| `property` | `public string Content` | `public` | L42 |
-| `property` | `public string Author` | `public` | L44 |
-| `property` | `public AnnotData LightAnnot` | `public` | L46 |
-| `constructor` | `public PageLink(             PdfAnnotSubtypes subtypes,             PdfRectangle bounds,             int? targetPage,             string uri,             AnnotData lightAnnot         )` | `public` | L48 |
+| `property` | `public PdfAnnotSubtypes Subtypes` | `public` | L39 |
+| `property` | `public PdfRectangle Bounds` | `public` | L44 |
+| `property` | `public int? TargetPage` | `public` | L49 |
+| `property` | `public int? DestinationPageIndex` | `public` | L54 |
+| `property` | `public PdfAnnotationType AnnotationType` | `public` | L59 |
+| `property` | `public string Uri` | `public` | L64 |
+| `property` | `public string Content` | `public` | L69 |
+| `property` | `public string Author` | `public` | L74 |
+| `property` | `public AnnotData LightAnnot` | `public` | L79 |
+| `constructor` | `public PageLink(             PdfAnnotSubtypes subtypes,             PdfRectangle bounds,             int? targetPage,             string uri,             AnnotData lightAnnot         )` | `public` | L89 |
 
 ### `DotPdfium.Wrapper.PageLinks`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PageLinks.cs:L10`](src/DotPdfium.Core/Wrapper/PageLinks.cs#L10)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PageLinks.cs:L10`](src/DotPdfium.Core/Wrapper/PageLinks.cs#L10)
 
 ```csharp
 internal  class PageLinks
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public IList<PageLink> Links` | `public` | L12 |
-| `constructor` | `public PageLinks(IList<PageLink> links)` | `public` | L14 |
+| `property` | `public IList<PageLink> Links` | `public` | L15 |
+| `constructor` | `public PageLinks(IList<PageLink> links)` | `public` | L21 |
 
 ### `DotPdfium.Wrapper.PagePoint`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Wrapper/PagePoint.cs:L6`](src/DotPdfium.Core/Wrapper/PagePoint.cs#L6)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Wrapper/PagePoint.cs:L6`](src/DotPdfium.Core/Wrapper/PagePoint.cs#L6)
 
 ```csharp
 internal  struct PagePoint
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public static readonly PagePoint Empty` | `public` | L8 |
-| `field` | `private readonly int _page` | `private` | L10 |
-| `property` | `public int Page` | `public` | L12 |
-| `property` | `public PdfPoint Location` | `public` | L14 |
-| `property` | `public bool IsValid` | `public` | L16 |
-| `constructor` | `public PagePoint(int page, PdfPoint location)` | `public` | L18 |
-| `method` | `public bool Equals(PagePoint other)` | `public` | L24 |
-| `method` | `public override bool Equals(object obj)` | `public` | L26 |
-| `method` | `public override int GetHashCode()` | `public` | L28 |
-| `operator` | `public static bool operator ==(PagePoint left, PagePoint right)` | `public` | L36 |
-| `operator` | `public static bool operator !=(PagePoint left, PagePoint right)` | `public` | L37 |
+| `field` | `public static readonly PagePoint Empty` | `public` | L11 |
+| `field` | `private readonly int _page` | `private` | L13 |
+| `property` | `public int Page` | `public` | L18 |
+| `property` | `public PdfPoint Location` | `public` | L23 |
+| `property` | `public bool IsValid` | `public` | L28 |
+| `constructor` | `public PagePoint(int page, PdfPoint location)` | `public` | L35 |
+| `method` | `public bool Equals(PagePoint other)` | `public` | L46 |
+| `method` | `public override bool Equals(object obj)` | `public` | L53 |
+| `method` | `public override int GetHashCode()` | `public` | L59 |
+| `operator` | `public static bool operator ==(PagePoint left, PagePoint right)` | `public` | L73 |
+| `operator` | `public static bool operator !=(PagePoint left, PagePoint right)` | `public` | L80 |
 
 ### `DotPdfium.Wrapper.PageRectangle`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Wrapper/PageRectangle.cs:L6`](src/DotPdfium.Core/Wrapper/PageRectangle.cs#L6)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Wrapper/PageRectangle.cs:L6`](src/DotPdfium.Core/Wrapper/PageRectangle.cs#L6)
 
 ```csharp
 internal  struct PageRectangle
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public static readonly PageRectangle Empty` | `public` | L8 |
-| `field` | `private readonly int _page` | `private` | L10 |
-| `property` | `public int Page` | `public` | L12 |
-| `property` | `public PdfRectangle Bounds` | `public` | L14 |
-| `property` | `public bool IsValid` | `public` | L16 |
-| `constructor` | `public PageRectangle(int page, PdfRectangle bounds)` | `public` | L18 |
-| `method` | `public bool Equals(PageRectangle other)` | `public` | L24 |
-| `method` | `public override bool Equals(object obj)` | `public` | L26 |
-| `method` | `public override int GetHashCode()` | `public` | L28 |
-| `operator` | `public static bool operator ==(PageRectangle left, PageRectangle right)` | `public` | L36 |
-| `operator` | `public static bool operator !=(PageRectangle left, PageRectangle right)` | `public` | L37 |
+| `field` | `public static readonly PageRectangle Empty` | `public` | L11 |
+| `field` | `private readonly int _page` | `private` | L13 |
+| `property` | `public int Page` | `public` | L18 |
+| `property` | `public PdfRectangle Bounds` | `public` | L23 |
+| `property` | `public bool IsValid` | `public` | L28 |
+| `constructor` | `public PageRectangle(int page, PdfRectangle bounds)` | `public` | L35 |
+| `method` | `public bool Equals(PageRectangle other)` | `public` | L46 |
+| `method` | `public override bool Equals(object obj)` | `public` | L53 |
+| `method` | `public override int GetHashCode()` | `public` | L59 |
+| `operator` | `public static bool operator ==(PageRectangle left, PageRectangle right)` | `public` | L73 |
+| `operator` | `public static bool operator !=(PageRectangle left, PageRectangle right)` | `public` | L80 |
 
 ### `DotPdfium.Wrapper.PageTextSpan`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Core/Wrapper/PageTextSpan.cs:L5`](src/DotPdfium.Core/Wrapper/PageTextSpan.cs#L5)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Core/Wrapper/PageTextSpan.cs:L5`](src/DotPdfium.Core/Wrapper/PageTextSpan.cs#L5)
 
 ```csharp
 internal  struct PageTextSpan
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public int Page` | `public` | L7 |
-| `property` | `public int Offset` | `public` | L8 |
-| `property` | `public int Length` | `public` | L9 |
-| `constructor` | `public PageTextSpan(int page, int offset, int length)` | `public` | L11 |
-| `method` | `public bool Equals(PageTextSpan other)` | `public` | L18 |
-| `method` | `public override bool Equals(object obj)` | `public` | L23 |
-| `method` | `public override int GetHashCode()` | `public` | L28 |
-| `operator` | `public static bool operator ==(PageTextSpan left, PageTextSpan right)` | `public` | L39 |
-| `operator` | `public static bool operator !=(PageTextSpan left, PageTextSpan right)` | `public` | L44 |
+| `property` | `public int Page` | `public` | L10 |
+| `property` | `public int Offset` | `public` | L14 |
+| `property` | `public int Length` | `public` | L18 |
+| `constructor` | `public PageTextSpan(int page, int offset, int length)` | `public` | L26 |
+| `method` | `public bool Equals(PageTextSpan other)` | `public` | L38 |
+| `method` | `public override bool Equals(object obj)` | `public` | L48 |
+| `method` | `public override int GetHashCode()` | `public` | L57 |
+| `operator` | `public static bool operator ==(PageTextSpan left, PageTextSpan right)` | `public` | L74 |
+| `operator` | `public static bool operator !=(PageTextSpan left, PageTextSpan right)` | `public` | L85 |
 
 ### `DotPdfium.Wrapper.PdfAction`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfAction.cs:L9`](src/DotPdfium.Core/Wrapper/PdfAction.cs#L9)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfAction.cs:L9`](src/DotPdfium.Core/Wrapper/PdfAction.cs#L9)
 
 ```csharp
 internal  class PdfAction
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfAction Load(FpdfActionT handle)` | `internal` | L11 |
 | `constructor` | `PdfAction(FpdfActionT handle)             : base(handle)` | `private` | L16 |
-| `property` | `public bool IsNull` | `public` | L19 |
-| `method` | `public PdfActionTypes GetActionType()` | `public` | L25 |
-| `method` | `public string GetFilePath()` | `public` | L34 |
+| `property` | `public bool IsNull` | `public` | L22 |
+| `method` | `public PdfActionTypes GetActionType()` | `public` | L28 |
+| `method` | `public string GetFilePath()` | `public` | L37 |
 
 ### `DotPdfium.Wrapper.PdfAnnotation`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfAnnotation.cs:L13`](src/DotPdfium.Core/Wrapper/PdfAnnotation.cs#L13)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfAnnotation.cs:L13`](src/DotPdfium.Core/Wrapper/PdfAnnotation.cs#L13)
 
 ```csharp
 internal  class PdfAnnotation
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfPage _page` | `private` | L15 |
 | `method` | `internal static PdfAnnotation Load(PdfPage page, FpdfAnnotationT handle)` | `internal` | L17 |
 | `method` | `internal static PdfAnnotation Load(FpdfAnnotationT handle)` | `internal` | L22 |
 | `constructor` | `internal PdfAnnotation(PdfPage page, FpdfAnnotationT handle)             : base(handle)` | `internal` | L27 |
 | `constructor` | `internal PdfAnnotation(FpdfAnnotationT handle)             : base(handle)` | `internal` | L33 |
-| `property` | `public int Index` | `public` | L36 |
-| `property` | `PdfAnnotationType IPdfAnnotation.Subtype` | `private` | L38 |
-| `property` | `public PdfRectangle Bounds` | `public` | L40 |
-| `property` | `public string Contents` | `public` | L50 |
-| `property` | `public string Author` | `public` | L56 |
-| `property` | `public string ModificationDate` | `public` | L62 |
-| `property` | `public DotPdfium.Models.PdfColor Color` | `public` | L64 |
-| `property` | `DotPdfium.Models.PdfColor IPdfAnnotation.Color` | `private` | L79 |
-| `property` | `public IPdfPage Page` | `public` | L85 |
-| `property` | `public bool IsNull` | `public` | L87 |
-| `method` | `public bool GetFontColor(PdfFormHandle formHandle, out PdfColor color)` | `public` | L92 |
-| `method` | `public bool SetFontColor(PdfFormHandle formHandle, PdfColor color)` | `public` | L111 |
-| `method` | `public bool SetFormFieldFlags(PdfFormHandle formHandle, int flags)` | `public` | L121 |
-| `property` | `public int Count` | `public` | L132 |
-| `property` | `public PdfAnnotSubtypes Subtype` | `public` | L141 |
-| `property` | `public FSRectF Rect` | `public` | L150 |
-| `property` | `public PdfAnnotFlag Flags` | `public` | L167 |
-| `property` | `public bool HasAttachmentPoints` | `public` | L177 |
-| `property` | `public long AttachmentPointsCount` | `public` | L186 |
-| `method` | `public bool IsSupportedSubtype(PdfAnnotSubtypes subtype)` | `public` | L196 |
-| `method` | `public bool AnnotIsObjectSupportedSubtype(PdfAnnotSubtypes subtype)` | `public` | L206 |
-| `method` | `public int UpdateObject(PdfPageobject obj)` | `public` | L216 |
-| `method` | `public int AddInkStroke(FSPointF points, long point_count)` | `public` | L227 |
-| `method` | `public int RemoveInkList()` | `public` | L236 |
-| `method` | `public int AppendObject(PdfPageobject obj)` | `public` | L246 |
-| `method` | `public PdfPageobject GetObject(int index)` | `public` | L264 |
-| `method` | `public int RemoveObject(int index)` | `public` | L274 |
-| `method` | `public bool SetColor(PdfAnnotColorType type, int R, int G, int B, int A)` | `public` | L288 |
-| `method` | `public PdfColor GetColor(PdfAnnotColorType type)` | `public` | L302 |
-| `method` | `public bool SetAttachmentPoints(long quad_index, FSQuadPointsF quad_points)` | `public` | L321 |
-| `method` | `public bool AppendAttachmentPoints(FSQuadPointsF quad_points)` | `public` | L335 |
-| `method` | `public bool GetAttachmentPoints(long quad_index, FSQuadPointsF quad_points)` | `public` | L346 |
-| `method` | `public bool SetRect(FSRectF rect)` | `public` | L360 |
-| `method` | `public FSRectF GetRect()` | `public` | L369 |
-| `method` | `public int GetVertices(FSPointF buffer, int length)` | `public` | L385 |
-| `method` | `public int GetInkListCount()` | `public` | L394 |
-| `method` | `public int GetInkListPath(int path_index, FSPointF buffer, int length)` | `public` | L406 |
-| `method` | `public bool GetLine(FSPointF start, FSPointF end)` | `public` | L417 |
-| `method` | `public bool SetBorder(float horizontal_radius, float vertical_radius, float border_width)` | `public` | L429 |
-| `method` | `public bool GetBorder(             out float horizontal_radius,             out float vertical_radius,             out float border_width         )` | `public` | L446 |
-| `method` | `public bool HasKey(string key)` | `public` | L465 |
-| `method` | `public PdfObjectTypes GetValueType(string key)` | `public` | L475 |
-| `method` | `public bool SetStringValue(string key, string value)` | `public` | L486 |
-| `method` | `public string GetStringValue(string key)` | `public` | L496 |
-| `method` | `public float GetNumberValue(string key)` | `public` | L507 |
-| `method` | `public bool SetAP(int appearanceMode, string value)` | `public` | L523 |
-| `method` | `public string GetAP(PdfAppearanceStreamModes appearanceMode)` | `public` | L533 |
-| `method` | `public PdfAnnotation GetLinkedAnnot(string key)` | `public` | L543 |
-| `method` | `public PdfAnnotFlag GetFlags()` | `public` | L552 |
-| `method` | `public bool SetFlags(PdfAnnotFlag flags)` | `public` | L562 |
-| `method` | `public PdfLink GetLink()` | `public` | L571 |
-| `property` | `public string Uri` | `public` | L576 |
-| `method` | `public bool SetUri(string uri)` | `public` | L593 |
-| `method` | `public bool SetURI(string uri)` | `public` | L600 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L605 |
+| `property` | `public int Index` | `public` | L39 |
+| `property` | `PdfAnnotationType IPdfAnnotation.Subtype` | `private` | L41 |
+| `property` | `public PdfRectangle Bounds` | `public` | L46 |
+| `property` | `public string Contents` | `public` | L59 |
+| `property` | `public string Author` | `public` | L68 |
+| `property` | `public string ModificationDate` | `public` | L77 |
+| `property` | `public DotPdfium.Models.PdfColor Color` | `public` | L82 |
+| `property` | `DotPdfium.Models.PdfColor IPdfAnnotation.Color` | `private` | L97 |
+| `property` | `public IPdfPage Page` | `public` | L106 |
+| `property` | `public bool IsNull` | `public` | L111 |
+| `method` | `public bool GetFontColor(PdfFormHandle formHandle, out PdfColor color)` | `public` | L116 |
+| `method` | `public bool SetFontColor(PdfFormHandle formHandle, PdfColor color)` | `public` | L135 |
+| `method` | `public bool SetFormFieldFlags(PdfFormHandle formHandle, int flags)` | `public` | L145 |
+| `property` | `public int Count` | `public` | L156 |
+| `property` | `public PdfAnnotSubtypes Subtype` | `public` | L165 |
+| `property` | `public FSRectF Rect` | `public` | L174 |
+| `property` | `public PdfAnnotFlag Flags` | `public` | L191 |
+| `property` | `public bool HasAttachmentPoints` | `public` | L201 |
+| `property` | `public long AttachmentPointsCount` | `public` | L210 |
+| `method` | `public bool IsSupportedSubtype(PdfAnnotSubtypes subtype)` | `public` | L220 |
+| `method` | `public bool AnnotIsObjectSupportedSubtype(PdfAnnotSubtypes subtype)` | `public` | L230 |
+| `method` | `public int UpdateObject(PdfPageobject obj)` | `public` | L240 |
+| `method` | `public int AddInkStroke(FSPointF points, long point_count)` | `public` | L251 |
+| `method` | `public int RemoveInkList()` | `public` | L260 |
+| `method` | `public int AppendObject(PdfPageobject obj)` | `public` | L270 |
+| `method` | `public PdfPageobject GetObject(int index)` | `public` | L288 |
+| `method` | `public int RemoveObject(int index)` | `public` | L298 |
+| `method` | `public bool SetColor(PdfAnnotColorType type, int R, int G, int B, int A)` | `public` | L312 |
+| `method` | `public PdfColor GetColor(PdfAnnotColorType type)` | `public` | L326 |
+| `method` | `public bool SetAttachmentPoints(long quad_index, FSQuadPointsF quad_points)` | `public` | L345 |
+| `method` | `public bool AppendAttachmentPoints(FSQuadPointsF quad_points)` | `public` | L359 |
+| `method` | `public bool GetAttachmentPoints(long quad_index, FSQuadPointsF quad_points)` | `public` | L370 |
+| `method` | `public bool SetRect(FSRectF rect)` | `public` | L384 |
+| `method` | `public FSRectF GetRect()` | `public` | L393 |
+| `method` | `public int GetVertices(FSPointF buffer, int length)` | `public` | L409 |
+| `method` | `public int GetInkListCount()` | `public` | L418 |
+| `method` | `public int GetInkListPath(int path_index, FSPointF buffer, int length)` | `public` | L430 |
+| `method` | `public bool GetLine(FSPointF start, FSPointF end)` | `public` | L441 |
+| `method` | `public bool SetBorder(float horizontal_radius, float vertical_radius, float border_width)` | `public` | L453 |
+| `method` | `public bool GetBorder(             out float horizontal_radius,             out float vertical_radius,             out float border_width         )` | `public` | L470 |
+| `method` | `public bool HasKey(string key)` | `public` | L489 |
+| `method` | `public PdfObjectTypes GetValueType(string key)` | `public` | L499 |
+| `method` | `public bool SetStringValue(string key, string value)` | `public` | L510 |
+| `method` | `public string GetStringValue(string key)` | `public` | L520 |
+| `method` | `public float GetNumberValue(string key)` | `public` | L531 |
+| `method` | `public bool SetAP(int appearanceMode, string value)` | `public` | L547 |
+| `method` | `public string GetAP(PdfAppearanceStreamModes appearanceMode)` | `public` | L557 |
+| `method` | `public PdfAnnotation GetLinkedAnnot(string key)` | `public` | L567 |
+| `method` | `public PdfAnnotFlag GetFlags()` | `public` | L576 |
+| `method` | `public bool SetFlags(PdfAnnotFlag flags)` | `public` | L586 |
+| `method` | `public PdfLink GetLink()` | `public` | L595 |
+| `property` | `public string Uri` | `public` | L603 |
+| `method` | `public bool SetUri(string uri)` | `public` | L625 |
+| `method` | `public bool SetURI(string uri)` | `public` | L632 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L641 |
 
 ### `DotPdfium.Wrapper.PdfAttachment`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfAttachment.cs:L10`](src/DotPdfium.Core/Wrapper/PdfAttachment.cs#L10)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfAttachment.cs:L10`](src/DotPdfium.Core/Wrapper/PdfAttachment.cs#L10)
 
 ```csharp
 internal  class PdfAttachment
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `constructor` | `internal PdfAttachment(FpdfAttachmentT handle)             : base(handle)` | `internal` | L12 |
-| `property` | `public bool IsNull` | `public` | L15 |
-| `property` | `public string Name` | `public` | L20 |
-| `property` | `public string AFRelationship` | `public` | L25 |
-| `property` | `public string Description` | `public` | L30 |
-| `property` | `public string Subtype` | `public` | L39 |
-| `method` | `public byte[] GetData()` | `public` | L44 |
-| `method` | `public Stream OpenRead()` | `public` | L54 |
-| `method` | `public void Save(string filePath)` | `public` | L63 |
-| `method` | `public bool HasKey(string key)` | `public` | L78 |
-| `method` | `public int GetValueType(string key)` | `public` | L86 |
-| `method` | `public bool SetStringValue(string key, string value)` | `public` | L94 |
-| `method` | `public string GetStringValue(string key)` | `public` | L102 |
+| `property` | `public bool IsNull` | `public` | L18 |
+| `property` | `public string Name` | `public` | L23 |
+| `property` | `public string AFRelationship` | `public` | L28 |
+| `property` | `public string Description` | `public` | L33 |
+| `property` | `public string Subtype` | `public` | L42 |
+| `method` | `public byte[] GetData()` | `public` | L47 |
+| `method` | `public Stream OpenRead()` | `public` | L57 |
+| `method` | `public void Save(string filePath)` | `public` | L66 |
+| `method` | `public bool HasKey(string key)` | `public` | L81 |
+| `method` | `public int GetValueType(string key)` | `public` | L89 |
+| `method` | `public bool SetStringValue(string key, string value)` | `public` | L97 |
+| `method` | `public string GetStringValue(string key)` | `public` | L105 |
 
 ### `DotPdfium.Wrapper.PdfAvail`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfAvail.cs:L12`](src/DotPdfium.Core/Wrapper/PdfAvail.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfAvail.cs:L12`](src/DotPdfium.Core/Wrapper/PdfAvail.cs#L12)
 
 ```csharp
 internal  class PdfAvail
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfAvail Load(FpdfAvailT handle)` | `internal` | L14 |
 | `constructor` | `PdfAvail(FpdfAvailT handle)             : base(handle)` | `private` | L19 |
-| `property` | `public bool IsNull` | `public` | L22 |
-| `method` | `public static PdfAvail Create(FXFileAvail file_avail, FPDF_FILEACCESS file)` | `public` | L30 |
-| `method` | `public PdfData FPDFAvailIsDocAvail(FXDownLoadHints hints)` | `public` | L41 |
-| `method` | `public PdfDocument FPDFAvailGetDocument(string password)` | `public` | L52 |
-| `method` | `public PdfData IsPageAvail(int page_index, FXDownLoadHints hints)` | `public` | L64 |
-| `method` | `public PdfForm IsFormAvail(FXDownLoadHints hints)` | `public` | L75 |
-| `method` | `public PdfLine IsLinearized()` | `public` | L85 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L90 |
+| `property` | `public bool IsNull` | `public` | L25 |
+| `method` | `public static PdfAvail Create(FXFileAvail file_avail, FPDF_FILEACCESS file)` | `public` | L33 |
+| `method` | `public PdfData FPDFAvailIsDocAvail(FXDownLoadHints hints)` | `public` | L44 |
+| `method` | `public PdfDocument FPDFAvailGetDocument(string password)` | `public` | L55 |
+| `method` | `public PdfData IsPageAvail(int page_index, FXDownLoadHints hints)` | `public` | L67 |
+| `method` | `public PdfForm IsFormAvail(FXDownLoadHints hints)` | `public` | L78 |
+| `method` | `public PdfLine IsLinearized()` | `public` | L88 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L97 |
 
 ### `DotPdfium.Wrapper.PdfBitmap`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfBitmap.cs:L11`](src/DotPdfium.Core/Wrapper/PdfBitmap.cs#L11)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfBitmap.cs:L11`](src/DotPdfium.Core/Wrapper/PdfBitmap.cs#L11)
 
 ```csharp
 internal  class PdfBitmap
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfBitmap Load(FpdfBitmapT handle)` | `internal` | L13 |
 | `constructor` | `PdfBitmap(FpdfBitmapT handle)             : base(handle)` | `private` | L18 |
-| `property` | `public bool IsNull` | `public` | L21 |
-| `property` | `public IntPtr Scan0` | `public` | L27 |
-| `property` | `public int Width` | `public` | L35 |
-| `property` | `public int Height` | `public` | L43 |
-| `property` | `public int Stride` | `public` | L52 |
-| `property` | `public PdfBitmapFormats Format` | `public` | L61 |
-| `property` | `public int BytesPerPixel` | `public` | L65 |
-| `constructor` | `public PdfBitmap(int width, int height, bool hasAlpha)             : this(NativeMethods.FPDFBitmapCreate(width, height, hasAlpha ? 1 : 0))` | `public` | L73 |
-| `constructor` | `public PdfBitmap(             int width,             int height,             PdfBitmapFormats format,             IntPtr first_scan,             int stride         )             : this(                 NativeMethods.FPDFBitmapCreateEx(width, height, format.ToInt(), first_scan, stride)             )` | `public` | L84 |
-| `method` | `public void FillRect(int left, int top, int width, int height, int argb)` | `public` | L103 |
-| `method` | `public Stream AsStream(double dpiX = 96, double dpiY = 96)` | `public` | L114 |
-| `method` | `private int GetBytesPerPixel(PdfBitmapFormats format)` | `private` | L125 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L141 |
+| `property` | `public bool IsNull` | `public` | L24 |
+| `property` | `public IntPtr Scan0` | `public` | L30 |
+| `property` | `public int Width` | `public` | L38 |
+| `property` | `public int Height` | `public` | L46 |
+| `property` | `public int Stride` | `public` | L55 |
+| `property` | `public PdfBitmapFormats Format` | `public` | L64 |
+| `property` | `public int BytesPerPixel` | `public` | L71 |
+| `constructor` | `public PdfBitmap(int width, int height, bool hasAlpha)             : this(NativeMethods.FPDFBitmapCreate(width, height, hasAlpha ? 1 : 0))` | `public` | L79 |
+| `constructor` | `public PdfBitmap(             int width,             int height,             PdfBitmapFormats format,             IntPtr first_scan,             int stride         )             : this(                 NativeMethods.FPDFBitmapCreateEx(width, height, format.ToInt(), first_scan, stride)             )` | `public` | L90 |
+| `method` | `public void FillRect(int left, int top, int width, int height, int argb)` | `public` | L109 |
+| `method` | `public Stream AsStream(double dpiX = 96, double dpiY = 96)` | `public` | L120 |
+| `method` | `private int GetBytesPerPixel(PdfBitmapFormats format)` | `private` | L131 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L151 |
 
 ### `DotPdfium.Wrapper.PdfBitmapStream`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfBitmapStream.cs:L8`](src/DotPdfium.Core/Wrapper/PdfBitmapStream.cs#L8)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfBitmapStream.cs:L8`](src/DotPdfium.Core/Wrapper/PdfBitmapStream.cs#L8)
 
 ```csharp
 internal sealed class PdfBitmapStream
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private const uint BmpHeaderSize` | `private` | L10 |
 | `field` | `private const uint DibHeaderSize` | `private` | L11 |
@@ -4295,103 +4297,103 @@ internal sealed class PdfBitmapStream
 | `field` | `private readonly uint _stride` | `private` | L22 |
 | `field` | `private readonly uint _rowLength` | `private` | L23 |
 | `field` | `private  uint _pos` | `private` | L24 |
-| `property` | `public override bool CanRead` | `public` | L26 |
-| `property` | `public override bool CanSeek` | `public` | L28 |
-| `property` | `public override bool CanWrite` | `public` | L30 |
-| `property` | `public override long Length` | `public` | L32 |
-| `property` | `public override long Position` | `public` | L34 |
-| `constructor` | `public PdfBitmapStream(PdfBitmap bitmap, double dpiX, double dpiY)` | `public` | L40 |
-| `method` | `private static byte[] GetHeader(uint fileSize, PdfBitmap bitmap, double dpiX, double dpiY)` | `private` | L57 |
-| `method` | `public override void Flush()` | `public` | L91 |
-| `method` | `public override int Read(byte[] buffer, int offset, int count)` | `public` | L93 |
-| `method` | `public override long Seek(long offset, SeekOrigin origin)` | `public` | L150 |
-| `method` | `public override void SetLength(long value)` | `public` | L165 |
-| `method` | `public override void Write(byte[] buffer, int offset, int count)` | `public` | L167 |
+| `property` | `public override bool CanRead` | `public` | L29 |
+| `property` | `public override bool CanSeek` | `public` | L34 |
+| `property` | `public override bool CanWrite` | `public` | L39 |
+| `property` | `public override long Length` | `public` | L44 |
+| `property` | `public override long Position` | `public` | L49 |
+| `constructor` | `public PdfBitmapStream(PdfBitmap bitmap, double dpiX, double dpiY)` | `public` | L61 |
+| `method` | `private static byte[] GetHeader(uint fileSize, PdfBitmap bitmap, double dpiX, double dpiY)` | `private` | L78 |
+| `method` | `public override void Flush()` | `public` | L115 |
+| `method` | `public override int Read(byte[] buffer, int offset, int count)` | `public` | L124 |
+| `method` | `public override long Seek(long offset, SeekOrigin origin)` | `public` | L187 |
+| `method` | `public override void SetLength(long value)` | `public` | L206 |
+| `method` | `public override void Write(byte[] buffer, int offset, int count)` | `public` | L214 |
 
 ### `DotPdfium.Wrapper.PdfBookmark`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfBookmark.cs:L66`](src/DotPdfium.Core/Wrapper/PdfBookmark.cs#L66)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfBookmark.cs:L71`](src/DotPdfium.Core/Wrapper/PdfBookmark.cs#L71)
 
 ```csharp
 internal  class PdfBookmark
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `private  PdfDocument _doc` | `private` | L68 |
-| `property` | `public bool IsNull` | `public` | L69 |
-| `property` | `public static PdfBookmark Null` | `public` | L70 |
-| `method` | `internal static PdfBookmark Load(PdfDocument doc, FpdfBookmarkT handle)` | `internal` | L72 |
-| `constructor` | `PdfBookmark(PdfDocument doc, FpdfBookmarkT handle)             : base(handle)` | `private` | L77 |
-| `property` | `public string Title` | `public` | L87 |
-| `property` | `public int PageIndex` | `public` | L88 |
-| `property` | `public PdfColor? Color` | `public` | L90 |
-| `property` | `public int Style` | `public` | L102 |
-| `property` | `public PdfBookmarkCollection Children` | `public` | L104 |
-| `property` | `IEnumerable<IPdfBookmark> IPdfBookmark.Children` | `private` | L106 |
-| `method` | `public override string ToString()` | `public` | L109 |
-| `method` | `public string GetTitle()` | `public` | L119 |
-| `method` | `public int GetCount()` | `public` | L128 |
-| `method` | `public PdfAction GetAction()` | `public` | L137 |
+| `field` | `private  PdfDocument _doc` | `private` | L73 |
+| `property` | `public bool IsNull` | `public` | L77 |
+| `property` | `public static PdfBookmark Null` | `public` | L81 |
+| `method` | `internal static PdfBookmark Load(PdfDocument doc, FpdfBookmarkT handle)` | `internal` | L83 |
+| `constructor` | `PdfBookmark(PdfDocument doc, FpdfBookmarkT handle)             : base(handle)` | `private` | L88 |
+| `property` | `public string Title` | `public` | L101 |
+| `property` | `public int PageIndex` | `public` | L105 |
+| `property` | `public PdfColor? Color` | `public` | L110 |
+| `property` | `public int Style` | `public` | L125 |
+| `property` | `public PdfBookmarkCollection Children` | `public` | L130 |
+| `property` | `IEnumerable<IPdfBookmark> IPdfBookmark.Children` | `private` | L132 |
+| `method` | `public override string ToString()` | `public` | L139 |
+| `method` | `public string GetTitle()` | `public` | L149 |
+| `method` | `public int GetCount()` | `public` | L158 |
+| `method` | `public PdfAction GetAction()` | `public` | L167 |
 
 ### `DotPdfium.Wrapper.PdfBookmarkCollection`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfBookmark.cs:L12`](src/DotPdfium.Core/Wrapper/PdfBookmark.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfBookmark.cs:L12`](src/DotPdfium.Core/Wrapper/PdfBookmark.cs#L12)
 
 ```csharp
 internal  class PdfBookmarkCollection
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  PdfDocument _doc` | `private` | L14 |
 | `indexer` | `IPdfBookmark IPdfBookmarkCollection.this[int index]` | `private` | L16 |
 | `method` | `IEnumerator<IPdfBookmark> IEnumerable<IPdfBookmark>.GetEnumerator()` | `private` | L18 |
 | `constructor` | `internal PdfBookmarkCollection(PdfDocument doc)` | `internal` | L24 |
-| `method` | `public void LoadBookmarks(PdfBookmarkCollection bookmarks, PdfBookmark bookmark)` | `public` | L29 |
-| `method` | `private PdfBookmark LoadBookmark(PdfBookmark bookmark)` | `private` | L38 |
-| `method` | `private string GetBookmarkTitle(PdfBookmark bookmark)` | `private` | L49 |
-| `method` | `private int GetBookmarkPageIndex(PdfBookmark bookmark)` | `private` | L57 |
+| `method` | `public void LoadBookmarks(PdfBookmarkCollection bookmarks, PdfBookmark bookmark)` | `public` | L34 |
+| `method` | `private PdfBookmark LoadBookmark(PdfBookmark bookmark)` | `private` | L43 |
+| `method` | `private string GetBookmarkTitle(PdfBookmark bookmark)` | `private` | L54 |
+| `method` | `private int GetBookmarkPageIndex(PdfBookmark bookmark)` | `private` | L62 |
 
 ### `DotPdfium.Wrapper.PdfClippath`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfClippath.cs:L7`](src/DotPdfium.Core/Wrapper/PdfClippath.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfClippath.cs:L7`](src/DotPdfium.Core/Wrapper/PdfClippath.cs#L7)
 
 ```csharp
 internal  class PdfClippath
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfClippath Load(FpdfClippathT handle)` | `internal` | L9 |
 | `constructor` | `PdfClippath(FpdfClippathT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `property` | `public int Count` | `public` | L23 |
-| `method` | `public int SegmentsPathCount(int path_index)` | `public` | L33 |
-| `method` | `public PdfPathsegment GetSegmentPath(int path_index, int segment_index)` | `public` | L44 |
-| `method` | `public PdfClippath Create(float left, float bottom, float right, float top)` | `public` | L60 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L65 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `property` | `public int Count` | `public` | L26 |
+| `method` | `public int SegmentsPathCount(int path_index)` | `public` | L36 |
+| `method` | `public PdfPathsegment GetSegmentPath(int path_index, int segment_index)` | `public` | L47 |
+| `method` | `public PdfClippath Create(float left, float bottom, float right, float top)` | `public` | L63 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L72 |
 
 ### `DotPdfium.Wrapper.PdfDest`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfDest.cs:L9`](src/DotPdfium.Core/Wrapper/PdfDest.cs#L9)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfDest.cs:L9`](src/DotPdfium.Core/Wrapper/PdfDest.cs#L9)
 
 ```csharp
 internal  class PdfDest
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfDest Load(FpdfDestT handle)` | `internal` | L11 |
 | `constructor` | `PdfDest(FpdfDestT handle)             : base(handle)` | `private` | L16 |
-| `property` | `public bool IsNull` | `public` | L19 |
-| `method` | `public PdfDestView GetDestView(out int pNumParams, out float pParams)` | `public` | L27 |
-| `method` | `public bool GetLocationInPage(             out int hasXVal,             out int hasYVal,             out int hasZoomVal,             out float x,             out float y,             out float zoom         )` | `public` | L44 |
+| `property` | `public bool IsNull` | `public` | L22 |
+| `method` | `public PdfDestView GetDestView(out int pNumParams, out float pParams)` | `public` | L30 |
+| `method` | `public bool GetLocationInPage(             out int hasXVal,             out int hasYVal,             out int hasZoomVal,             out float x,             out float y,             out float zoom         )` | `public` | L47 |
 
 ### `DotPdfium.Wrapper.PdfDocument`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfDocument.cs:L25`](src/DotPdfium.Core/Wrapper/PdfDocument.cs#L25)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfDocument.cs:L25`](src/DotPdfium.Core/Wrapper/PdfDocument.cs#L25)
 
 ```csharp
 internal  class PdfDocument
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  int _id` | `private` | L27 |
 | `field` | `private  FpdfFormFillInfo _formCallbacks` | `private` | L28 |
@@ -4419,523 +4421,523 @@ internal  class PdfDocument
 | `property` | `public PdfDocumentRenderer Renderer` | `public` | L133 |
 | `property` | `public PdfDocumentIO IO` | `public` | L148 |
 | `property` | `public PdfDocumentWatermark Watermark` | `public` | L161 |
-| `property` | `public FpdfPageCollection Pages` | `public` | L171 |
-| `property` | `IPdfPageCollection IPdfDocument.Pages` | `private` | L173 |
-| `property` | `IPdfMetadata IPdfDocument.Metadata` | `private` | L174 |
-| `property` | `IPdfBookmarkCollection IPdfDocument.Bookmarks` | `private` | L175 |
-| `field` | `private  IPdfAttachmentCollection _attachments` | `private` | L177 |
-| `property` | `public IPdfAttachmentCollection Attachments` | `public` | L178 |
-| `property` | `IPdfAttachmentCollection IPdfDocument.Attachments` | `private` | L179 |
-| `field` | `private  IPdfForm _formInterface` | `private` | L181 |
-| `property` | `public IPdfForm Form` | `public` | L182 |
-| `property` | `IPdfForm IPdfDocument.Form` | `private` | L183 |
-| `property` | `IPdfSearchService IPdfDocument.Search` | `private` | L185 |
-| `field` | `private  IPdfDocumentEditor _editor` | `private` | L187 |
-| `property` | `public IPdfDocumentEditor Editor` | `public` | L188 |
-| `property` | `public IPdfFontService FontService` | `public` | L190 |
-| `property` | `IPdfFontService IPdfDocument.FontService` | `private` | L191 |
-| `method` | `public IPdfFont FindFontSupportingText(string text, string preferredFontName = null)` | `public` | L193 |
-| `method` | `public IPdfFont LoadFont(byte[] fontData, PdfFontType fontType = PdfFontType.TrueType, bool embed = true)` | `public` | L198 |
-| `method` | `public IPdfFont LoadStandardFont(string fontName)` | `public` | L213 |
-| `method` | `IPdfPage IPdfDocument.GetPage(int index)` | `private` | L218 |
-| `property` | `FpdfDocumentT IPdfiumDocumentInternal.DocumentHandle` | `private` | L220 |
-| `property` | `IntPtr IPdfiumDocumentInternal.FormHandlePtr` | `private` | L221 |
-| `method` | `void IPdfiumDocumentInternal.DrawForm(IntPtr bitmapHandle, IPdfPage page, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L222 |
-| `property` | `public PdfFont FontT` | `public` | L230 |
-| `property` | `public PdfFormHandle PdfForm` | `public` | L231 |
-| `method` | `internal static PdfDocument Load(FpdfDocumentT handle)` | `internal` | L236 |
-| `constructor` | `PdfDocument(FpdfDocumentT handle)             : base(handle)` | `private` | L241 |
-| `property` | `public bool IsNull` | `public` | L251 |
-| `method` | `public static PdfDocument Load(byte[] buffer, int size = -1, string password = null)` | `public` | L260 |
-| `method` | `public static PdfDocument Load(byte[] buffer, PdfOpenOptions options)` | `public` | L277 |
-| `method` | `public static PdfDocument Load(string path, string password = null)` | `public` | L289 |
-| `method` | `public static PdfDocument Load(string path, PdfOpenOptions options)` | `public` | L302 |
-| `method` | `public static PdfDocument Load(Stream stream, string password = null, bool leaveOpen = false)` | `public` | L313 |
-| `method` | `public static PdfDocument Load(Stream stream, PdfOpenOptions options)` | `public` | L323 |
-| `constructor` | `PdfDocument(Stream stream, string password, bool leaveOpen = false)` | `private` | L345 |
-| `constructor` | `PdfDocument(byte[] buffer, int size, string password)` | `private` | L371 |
-| `constructor` | `PdfDocument(string path, string password)` | `private` | L382 |
-| `method` | `private static void ThrowDocumentOpenError(string password = null, string filePath = null)` | `private` | L393 |
-| `method` | `private void Initialize(FpdfDocumentT handle)` | `private` | L419 |
-| `method` | `public static PdfDocument CreateNew()` | `public` | L443 |
-| `method` | `public void LoadFont(             string fontPath,             PdfFontTypes fontTypes = PdfFontTypes.TrueType,             bool isVerification = false         )` | `public` | L457 |
-| `method` | `public void LoadFont(PdfFont font)` | `public` | L501 |
-| `method` | `public List<PdfFont> GetFonts()` | `public` | L512 |
-| `property` | `public int Permissions` | `public` | L531 |
-| `property` | `public bool HasValidCrossReferenceTable` | `public` | L536 |
-| `method` | `public void Save(string path)` | `public` | L542 |
-| `method` | `public void Save(string path, PdfSaveFlags flags, int fileVersion = 0)` | `public` | L550 |
-| `method` | `public void Save(Stream stream)` | `public` | L565 |
-| `method` | `public void Save(Stream stream, PdfSaveFlags flags, int fileVersion = 0)` | `public` | L573 |
-| `method` | `public void DeletePage(int page)` | `public` | L586 |
-| `method` | `public void RotatePage(int page, PdfRotation rotation)` | `public` | L596 |
-| `method` | `public int GetCharacterIndexAtPosition(             int pageIndex,             PdfPoint location,             double xTolerance,             double yTolerance         )` | `public` | L609 |
-| `method` | `public bool GetWordAtPosition(             int pageIndex,             PdfPoint location,             double xTolerance,             double yTolerance,             out PageTextSpan span         )` | `public` | L623 |
-| `method` | `internal FpdfDocumentT LoadDocument(string path, string password)` | `internal` | L643 |
-| `method` | `internal FpdfDocumentT LoadCustomDocument(Stream stream, string password, int id)` | `internal` | L656 |
-| `method` | `internal FpdfDocumentT LoadMemDocument(             [MarshalAs(UnmanagedType.LPArray)] byte[] data_buf,             int size,             string password         )` | `internal` | L669 |
-| `property` | `public int PageCount` | `public` | L689 |
-| `method` | `public bool SaveAsCopy(Stream pFileWrite, PdfSaveFlags flags, int fileVersion = 0)` | `public` | L702 |
-| `method` | `internal PdfPage CreateNewPage(int page_index, double width, double height)` | `internal` | L715 |
-| `method` | `internal PdfPage LoadPage(int page_index)` | `internal` | L730 |
-| `method` | `internal void PageDelete(int page_index)` | `internal` | L744 |
-| `method` | `internal bool FPDFMovePages(int[] page_indices, uint page_indices_len, int dest_page_index)` | `internal` | L761 |
-| `method` | `public int GetDocPermissions()` | `public` | L775 |
-| `method` | `public PdfFormHandle DOCInitFormFillEnvironment(FpdfFormFillInfo formCallbacks)` | `public` | L785 |
-| `method` | `public string ActionGetURIPath(PdfAction action)` | `public` | L798 |
-| `method` | `public FSSizeF GetPageSizeByIndex(int page_index)` | `public` | L811 |
-| `method` | `public PdfFont TextLoadFont(byte[] data, int size, PdfFontTypes font_type, bool cid)` | `public` | L831 |
-| `method` | `public PdfFont TextLoadStandardFont(string font)` | `public` | L845 |
-| `method` | `public PdfPageobject PageObjCreateTextObj(PdfFont font, float font_size)` | `public` | L856 |
-| `method` | `public PdfPageobject PageObjCreateTextObj(string font, float font_size)` | `public` | L869 |
-| `method` | `public PdfPageobject PageObjNewImageObj()` | `public` | L878 |
-| `method` | `public int GetSignatureCount()` | `public` | L887 |
-| `method` | `public PdfSignature GetSignatureObject(int index)` | `public` | L897 |
-| `method` | `public bool MarkSetIntParam(             PdfPageobject page_object,             PdfPageobjectmark mark,             string key,             int value         )` | `public` | L910 |
-| `method` | `public bool MarkSetStringParam(             PdfPageobject page_object,             PdfPageobjectmark mark,             string key,             string value         )` | `public` | L934 |
-| `method` | `public bool MarkSetBlobParam(             PdfPageobject page_object,             PdfPageobjectmark mark,             string key,             IntPtr value,             int value_len         )` | `public` | L959 |
-| `method` | `public PdfBitmap ImageObjGetRenderedBitmap(PdfPage page, PdfPageobject image_object)` | `public` | L983 |
-| `method` | `public PdfBitmap TextObjGetRenderedBitmap(             PdfPage page,             PdfPageobject text_object,             float scale         )` | `public` | L1002 |
-| `method` | `public bool DocumentHasValidCrossReferenceTable()` | `public` | L1023 |
-| `method` | `public int[] GetTrailerEnds()` | `public` | L1032 |
-| `method` | `public int GetDocUserPermissions()` | `public` | L1041 |
-| `method` | `public int GetSecurityHandlerRevision()` | `public` | L1050 |
-| `method` | `public FSSizeF GetPageSizeByIndexF(int page_index)` | `public` | L1061 |
-| `method` | `public bool VIEWERREFGetPrintScaling()` | `public` | L1075 |
-| `method` | `public int VIEWERREFGetNumCopies()` | `public` | L1084 |
-| `method` | `public PdfPagerange VIEWERREFGetPrintPageRange()` | `public` | L1093 |
-| `method` | `public PdfDuplexType VIEWERREFGetDuplex()` | `public` | L1102 |
-| `method` | `public string VIEWERREFGetName(string key)` | `public` | L1112 |
-| `method` | `public int CountNamedDests()` | `public` | L1121 |
-| `method` | `public PdfDest GetNamedDestByName(string name)` | `public` | L1131 |
-| `method` | `public PdfDest GetNamedDest(int index, out string name)` | `public` | L1143 |
-| `method` | `public int GetXFAPacketCount()` | `public` | L1156 |
-| `method` | `public string GetXFAPacketName(int index)` | `public` | L1168 |
-| `method` | `public string GetXFAPacketContent(int index)` | `public` | L1179 |
-| `method` | `public int DocGetJavaScriptActionCount()` | `public` | L1188 |
-| `method` | `public PdfJavascriptAction DocGetJavaScriptAction(int index)` | `public` | L1198 |
-| `method` | `public int GetFormType()` | `public` | L1210 |
-| `method` | `public bool LoadXFA()` | `public` | L1219 |
-| `method` | `public PdfDest ActionGetDest(PdfAction action)` | `public` | L1229 |
-| `method` | `public int GetAvailFirstPageNum()` | `public` | L1239 |
-| `method` | `public int CatalogIsTagged()` | `public` | L1248 |
-| `method` | `public int GetDocAttachmentCount()` | `public` | L1257 |
-| `method` | `public FpdfAttachmentT AddDocAttachment(string name)` | `public` | L1267 |
-| `method` | `public FpdfAttachmentT GetDocAttachment(int index)` | `public` | L1277 |
-| `method` | `public bool DeleteDocAttachment(int index)` | `public` | L1287 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L1293 |
-| `property` | `internal int Id` | `internal` | L1356 |
-| `method` | `internal void SetHandleInternal(FpdfDocumentT handle)` | `internal` | L1361 |
-| `method` | `internal void ResetPages()` | `internal` | L1378 |
-| `method` | `private void ClearBookMark(PdfBookmarkCollection bookmarks)` | `private` | L1383 |
+| `property` | `public FpdfPageCollection Pages` | `public` | L174 |
+| `property` | `IPdfPageCollection IPdfDocument.Pages` | `private` | L176 |
+| `property` | `IPdfMetadata IPdfDocument.Metadata` | `private` | L177 |
+| `property` | `IPdfBookmarkCollection IPdfDocument.Bookmarks` | `private` | L178 |
+| `field` | `private  IPdfAttachmentCollection _attachments` | `private` | L180 |
+| `property` | `public IPdfAttachmentCollection Attachments` | `public` | L184 |
+| `property` | `IPdfAttachmentCollection IPdfDocument.Attachments` | `private` | L185 |
+| `field` | `private  IPdfForm _formInterface` | `private` | L187 |
+| `property` | `public IPdfForm Form` | `public` | L191 |
+| `property` | `IPdfForm IPdfDocument.Form` | `private` | L192 |
+| `property` | `IPdfSearchService IPdfDocument.Search` | `private` | L194 |
+| `field` | `private  IPdfDocumentEditor _editor` | `private` | L196 |
+| `property` | `public IPdfDocumentEditor Editor` | `public` | L200 |
+| `property` | `public IPdfFontService FontService` | `public` | L205 |
+| `property` | `IPdfFontService IPdfDocument.FontService` | `private` | L206 |
+| `method` | `public IPdfFont FindFontSupportingText(string text, string preferredFontName = null)` | `public` | L214 |
+| `method` | `public IPdfFont LoadFont(byte[] fontData, PdfFontType fontType = PdfFontType.TrueType, bool embed = true)` | `public` | L226 |
+| `method` | `public IPdfFont LoadStandardFont(string fontName)` | `public` | L246 |
+| `method` | `IPdfPage IPdfDocument.GetPage(int index)` | `private` | L251 |
+| `property` | `FpdfDocumentT IPdfiumDocumentInternal.DocumentHandle` | `private` | L253 |
+| `property` | `IntPtr IPdfiumDocumentInternal.FormHandlePtr` | `private` | L254 |
+| `method` | `void IPdfiumDocumentInternal.DrawForm(IntPtr bitmapHandle, IPdfPage page, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L255 |
+| `property` | `public PdfFont FontT` | `public` | L266 |
+| `property` | `public PdfFormHandle PdfForm` | `public` | L270 |
+| `method` | `internal static PdfDocument Load(FpdfDocumentT handle)` | `internal` | L275 |
+| `constructor` | `PdfDocument(FpdfDocumentT handle)             : base(handle)` | `private` | L280 |
+| `property` | `public bool IsNull` | `public` | L293 |
+| `method` | `public static PdfDocument Load(byte[] buffer, int size = -1, string password = null)` | `public` | L302 |
+| `method` | `public static PdfDocument Load(byte[] buffer, PdfOpenOptions options)` | `public` | L325 |
+| `method` | `public static PdfDocument Load(string path, string password = null)` | `public` | L337 |
+| `method` | `public static PdfDocument Load(string path, PdfOpenOptions options)` | `public` | L356 |
+| `method` | `public static PdfDocument Load(Stream stream, string password = null, bool leaveOpen = false)` | `public` | L367 |
+| `method` | `public static PdfDocument Load(Stream stream, PdfOpenOptions options)` | `public` | L383 |
+| `constructor` | `PdfDocument(Stream stream, string password, bool leaveOpen = false)` | `private` | L405 |
+| `constructor` | `PdfDocument(byte[] buffer, int size, string password)` | `private` | L431 |
+| `constructor` | `PdfDocument(string path, string password)` | `private` | L442 |
+| `method` | `private static void ThrowDocumentOpenError(string password = null, string filePath = null)` | `private` | L453 |
+| `method` | `private void Initialize(FpdfDocumentT handle)` | `private` | L479 |
+| `method` | `public static PdfDocument CreateNew()` | `public` | L503 |
+| `method` | `public void LoadFont(             string fontPath,             PdfFontTypes fontTypes = PdfFontTypes.TrueType,             bool isVerification = false         )` | `public` | L517 |
+| `method` | `public void LoadFont(PdfFont font)` | `public` | L561 |
+| `method` | `public List<PdfFont> GetFonts()` | `public` | L572 |
+| `property` | `public int Permissions` | `public` | L591 |
+| `property` | `public bool HasValidCrossReferenceTable` | `public` | L596 |
+| `method` | `public void Save(string path)` | `public` | L602 |
+| `method` | `public void Save(string path, PdfSaveFlags flags, int fileVersion = 0)` | `public` | L610 |
+| `method` | `public void Save(Stream stream)` | `public` | L625 |
+| `method` | `public void Save(Stream stream, PdfSaveFlags flags, int fileVersion = 0)` | `public` | L633 |
+| `method` | `public void DeletePage(int page)` | `public` | L646 |
+| `method` | `public void RotatePage(int page, PdfRotation rotation)` | `public` | L656 |
+| `method` | `public int GetCharacterIndexAtPosition(             int pageIndex,             PdfPoint location,             double xTolerance,             double yTolerance         )` | `public` | L669 |
+| `method` | `public bool GetWordAtPosition(             int pageIndex,             PdfPoint location,             double xTolerance,             double yTolerance,             out PageTextSpan span         )` | `public` | L683 |
+| `method` | `internal FpdfDocumentT LoadDocument(string path, string password)` | `internal` | L703 |
+| `method` | `internal FpdfDocumentT LoadCustomDocument(Stream stream, string password, int id)` | `internal` | L716 |
+| `method` | `internal FpdfDocumentT LoadMemDocument(             [MarshalAs(UnmanagedType.LPArray)] byte[] data_buf,             int size,             string password         )` | `internal` | L729 |
+| `property` | `public int PageCount` | `public` | L749 |
+| `method` | `public bool SaveAsCopy(Stream pFileWrite, PdfSaveFlags flags, int fileVersion = 0)` | `public` | L762 |
+| `method` | `internal PdfPage CreateNewPage(int page_index, double width, double height)` | `internal` | L775 |
+| `method` | `internal PdfPage LoadPage(int page_index)` | `internal` | L790 |
+| `method` | `internal void PageDelete(int page_index)` | `internal` | L804 |
+| `method` | `internal bool FPDFMovePages(int[] page_indices, uint page_indices_len, int dest_page_index)` | `internal` | L821 |
+| `method` | `public int GetDocPermissions()` | `public` | L835 |
+| `method` | `public PdfFormHandle DOCInitFormFillEnvironment(FpdfFormFillInfo formCallbacks)` | `public` | L845 |
+| `method` | `public string ActionGetURIPath(PdfAction action)` | `public` | L858 |
+| `method` | `public FSSizeF GetPageSizeByIndex(int page_index)` | `public` | L871 |
+| `method` | `public PdfFont TextLoadFont(byte[] data, int size, PdfFontTypes font_type, bool cid)` | `public` | L891 |
+| `method` | `public PdfFont TextLoadStandardFont(string font)` | `public` | L905 |
+| `method` | `public PdfPageobject PageObjCreateTextObj(PdfFont font, float font_size)` | `public` | L916 |
+| `method` | `public PdfPageobject PageObjCreateTextObj(string font, float font_size)` | `public` | L929 |
+| `method` | `public PdfPageobject PageObjNewImageObj()` | `public` | L938 |
+| `method` | `public int GetSignatureCount()` | `public` | L947 |
+| `method` | `public PdfSignature GetSignatureObject(int index)` | `public` | L957 |
+| `method` | `public bool MarkSetIntParam(             PdfPageobject page_object,             PdfPageobjectmark mark,             string key,             int value         )` | `public` | L970 |
+| `method` | `public bool MarkSetStringParam(             PdfPageobject page_object,             PdfPageobjectmark mark,             string key,             string value         )` | `public` | L994 |
+| `method` | `public bool MarkSetBlobParam(             PdfPageobject page_object,             PdfPageobjectmark mark,             string key,             IntPtr value,             int value_len         )` | `public` | L1019 |
+| `method` | `public PdfBitmap ImageObjGetRenderedBitmap(PdfPage page, PdfPageobject image_object)` | `public` | L1043 |
+| `method` | `public PdfBitmap TextObjGetRenderedBitmap(             PdfPage page,             PdfPageobject text_object,             float scale         )` | `public` | L1062 |
+| `method` | `public bool DocumentHasValidCrossReferenceTable()` | `public` | L1083 |
+| `method` | `public int[] GetTrailerEnds()` | `public` | L1092 |
+| `method` | `public int GetDocUserPermissions()` | `public` | L1101 |
+| `method` | `public int GetSecurityHandlerRevision()` | `public` | L1110 |
+| `method` | `public FSSizeF GetPageSizeByIndexF(int page_index)` | `public` | L1121 |
+| `method` | `public bool VIEWERREFGetPrintScaling()` | `public` | L1135 |
+| `method` | `public int VIEWERREFGetNumCopies()` | `public` | L1144 |
+| `method` | `public PdfPagerange VIEWERREFGetPrintPageRange()` | `public` | L1153 |
+| `method` | `public PdfDuplexType VIEWERREFGetDuplex()` | `public` | L1162 |
+| `method` | `public string VIEWERREFGetName(string key)` | `public` | L1172 |
+| `method` | `public int CountNamedDests()` | `public` | L1181 |
+| `method` | `public PdfDest GetNamedDestByName(string name)` | `public` | L1191 |
+| `method` | `public PdfDest GetNamedDest(int index, out string name)` | `public` | L1203 |
+| `method` | `public int GetXFAPacketCount()` | `public` | L1216 |
+| `method` | `public string GetXFAPacketName(int index)` | `public` | L1228 |
+| `method` | `public string GetXFAPacketContent(int index)` | `public` | L1239 |
+| `method` | `public int DocGetJavaScriptActionCount()` | `public` | L1248 |
+| `method` | `public PdfJavascriptAction DocGetJavaScriptAction(int index)` | `public` | L1258 |
+| `method` | `public int GetFormType()` | `public` | L1270 |
+| `method` | `public bool LoadXFA()` | `public` | L1279 |
+| `method` | `public PdfDest ActionGetDest(PdfAction action)` | `public` | L1289 |
+| `method` | `public int GetAvailFirstPageNum()` | `public` | L1299 |
+| `method` | `public int CatalogIsTagged()` | `public` | L1308 |
+| `method` | `public int GetDocAttachmentCount()` | `public` | L1317 |
+| `method` | `public FpdfAttachmentT AddDocAttachment(string name)` | `public` | L1327 |
+| `method` | `public FpdfAttachmentT GetDocAttachment(int index)` | `public` | L1337 |
+| `method` | `public bool DeleteDocAttachment(int index)` | `public` | L1347 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L1357 |
+| `property` | `internal int Id` | `internal` | L1420 |
+| `method` | `internal void SetHandleInternal(FpdfDocumentT handle)` | `internal` | L1425 |
+| `method` | `internal void ResetPages()` | `internal` | L1442 |
+| `method` | `private void ClearBookMark(PdfBookmarkCollection bookmarks)` | `private` | L1447 |
 
 ### `DotPdfium.Wrapper.PdfDocumentOperation`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfDocumentOperation.cs:L10`](src/DotPdfium.Core/Wrapper/PdfDocumentOperation.cs#L10)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfDocumentOperation.cs:L10`](src/DotPdfium.Core/Wrapper/PdfDocumentOperation.cs#L10)
 
 ```csharp
 internal sealed class PdfDocumentOperation
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  PdfDocument _document` | `private` | L12 |
-| `constructor` | `public PdfDocumentOperation(PdfDocument document)` | `public` | L14 |
-| `method` | `public void Dispose()` | `public` | L19 |
+| `constructor` | `public PdfDocumentOperation(PdfDocument document)` | `public` | L18 |
+| `method` | `public void Dispose()` | `public` | L26 |
 
 ### `DotPdfium.Wrapper.PdfDocumentRenderer`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Rendering/PdfDocumentRenderer.cs:L13`](src/DotPdfium.Core/Rendering/PdfDocumentRenderer.cs#L13)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Rendering/PdfDocumentRenderer.cs:L13`](src/DotPdfium.Core/Rendering/PdfDocumentRenderer.cs#L13)
 
 ```csharp
 internal  class PdfDocumentRenderer
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _document` | `private` | L15 |
 | `constructor` | `internal PdfDocumentRenderer(PdfDocument document)` | `internal` | L17 |
-| `property` | `public PdfDocument Document` | `public` | L22 |
-| `method` | `public IPdfPageRenderer GetPageRenderer(int page)` | `public` | L27 |
-| `method` | `public static int GetRenderBufferSize(int width, int height)` | `public` | L32 |
-| `method` | `public PdfRenderBufferInfo RenderToBuffer(             int page,             byte[] destination,             int width,             int height,             PdfRotation rotation,             PdfRenderFlags flags         )` | `public` | L38 |
-| `method` | `public Stream RenderStream(int page, float dpiX, float dpiY, bool forPrinting)` | `public` | L83 |
-| `method` | `public Stream RenderStream(             int page,             int width,             int height,             float dpiX,             float dpiY,             bool forPrinting         )` | `public` | L100 |
-| `method` | `public Stream RenderStream(int page, float dpiX, float dpiY, PdfRenderFlags flags)` | `public` | L127 |
-| `method` | `public Stream RenderStream(             int page,             int width,             int height,             float dpiX,             float dpiY,             PdfRenderFlags flags         )` | `public` | L144 |
-| `method` | `public Stream RenderStream(             int page,             int width,             int height,             int clipX,             int clipY,             int clipWidth,             int clipHeight,             int dpiX,             int dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L172 |
-| `method` | `public Stream RenderStream(             int page,             int width,             int height,             PdfRectangle bounds,             int dpiX,             int dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L213 |
+| `property` | `public PdfDocument Document` | `public` | L25 |
+| `method` | `public IPdfPageRenderer GetPageRenderer(int page)` | `public` | L30 |
+| `method` | `public static int GetRenderBufferSize(int width, int height)` | `public` | L35 |
+| `method` | `public PdfRenderBufferInfo RenderToBuffer(             int page,             byte[] destination,             int width,             int height,             PdfRotation rotation,             PdfRenderFlags flags         )` | `public` | L41 |
+| `method` | `public Stream RenderStream(int page, float dpiX, float dpiY, bool forPrinting)` | `public` | L86 |
+| `method` | `public Stream RenderStream(             int page,             int width,             int height,             float dpiX,             float dpiY,             bool forPrinting         )` | `public` | L103 |
+| `method` | `public Stream RenderStream(int page, float dpiX, float dpiY, PdfRenderFlags flags)` | `public` | L130 |
+| `method` | `public Stream RenderStream(             int page,             int width,             int height,             float dpiX,             float dpiY,             PdfRenderFlags flags         )` | `public` | L147 |
+| `method` | `public Stream RenderStream(             int page,             int width,             int height,             int clipX,             int clipY,             int clipWidth,             int clipHeight,             int dpiX,             int dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L175 |
+| `method` | `public Stream RenderStream(             int page,             int width,             int height,             PdfRectangle bounds,             int dpiX,             int dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L216 |
 
 ### `DotPdfium.Wrapper.PdfDocumentSearch`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Search/PdfDocumentSearch.cs:L15`](src/DotPdfium.Core/Search/PdfDocumentSearch.cs#L15)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Search/PdfDocumentSearch.cs:L15`](src/DotPdfium.Core/Search/PdfDocumentSearch.cs#L15)
 
 ```csharp
 internal  class PdfDocumentSearch
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _document` | `private` | L17 |
 | `constructor` | `internal PdfDocumentSearch(PdfDocument document)` | `internal` | L19 |
-| `method` | `public IReadOnlyList<IPdfSearchResult> Find(string query, PdfSearchOptions options = null)` | `public` | L24 |
-| `method` | `public IReadOnlyList<IPdfSearchResult> FindOnPage(int pageIndex, string query, PdfSearchOptions options = null)` | `public` | L29 |
-| `method` | `private IEnumerable<IPdfSearchResult> FindInPageRange(string query, int startPage, int endPage, PdfSearchOptions options)` | `private` | L34 |
-| `method` | `public IReadOnlyList<IPdfSearchResult> Search(string text, bool matchCase, bool wholeWord)` | `public` | L75 |
-| `method` | `public IReadOnlyList<IPdfSearchResult> Search(string text, bool matchCase, bool wholeWord, int page)` | `public` | L83 |
-| `method` | `public IReadOnlyList<IPdfSearchResult> Search(             string text,             bool matchCase,             bool wholeWord,             int startPage,             int endPage,             bool isNext = true         )` | `public` | L91 |
+| `method` | `public IReadOnlyList<IPdfSearchResult> Find(string query, PdfSearchOptions options = null)` | `public` | L30 |
+| `method` | `public IReadOnlyList<IPdfSearchResult> FindOnPage(int pageIndex, string query, PdfSearchOptions options = null)` | `public` | L42 |
+| `method` | `private IEnumerable<IPdfSearchResult> FindInPageRange(string query, int startPage, int endPage, PdfSearchOptions options)` | `private` | L47 |
+| `method` | `public IReadOnlyList<IPdfSearchResult> Search(string text, bool matchCase, bool wholeWord)` | `public` | L88 |
+| `method` | `public IReadOnlyList<IPdfSearchResult> Search(string text, bool matchCase, bool wholeWord, int page)` | `public` | L96 |
+| `method` | `public IReadOnlyList<IPdfSearchResult> Search(             string text,             bool matchCase,             bool wholeWord,             int startPage,             int endPage,             bool isNext = true         )` | `public` | L104 |
 
 ### `DotPdfium.Wrapper.PdfDocumentWatermark`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Watermark/PdfDocumentWatermark.cs:L12`](src/DotPdfium.Core/Watermark/PdfDocumentWatermark.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Watermark/PdfDocumentWatermark.cs:L12`](src/DotPdfium.Core/Watermark/PdfDocumentWatermark.cs#L12)
 
 ```csharp
 internal  class PdfDocumentWatermark
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly PdfDocument _document` | `private` | L14 |
 | `constructor` | `internal PdfDocumentWatermark(PdfDocument document)` | `internal` | L16 |
 | `method` | `public bool WaterMark(             string text,             float font_size,             PdfColor fillColor,             float rotate = 0,             float totleHeight = 100f,             PdfTextRenderMode render_mode = PdfTextRenderMode.Fill,             PdfColor? strokeColor = null,             float strokeWidth = 0.2f         )` | `public` | L24 |
 
 ### `DotPdfium.Wrapper.PdfFont`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfFont.cs:L12`](src/DotPdfium.Core/Wrapper/PdfFont.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfFont.cs:L12`](src/DotPdfium.Core/Wrapper/PdfFont.cs#L12)
 
 ```csharp
 internal  class PdfFont
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  bool _isPdfium` | `private` | L14 |
 | `method` | `internal static PdfFont Load(FpdfFontT handle, bool isPdfium)` | `internal` | L16 |
 | `constructor` | `PdfFont(FpdfFontT handle, bool isPdfium)             : base(handle)` | `private` | L21 |
-| `property` | `public bool IsNull` | `public` | L27 |
-| `property` | `public bool IsPdfium` | `public` | L32 |
-| `property` | `public string FamilyName` | `public` | L40 |
-| `property` | `public string BaseFontName` | `public` | L48 |
-| `property` | `[Obsolete("PDFium: Use FamilyName instead.")]         public string FontName` | `public` | L56 |
-| `property` | `public byte[] FontData` | `public` | L68 |
-| `property` | `public int IsEmbedded` | `public` | L77 |
-| `property` | `public int Flags` | `public` | L86 |
-| `property` | `public int Weight` | `public` | L95 |
-| `property` | `public int ItalicAngle` | `public` | L106 |
-| `method` | `public float GetAscent(float fontSize)` | `public` | L122 |
-| `method` | `public float GetDescent(float fontSize)` | `public` | L134 |
-| `method` | `public float GetGlyphWidth(char glyph, float fontSize)` | `public` | L147 |
-| `method` | `public PdfGlyphpath GetGlyphPath(char glyph, float font_size)` | `public` | L160 |
-| `method` | `public new void Close()` | `public` | L165 |
-| `method` | `public bool SupportsText(string text)` | `public` | L170 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L189 |
+| `property` | `public bool IsNull` | `public` | L30 |
+| `property` | `public bool IsPdfium` | `public` | L38 |
+| `property` | `public string FamilyName` | `public` | L46 |
+| `property` | `public string BaseFontName` | `public` | L54 |
+| `property` | `[Obsolete("PDFium: Use FamilyName instead.")]         public string FontName` | `public` | L62 |
+| `property` | `public byte[] FontData` | `public` | L74 |
+| `property` | `public int IsEmbedded` | `public` | L83 |
+| `property` | `public int Flags` | `public` | L92 |
+| `property` | `public int Weight` | `public` | L101 |
+| `property` | `public int ItalicAngle` | `public` | L112 |
+| `method` | `public float GetAscent(float fontSize)` | `public` | L128 |
+| `method` | `public float GetDescent(float fontSize)` | `public` | L140 |
+| `method` | `public float GetGlyphWidth(char glyph, float fontSize)` | `public` | L153 |
+| `method` | `public PdfGlyphpath GetGlyphPath(char glyph, float font_size)` | `public` | L166 |
+| `method` | `public new void Close()` | `public` | L174 |
+| `method` | `public bool SupportsText(string text)` | `public` | L184 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L207 |
 
 ### `DotPdfium.Wrapper.PdfFormHandle`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfFormHandle.cs:L12`](src/DotPdfium.Core/Wrapper/PdfFormHandle.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfFormHandle.cs:L12`](src/DotPdfium.Core/Wrapper/PdfFormHandle.cs#L12)
 
 ```csharp
 internal  class PdfFormHandle
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfFormHandle Load(FpdfFormHandleT handle)` | `internal` | L14 |
 | `constructor` | `PdfFormHandle(FpdfFormHandleT handle)             : base(handle)` | `private` | L19 |
-| `property` | `public bool IsNull` | `public` | L28 |
-| `method` | `public void DOCExitFormFillEnvironment()` | `public` | L33 |
-| `method` | `public void SetFormFieldHighlightColor(PdfFormField fieldType, int color)` | `public` | L43 |
-| `method` | `public void SetFormFieldHighlightAlpha(byte alpha)` | `public` | L52 |
-| `method` | `public void RemoveFormFieldHighlight()` | `public` | L61 |
-| `method` | `public bool SetIndexSelected(PdfPage page, int index, int selected)` | `public` | L74 |
-| `method` | `public bool IsIndexSelected(PdfPage page, int index)` | `public` | L86 |
-| `method` | `public void DoDocumentJSAction()` | `public` | L94 |
-| `method` | `public void DoDocumentOpenAction()` | `public` | L102 |
-| `method` | `public void DoDocumentAAction(PdfDocAction aaType)` | `public` | L112 |
-| `method` | `public bool OnMouseMove(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L125 |
-| `method` | `public bool OnMouseWheel(             PdfPage page,             int modifier,             FSPointF page_coord,             int delta_x,             int delta_y         )` | `public` | L140 |
-| `method` | `public bool OnFocus(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L166 |
-| `method` | `public bool OnLButtonDown(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L179 |
-| `method` | `public bool OnRButtonDown(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L193 |
-| `method` | `public bool OnLButtonUp(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L209 |
-| `method` | `public bool OnRButtonUp(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L223 |
-| `method` | `public bool OnLButtonDoubleClick(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L236 |
-| `method` | `public bool OnKeyDown(PdfPage page, PdfFwlVkeyCodes nKeyCode, PdfFwlEventFlags modifier)` | `public` | L254 |
-| `method` | `public bool OnKeyUp(PdfPage page, PdfFwlVkeyCodes nKeyCode, PdfFwlEventFlags modifier)` | `public` | L274 |
-| `method` | `public bool OnChar(PdfPage page, int nChar, PdfFwlEventFlags modifier)` | `public` | L291 |
-| `method` | `public string GetSelectedText(PdfPage page)` | `public` | L301 |
-| `method` | `public void ReplaceAndKeepSelection(PdfPage page, string wsText)` | `public` | L311 |
-| `method` | `public void ReplaceSelection(PdfPage page, string wsText)` | `public` | L321 |
-| `method` | `public bool SelectAllText(PdfPage page)` | `public` | L331 |
-| `method` | `public bool CanUndo(PdfPage page)` | `public` | L341 |
-| `method` | `public bool CanRedo(PdfPage page)` | `public` | L351 |
-| `method` | `public bool Undo(PdfPage page)` | `public` | L361 |
-| `method` | `public bool Redo(PdfPage page)` | `public` | L371 |
-| `method` | `public bool ForceToKillFocus()` | `public` | L380 |
-| `method` | `public int GetFocusedAnnot(PdfAnnotation annot)` | `public` | L392 |
-| `method` | `public bool SetFocusedAnnot(PdfAnnotation annot)` | `public` | L408 |
-| `method` | `public int PageHasFormFieldAtPoint(PdfPage page, double page_x, double page_y)` | `public` | L420 |
-| `method` | `public int PageFormFieldZOrderAtPoint(PdfPage page, double page_x, double page_y)` | `public` | L432 |
-| `method` | `public string AnnotGetFormAdditionalActionJavaScript(PdfAnnotation annot, int @event)` | `public` | L448 |
-| `method` | `public PdfFormflags AnnotGetFormFieldFlags(PdfAnnotation annot)` | `public` | L462 |
-| `method` | `public PdfAnnotation AnnotGetFormFieldAtPoint(PdfPage page, FSPointF point)` | `public` | L473 |
-| `method` | `public string AnnotGetFormFieldName(PdfAnnotation annot)` | `public` | L485 |
-| `method` | `public string AnnotGetFormFieldAlternateName(PdfAnnotation annot)` | `public` | L495 |
-| `method` | `public PdfFormField AnnotGetFormFieldType(PdfAnnotation annot)` | `public` | L505 |
-| `method` | `public string AnnotGetFormFieldValue(PdfAnnotation annot)` | `public` | L515 |
-| `method` | `public int AnnotGetOptionCount(PdfAnnotation annot)` | `public` | L525 |
-| `method` | `public string AnnotGetOptionLabel(PdfAnnotation annot, int index)` | `public` | L536 |
-| `method` | `public bool AnnotIsOptionSelected(PdfAnnotation annot, int index)` | `public` | L547 |
-| `method` | `public float AnnotGetFontSize(PdfAnnotation annot)` | `public` | L557 |
-| `method` | `public bool FPDFAnnotIsChecked(PdfAnnotation annot)` | `public` | L569 |
-| `method` | `public bool AnnotSetFocusableSubtypes(PdfAnnotSubtypes subtypes, long count)` | `public` | L580 |
-| `method` | `public PdfAnnotSubtypes AnnotGetFocusableSubtypes(long count)` | `public` | L592 |
-| `method` | `public int AnnotGetFocusableSubtypesCount()` | `public` | L606 |
-| `method` | `public int AnnotGetFormControlCount(PdfAnnotation annot)` | `public` | L616 |
-| `method` | `public int AnnotGetFormControlIndex(PdfAnnotation annot)` | `public` | L626 |
-| `method` | `public string AnnotGetFormFieldExportValue(PdfAnnotation annot)` | `public` | L636 |
-| `method` | `public void FFLDraw(             PdfBitmap bitmap,             PdfPage page,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L653 |
-| `method` | `public PdfTextDirection GetTextDirection(PdfAnnotation annot)` | `public` | L682 |
-| `method` | `public bool SetTextDirection(PdfAnnotation annot, PdfTextDirection direction)` | `public` | L691 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L697 |
+| `property` | `public bool IsNull` | `public` | L31 |
+| `method` | `public void DOCExitFormFillEnvironment()` | `public` | L36 |
+| `method` | `public void SetFormFieldHighlightColor(PdfFormField fieldType, int color)` | `public` | L46 |
+| `method` | `public void SetFormFieldHighlightAlpha(byte alpha)` | `public` | L55 |
+| `method` | `public void RemoveFormFieldHighlight()` | `public` | L64 |
+| `method` | `public bool SetIndexSelected(PdfPage page, int index, int selected)` | `public` | L77 |
+| `method` | `public bool IsIndexSelected(PdfPage page, int index)` | `public` | L89 |
+| `method` | `public void DoDocumentJSAction()` | `public` | L97 |
+| `method` | `public void DoDocumentOpenAction()` | `public` | L105 |
+| `method` | `public void DoDocumentAAction(PdfDocAction aaType)` | `public` | L115 |
+| `method` | `public bool OnMouseMove(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L128 |
+| `method` | `public bool OnMouseWheel(             PdfPage page,             int modifier,             FSPointF page_coord,             int delta_x,             int delta_y         )` | `public` | L143 |
+| `method` | `public bool OnFocus(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L169 |
+| `method` | `public bool OnLButtonDown(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L182 |
+| `method` | `public bool OnRButtonDown(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L196 |
+| `method` | `public bool OnLButtonUp(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L212 |
+| `method` | `public bool OnRButtonUp(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L226 |
+| `method` | `public bool OnLButtonDoubleClick(PdfPage page, int modifier, double page_x, double page_y)` | `public` | L239 |
+| `method` | `public bool OnKeyDown(PdfPage page, PdfFwlVkeyCodes nKeyCode, PdfFwlEventFlags modifier)` | `public` | L257 |
+| `method` | `public bool OnKeyUp(PdfPage page, PdfFwlVkeyCodes nKeyCode, PdfFwlEventFlags modifier)` | `public` | L277 |
+| `method` | `public bool OnChar(PdfPage page, int nChar, PdfFwlEventFlags modifier)` | `public` | L294 |
+| `method` | `public string GetSelectedText(PdfPage page)` | `public` | L304 |
+| `method` | `public void ReplaceAndKeepSelection(PdfPage page, string wsText)` | `public` | L314 |
+| `method` | `public void ReplaceSelection(PdfPage page, string wsText)` | `public` | L324 |
+| `method` | `public bool SelectAllText(PdfPage page)` | `public` | L334 |
+| `method` | `public bool CanUndo(PdfPage page)` | `public` | L344 |
+| `method` | `public bool CanRedo(PdfPage page)` | `public` | L354 |
+| `method` | `public bool Undo(PdfPage page)` | `public` | L364 |
+| `method` | `public bool Redo(PdfPage page)` | `public` | L374 |
+| `method` | `public bool ForceToKillFocus()` | `public` | L383 |
+| `method` | `public int GetFocusedAnnot(PdfAnnotation annot)` | `public` | L395 |
+| `method` | `public bool SetFocusedAnnot(PdfAnnotation annot)` | `public` | L411 |
+| `method` | `public int PageHasFormFieldAtPoint(PdfPage page, double page_x, double page_y)` | `public` | L423 |
+| `method` | `public int PageFormFieldZOrderAtPoint(PdfPage page, double page_x, double page_y)` | `public` | L435 |
+| `method` | `public string AnnotGetFormAdditionalActionJavaScript(PdfAnnotation annot, int @event)` | `public` | L451 |
+| `method` | `public PdfFormflags AnnotGetFormFieldFlags(PdfAnnotation annot)` | `public` | L465 |
+| `method` | `public PdfAnnotation AnnotGetFormFieldAtPoint(PdfPage page, FSPointF point)` | `public` | L476 |
+| `method` | `public string AnnotGetFormFieldName(PdfAnnotation annot)` | `public` | L488 |
+| `method` | `public string AnnotGetFormFieldAlternateName(PdfAnnotation annot)` | `public` | L498 |
+| `method` | `public PdfFormField AnnotGetFormFieldType(PdfAnnotation annot)` | `public` | L508 |
+| `method` | `public string AnnotGetFormFieldValue(PdfAnnotation annot)` | `public` | L518 |
+| `method` | `public int AnnotGetOptionCount(PdfAnnotation annot)` | `public` | L528 |
+| `method` | `public string AnnotGetOptionLabel(PdfAnnotation annot, int index)` | `public` | L539 |
+| `method` | `public bool AnnotIsOptionSelected(PdfAnnotation annot, int index)` | `public` | L550 |
+| `method` | `public float AnnotGetFontSize(PdfAnnotation annot)` | `public` | L560 |
+| `method` | `public bool FPDFAnnotIsChecked(PdfAnnotation annot)` | `public` | L572 |
+| `method` | `public bool AnnotSetFocusableSubtypes(PdfAnnotSubtypes subtypes, long count)` | `public` | L583 |
+| `method` | `public PdfAnnotSubtypes AnnotGetFocusableSubtypes(long count)` | `public` | L595 |
+| `method` | `public int AnnotGetFocusableSubtypesCount()` | `public` | L609 |
+| `method` | `public int AnnotGetFormControlCount(PdfAnnotation annot)` | `public` | L619 |
+| `method` | `public int AnnotGetFormControlIndex(PdfAnnotation annot)` | `public` | L629 |
+| `method` | `public string AnnotGetFormFieldExportValue(PdfAnnotation annot)` | `public` | L639 |
+| `method` | `public void FFLDraw(             PdfBitmap bitmap,             PdfPage page,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L656 |
+| `method` | `public PdfTextDirection GetTextDirection(PdfAnnotation annot)` | `public` | L685 |
+| `method` | `public bool SetTextDirection(PdfAnnotation annot, PdfTextDirection direction)` | `public` | L694 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L704 |
 
 ### `DotPdfium.Wrapper.PdfGlyphpath`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfGlyphpath.cs:L7`](src/DotPdfium.Core/Wrapper/PdfGlyphpath.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfGlyphpath.cs:L7`](src/DotPdfium.Core/Wrapper/PdfGlyphpath.cs#L7)
 
 ```csharp
 internal  class PdfGlyphpath
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfGlyphpath Load(FpdfGlyphpathT handle)` | `internal` | L9 |
 | `constructor` | `PdfGlyphpath(FpdfGlyphpathT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public int GlyphSegmentsCount()` | `public` | L23 |
-| `method` | `public PdfPathsegment GetGlyphPathSegment(int index)` | `public` | L33 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public int GlyphSegmentsCount()` | `public` | L26 |
+| `method` | `public PdfPathsegment GetGlyphPathSegment(int index)` | `public` | L36 |
 
 ### `DotPdfium.Wrapper.PdfJavascriptAction`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfJavascriptAction.cs:L7`](src/DotPdfium.Core/Wrapper/PdfJavascriptAction.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfJavascriptAction.cs:L7`](src/DotPdfium.Core/Wrapper/PdfJavascriptAction.cs#L7)
 
 ```csharp
 internal  class PdfJavascriptAction
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfJavascriptAction Load(FpdfJavascriptActionT handle)` | `internal` | L9 |
 | `constructor` | `PdfJavascriptAction(FpdfJavascriptActionT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public string GetName()` | `public` | L23 |
-| `method` | `public string FPDFJavaScriptActionGetScript()` | `public` | L32 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L37 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public string GetName()` | `public` | L26 |
+| `method` | `public string FPDFJavaScriptActionGetScript()` | `public` | L35 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L44 |
 
 ### `DotPdfium.Wrapper.PdfLink`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfLink.cs:L7`](src/DotPdfium.Core/Wrapper/PdfLink.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfLink.cs:L7`](src/DotPdfium.Core/Wrapper/PdfLink.cs#L7)
 
 ```csharp
 internal  class PdfLink
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfLink Load(FpdfLinkT handle)` | `internal` | L9 |
 | `constructor` | `PdfLink(FpdfLinkT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public PdfAction GetAction()` | `public` | L23 |
-| `method` | `public bool GetAnnotRect(FSRectF rect)` | `public` | L33 |
-| `method` | `public int QuadPointsCount()` | `public` | L42 |
-| `method` | `public bool GetQuadPoints(int quad_index, FSQuadPointsF quad_points)` | `public` | L53 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public PdfAction GetAction()` | `public` | L26 |
+| `method` | `public bool GetAnnotRect(FSRectF rect)` | `public` | L36 |
+| `method` | `public int QuadPointsCount()` | `public` | L45 |
+| `method` | `public bool GetQuadPoints(int quad_index, FSQuadPointsF quad_points)` | `public` | L56 |
 
 ### `DotPdfium.Wrapper.PdfPage`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfPage.cs:L257`](src/DotPdfium.Core/Wrapper/PdfPage.cs#L257)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfPage.cs:L291`](src/DotPdfium.Core/Wrapper/PdfPage.cs#L291)
 
 ```csharp
 internal  class PdfPage
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `private  PdfDocument _doc` | `private` | L259 |
-| `field` | `private  PdfFormHandle _form` | `private` | L260 |
-| `field` | `private  PdfTextpage _pageText` | `private` | L261 |
-| `field` | `internal readonly int _pageStructureVersion` | `internal` | L262 |
-| `field` | `private  IPdfPageRenderer _renderer` | `private` | L263 |
-| `field` | `private  IPdfPageEditor _editor` | `private` | L264 |
-| `field` | `private  IPdfAnnotationCollection _annotations` | `private` | L265 |
-| `property` | `public PdfDocument Document` | `public` | L267 |
-| `property` | `public PdfFormHandle Form` | `public` | L268 |
-| `property` | `public IPdfPageRenderer Renderer` | `public` | L269 |
-| `property` | `public IPdfPageEditor Editor` | `public` | L270 |
-| `property` | `public IPdfAnnotationCollection Annotations` | `public` | L271 |
-| `property` | `public IEnumerable<IPdfFormField> FormFields` | `public` | L272 |
-| `property` | `FpdfPageT IPdfiumPageInternal.PageHandle` | `private` | L274 |
-| `property` | `IPdfiumDocumentInternal IPdfiumPageInternal.DocumentInternal` | `private` | L275 |
-| `property` | `PdfPage IPdfiumPageInternal.AsPdfPage` | `private` | L276 |
-| `method` | `void IPdfiumPageInternal.RenderToHdc(IntPtr hdc, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L277 |
-| `method` | `void IPdfiumPageInternal.RenderToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L281 |
-| `method` | `void IPdfiumPageInternal.DrawFormToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L285 |
-| `method` | `byte[] IPdfiumPageInternal.GetDecodedThumbnailData()` | `private` | L289 |
-| `property` | `PdfSize IPdfPage.PageSize` | `private` | L294 |
-| `property` | `PdfRectangle IPdfPage.MediaBox` | `private` | L296 |
-| `property` | `PdfRectangle IPdfPage.CropBox` | `private` | L305 |
-| `property` | `PdfRectangle IPdfPage.BleedBox` | `private` | L314 |
-| `property` | `PdfRectangle IPdfPage.TrimBox` | `private` | L323 |
-| `property` | `PdfRectangle IPdfPage.ArtBox` | `private` | L332 |
-| `property` | `float IPdfPage.WidthF` | `private` | L341 |
-| `property` | `float IPdfPage.HeightF` | `private` | L342 |
-| `property` | `bool IPdfPage.HasTransparency` | `private` | L343 |
-| `property` | `IPdfTextPage IPdfPage.Text` | `private` | L345 |
-| `property` | `IPdfTextPage IPdfPage.TextPage` | `private` | L346 |
-| `property` | `public IPdfTextPage TextPage` | `public` | L347 |
-| `method` | `public Stream RenderStream(PdfRenderOptions options)` | `public` | L349 |
-| `method` | `public PdfRenderBufferInfo RenderToBuffer(byte[] destination, PdfRenderOptions options)` | `public` | L351 |
-| `property` | `public int Index` | `public` | L359 |
-| `method` | `public void EnsureValid()` | `public` | L360 |
-| `method` | `internal void ThrowIfDisposed()` | `internal` | L362 |
-| `method` | `internal static PdfPage Load(             PdfDocument doc,             PdfFormHandle form,             FpdfPageT handle,             int index         )` | `internal` | L372 |
-| `constructor` | `PdfPage(PdfDocument doc, PdfFormHandle form, FpdfPageT handle, int index)             : base(handle)` | `private` | L382 |
-| `method` | `public List<PageCharacterInformation> GetCharacterInformation()` | `public` | L393 |
-| `method` | `public List<PageCharacterPosition> GetCharacterPositions()` | `public` | L442 |
-| `method` | `private PageCharacterPosition GetCharacterPosition(PdfTextpage textPage, int index)` | `private` | L456 |
-| `property` | `public PdfTextpage PageText` | `public` | L476 |
-| `property` | `public PdfSize PageSize` | `public` | L485 |
-| `method` | `public Stream RenderStream(             int width,             int height,             float dpiX,             float dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L497 |
-| `method` | `public PdfBitmap RenderBitmap(             int width,             int height,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L535 |
-| `method` | `public static int GetRenderBufferSize(int width, int height)` | `public` | L563 |
-| `method` | `public unsafe PdfRenderBufferInfo RenderToBuffer(             byte[] destination,             int width,             int height,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L573 |
-| `method` | `private PdfRenderBufferInfo RenderToBufferCore(             IntPtr destination,             int width,             int height,             PdfRotation rotate,             PdfRenderFlags flags         )` | `private` | L636 |
-| `method` | `private static void ValidateRenderDimensions(int width, int height)` | `private` | L664 |
-| `method` | `public Stream RenderStream(             int width,             int height,             int clipX,             int clipY,             int clipWidth,             int clipHeight,             float dpiX,             float dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L700 |
-| `method` | `public Stream RenderStream(             int width,             int height,             PdfRectangle bounds,             float dpiX,             float dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L727 |
-| `method` | `public Stream RenderThumbnailStream()` | `public` | L796 |
-| `method` | `public string GetPdfText()` | `public` | L815 |
-| `method` | `public string GetPdfText(PdfTextSpan textSpan)` | `public` | L821 |
-| `method` | `public string GetText(PdfTextSpan span)` | `public` | L826 |
-| `method` | `public string GetPdfText(PageTextSpan textSpan)` | `public` | L828 |
-| `method` | `public bool GetPdfEditable()` | `public` | L833 |
-| `method` | `public string GetBoundedText(double x1, double y1, double x2, double y2)` | `public` | L846 |
-| `method` | `public string GetBoundedText(PdfRectangle rectangle)` | `public` | L860 |
-| `method` | `public int GetCharIndexAtPos(double x, double y, double tol = 12)` | `public` | L868 |
-| `method` | `public List<PdfRectangle> GetTextRectangles(int startIndex, int characterCount)` | `public` | L876 |
-| `method` | `public List<PdfRectangle> GetTextBounds(PdfTextSpan textSpan)` | `public` | L892 |
-| `method` | `IReadOnlyList<PdfRectangle> IPdfPage.GetTextBounds(PdfTextSpan textSpan)` | `private` | L897 |
-| `method` | `IReadOnlyList<PdfRectangle> IPdfPage.GetTextRectangles(int startIndex, int characterCount)` | `private` | L899 |
-| `method` | `public List<PdfRectangle> GetTextBounds(PageTextSpan textSpan)` | `public` | L905 |
-| `method` | `public List<PdfRectangle> GetTextBounds(int startIndex, int matchLength)` | `public` | L913 |
-| `method` | `public PdfPoint PointToPdf(PdfPoint point)` | `public` | L951 |
-| `method` | `public PdfPoint PointToLogicalPdf(PdfPoint point)` | `public` | L959 |
-| `method` | `public PdfRectangle BoundsToLogicalPdf(PdfRectangle bounds)` | `public` | L967 |
-| `method` | `public PdfRectangle LogicalBoundsToPdf(PdfRectangle bounds)` | `public` | L975 |
-| `method` | `private static PdfRectangle NormalizePdfBounds(PdfRectangle bounds)` | `private` | L980 |
-| `method` | `public static PdfPoint NormalizeRotation(             PdfPoint point,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L997 |
-| `method` | `public static PdfRectangle NormalizeRotation(             PdfRectangle bounds,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L1024 |
-| `method` | `public static PdfPoint DenormalizeRotation(             PdfPoint point,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L1046 |
-| `method` | `public static PdfRectangle DenormalizeRotation(             PdfRectangle bounds,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L1073 |
-| `method` | `public PdfPoint PointFromPdf(PdfPoint point)` | `public` | L1095 |
-| `method` | `public PdfRectangle RectangleToPdf(PdfRectangle rect)` | `public` | L1100 |
-| `method` | `public PdfRectangle RectangleFromPdf(PdfRectangle rect)` | `public` | L1115 |
-| `method` | `public int GetCharIndexAtPos(PdfPoint location, double xTolerance, double yTolerance)` | `public` | L1130 |
-| `method` | `public string GetCharacter(int index)` | `public` | L1135 |
-| `method` | `public int CountChars()` | `public` | L1140 |
-| `method` | `public bool GetWordAtPosition(             PdfPoint location,             double xTolerance,             double yTolerance,             out PdfTextSpan span         )` | `public` | L1145 |
-| `method` | `public bool GetWordAtPosition(             PdfPoint location,             double xTolerance,             double yTolerance,             out PageTextSpan span         )` | `public` | L1161 |
-| `method` | `public PageLinks GetPageLinks()` | `public` | L1225 |
-| `method` | `IReadOnlyList<IPdfPageLink> IPdfPage.GetPageLinks()` | `private` | L1362 |
-| `property` | `public int ObjectCount` | `public` | L1371 |
-| `method` | `IPdfPageObject IPdfPage.GetObject(int index)` | `private` | L1373 |
-| `method` | `public IReadOnlyList<IPdfPageObject> GetObjects()` | `public` | L1375 |
-| `method` | `public PdfFont GetTextObjFont(string inText, out float fontSize)` | `public` | L1394 |
-| `method` | `public List<PdfFont> GetPageFonts()` | `public` | L1417 |
-| `method` | `private bool AddTextCharcodes(byte[] charcodes, int posX, int posY, float font_size)` | `private` | L1447 |
-| `method` | `public bool AddString(             string text,             int posX,             int posY,             float font_size,             PdfColor fillColor,             string fontName,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0,             string blend = BlendMode.Darken,             PdfTextRenderMode render_mode = PdfTextRenderMode.Fill,             PdfColor? strokeColor = null,             float strokeWidth = 0.2f         )` | `public` | L1480 |
-| `method` | `public bool AddString(             string text,             float posX,             float posY,             float font_size,             PdfColor fillColor,             PdfFont font,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0,             string blend = BlendMode.Darken,             PdfTextRenderMode render_mode = PdfTextRenderMode.Fill,             PdfColor? strokeColor = null,             float strokeWidth = 0.2f         )` | `public` | L1538 |
-| `method` | `public bool AddString(             string text,             float posX,             float posY,             float font_size,             PdfColor fillColor,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0,             string blend = BlendMode.Darken,             PdfTextRenderMode render_mode = PdfTextRenderMode.Fill,             PdfColor? strokeColor = null,             float strokeWidth = 0.2f         )` | `public` | L1595 |
-| `method` | `private bool AddStringP(             string text,             float posX,             float posY,             PdfPageobject pageobject,             PdfColor fillColor,             float scalex,             float scaley,             float rotate,             float shear,             string blend,             PdfTextRenderMode render_mode,             PdfColor? strokeColor,             float strokeWidth         )` | `private` | L1634 |
-| `method` | `public bool AddImage(             string imagePath,             float posX,             float posY,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0         )` | `public` | L1691 |
-| `method` | `public bool AddImage(             Stream stream,             float posX,             float posY,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0         )` | `public` | L1726 |
-| `method` | `internal bool AddImageToSize(             Stream stream,             float posX,             float posY,             float width,             float height         )` | `internal` | L1741 |
-| `method` | `private bool AddImageP(             Stream stream,             float posX,             float posY,             float scalex,             float scaley,             float rotate,             float shear,             float targetWidth = 0,             float targetHeight = 0         )` | `private` | L1759 |
-| `method` | `public PdfRectangle BoundsToRenderClip(             PdfRectangle bounds,             int width,             int height,             PdfRotation rotate         )` | `public` | L1812 |
-| `method` | `private string GetPdfText(PdfTextpage textpage, PageTextSpan textSpan)` | `private` | L1839 |
-| `method` | `private PdfRectangle GetBounds(PdfTextpage textpage, int index)` | `private` | L1847 |
-| `method` | `private bool AreClose(float p1, float p2)` | `private` | L1853 |
-| `property` | `public int Alpha` | `public` | L1860 |
-| `property` | `public int Width` | `public` | L1870 |
-| `property` | `public int Height` | `public` | L1884 |
-| `property` | `public float WidthF` | `public` | L1897 |
-| `property` | `public double HeightF` | `public` | L1910 |
-| `property` | `public FSRectF MediaBox` | `public` | L1923 |
-| `property` | `public FSRectF CropBox` | `public` | L1979 |
-| `property` | `public FSRectF BleedBox` | `public` | L2015 |
-| `property` | `public FSRectF TrimBox` | `public` | L2051 |
-| `property` | `public FSRectF ArtBox` | `public` | L2087 |
-| `property` | `public PdfRotation Rotation` | `public` | L2123 |
-| `property` | `public bool IsTransparency` | `public` | L2140 |
-| `method` | `public FSRectF GetPageBoundingBox()` | `public` | L2149 |
-| `method` | `public bool TransformWithClip(FSMatrix matrix, FSRectF clipRect)` | `public` | L2166 |
-| `method` | `public void InsertClipPath(PdfClippath clipPath)` | `public` | L2176 |
-| `method` | `public bool GenerateContent()` | `public` | L2186 |
-| `method` | `public void TransformAnnots(FSMatrix matrix)` | `public` | L2195 |
-| `method` | `public PdfPoint DeviceToPage(             int x,             int y,             int width,             int height,             PdfRotation rotate,             int deviceX,             int deviceY         )` | `public` | L2220 |
-| `method` | `public PdfPoint PageToDevice(             int x,             int y,             int width,             int height,             PdfRotation rotate,             double pageX,             double pageY         )` | `public` | L2255 |
-| `method` | `public void OnAfterLoadPage(PdfFormHandle formFill)` | `public` | L2291 |
-| `method` | `public string GetFocusedText(PdfFormHandle formFill)` | `public` | L2305 |
-| `method` | `public PdfTextpage LoadPageText()` | `public` | L2318 |
-| `method` | `public void RefreshTextPage()` | `public` | L2328 |
-| `method` | `public void RenderPage(             IntPtr dc,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L2345 |
-| `method` | `public void RenderPage(             PdfBitmap bitmap,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L2377 |
-| `method` | `public void RenderPageBitmapWithMatrix(             PdfBitmap bitmap,             FSMatrix matrix,             FSRectF clipping,             PdfRenderFlags flags         )` | `public` | L2407 |
-| `method` | `public byte[] PageGetDecodedThumbnailData()` | `public` | L2427 |
-| `method` | `public PdfBitmap PageGetThumbnailAsBitmap()` | `public` | L2436 |
-| `method` | `public byte[] PageGetRawThumbnailData()` | `public` | L2445 |
-| `method` | `public bool LinkEnumerate(out int start_pos, out PdfLink link_annot)` | `public` | L2456 |
-| `method` | `public bool InsertObject(PdfPageobject page_obj)` | `public` | L2472 |
-| `method` | `public bool InsertObjectAtIndex(PdfPageobject page_obj, int index)` | `public` | L2496 |
-| `method` | `public bool RemoveObject(PdfPageobject page_obj)` | `public` | L2515 |
-| `method` | `public bool ImageObjLoadJpegFile(             int count,             PdfPageobject image_object,             Stream input,             int id         )` | `public` | L2536 |
-| `method` | `public bool LoadJpegFileInline(int count, PdfPageobject image_object, Stream input, int id)` | `public` | L2561 |
-| `method` | `public bool ImageObjSetBitmap(int count, PdfPageobject image_object, PdfBitmap bitmap)` | `public` | L2579 |
-| `method` | `public int GetObjectsCount()` | `public` | L2593 |
-| `method` | `public PdfPageobject GetObject(int index)` | `public` | L2603 |
-| `method` | `public PdfStructtree StructTreeGetForPage()` | `public` | L2612 |
-| `method` | `public int RenderPageBitmapWithColorSchemeStart(             PdfBitmap bitmap,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             int flags,             FpdfColorScheme color_scheme,             IFSdkPause pause         )` | `public` | L2630 |
-| `method` | `public int RenderPageBitmapStart(             PdfBitmap bitmap,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             int flags,             IFSdkPause pause         )` | `public` | L2668 |
-| `method` | `public int RenderPageContinue(IFSdkPause pause)` | `public` | L2697 |
-| `method` | `public void RenderPageClose()` | `public` | L2705 |
-| `method` | `public int PageFlatten(PdfFlattenFlags nFlag)` | `public` | L2716 |
-| `method` | `public PdfLink GetLinkAtPoint(double x, double y)` | `public` | L2728 |
-| `method` | `public int GetLinkZOrderAtPoint(double x, double y)` | `public` | L2740 |
-| `method` | `public PdfAnnotation GetLinkAnnot(PdfLink link_annot)` | `public` | L2750 |
-| `method` | `public PdfAction GetPageAAction(PdfPageAction aa_type)` | `public` | L2760 |
-| `method` | `public PdfAnnotation PageCreateAnnot(PdfAnnotSubtypes subtype)` | `public` | L2770 |
-| `method` | `public int PageGetAnnotCount()` | `public` | L2779 |
-| `method` | `public PdfAnnotation PageGetAnnot(int index)` | `public` | L2789 |
-| `method` | `public int PageGetAnnotIndex(PdfAnnotation annot)` | `public` | L2799 |
-| `method` | `public bool PageRemoveAnnot(int index)` | `public` | L2809 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L2814 |
+| `field` | `private  PdfDocument _doc` | `private` | L293 |
+| `field` | `private  PdfFormHandle _form` | `private` | L294 |
+| `field` | `private  PdfTextpage _pageText` | `private` | L295 |
+| `field` | `internal readonly int _pageStructureVersion` | `internal` | L296 |
+| `field` | `private  IPdfPageRenderer _renderer` | `private` | L297 |
+| `field` | `private  IPdfPageEditor _editor` | `private` | L298 |
+| `field` | `private  IPdfAnnotationCollection _annotations` | `private` | L299 |
+| `property` | `public PdfDocument Document` | `public` | L304 |
+| `property` | `public PdfFormHandle Form` | `public` | L308 |
+| `property` | `public IPdfPageRenderer Renderer` | `public` | L312 |
+| `property` | `public IPdfPageEditor Editor` | `public` | L316 |
+| `property` | `public IPdfAnnotationCollection Annotations` | `public` | L320 |
+| `property` | `public IEnumerable<IPdfFormField> FormFields` | `public` | L324 |
+| `property` | `FpdfPageT IPdfiumPageInternal.PageHandle` | `private` | L326 |
+| `property` | `IPdfiumDocumentInternal IPdfiumPageInternal.DocumentInternal` | `private` | L327 |
+| `property` | `PdfPage IPdfiumPageInternal.AsPdfPage` | `private` | L328 |
+| `method` | `void IPdfiumPageInternal.RenderToHdc(IntPtr hdc, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L329 |
+| `method` | `void IPdfiumPageInternal.RenderToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L333 |
+| `method` | `void IPdfiumPageInternal.DrawFormToBitmapHandle(IntPtr bitmapHandle, int startX, int startY, int sizeX, int sizeY, PdfRotation rotation, PdfRenderFlags flags)` | `private` | L337 |
+| `method` | `byte[] IPdfiumPageInternal.GetDecodedThumbnailData()` | `private` | L341 |
+| `property` | `PdfSize IPdfPage.PageSize` | `private` | L346 |
+| `property` | `PdfRectangle IPdfPage.MediaBox` | `private` | L348 |
+| `property` | `PdfRectangle IPdfPage.CropBox` | `private` | L357 |
+| `property` | `PdfRectangle IPdfPage.BleedBox` | `private` | L366 |
+| `property` | `PdfRectangle IPdfPage.TrimBox` | `private` | L375 |
+| `property` | `PdfRectangle IPdfPage.ArtBox` | `private` | L384 |
+| `property` | `float IPdfPage.WidthF` | `private` | L393 |
+| `property` | `float IPdfPage.HeightF` | `private` | L394 |
+| `property` | `bool IPdfPage.HasTransparency` | `private` | L395 |
+| `property` | `IPdfTextPage IPdfPage.Text` | `private` | L397 |
+| `property` | `IPdfTextPage IPdfPage.TextPage` | `private` | L398 |
+| `property` | `public IPdfTextPage TextPage` | `public` | L402 |
+| `method` | `public Stream RenderStream(PdfRenderOptions options)` | `public` | L409 |
+| `method` | `public PdfRenderBufferInfo RenderToBuffer(byte[] destination, PdfRenderOptions options)` | `public` | L417 |
+| `property` | `public int Index` | `public` | L428 |
+| `method` | `public void EnsureValid()` | `public` | L432 |
+| `method` | `internal void ThrowIfDisposed()` | `internal` | L434 |
+| `method` | `internal static PdfPage Load(             PdfDocument doc,             PdfFormHandle form,             FpdfPageT handle,             int index         )` | `internal` | L444 |
+| `constructor` | `PdfPage(PdfDocument doc, PdfFormHandle form, FpdfPageT handle, int index)             : base(handle)` | `private` | L454 |
+| `method` | `public List<PageCharacterInformation> GetCharacterInformation()` | `public` | L469 |
+| `method` | `public List<PageCharacterPosition> GetCharacterPositions()` | `public` | L518 |
+| `method` | `private PageCharacterPosition GetCharacterPosition(PdfTextpage textPage, int index)` | `private` | L532 |
+| `property` | `public PdfTextpage PageText` | `public` | L555 |
+| `property` | `public PdfSize PageSize` | `public` | L567 |
+| `method` | `public Stream RenderStream(             int width,             int height,             float dpiX,             float dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L579 |
+| `method` | `public PdfBitmap RenderBitmap(             int width,             int height,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L617 |
+| `method` | `public static int GetRenderBufferSize(int width, int height)` | `public` | L645 |
+| `method` | `public unsafe PdfRenderBufferInfo RenderToBuffer(             byte[] destination,             int width,             int height,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L655 |
+| `method` | `private PdfRenderBufferInfo RenderToBufferCore(             IntPtr destination,             int width,             int height,             PdfRotation rotate,             PdfRenderFlags flags         )` | `private` | L718 |
+| `method` | `private static void ValidateRenderDimensions(int width, int height)` | `private` | L746 |
+| `method` | `public Stream RenderStream(             int width,             int height,             int clipX,             int clipY,             int clipWidth,             int clipHeight,             float dpiX,             float dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L782 |
+| `method` | `public Stream RenderStream(             int width,             int height,             PdfRectangle bounds,             float dpiX,             float dpiY,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L809 |
+| `method` | `public Stream RenderThumbnailStream()` | `public` | L878 |
+| `method` | `public string GetPdfText()` | `public` | L901 |
+| `method` | `public string GetPdfText(PdfTextSpan textSpan)` | `public` | L912 |
+| `method` | `public string GetText(PdfTextSpan span)` | `public` | L922 |
+| `method` | `public string GetPdfText(PageTextSpan textSpan)` | `public` | L929 |
+| `method` | `public bool GetPdfEditable()` | `public` | L938 |
+| `method` | `public string GetBoundedText(double x1, double y1, double x2, double y2)` | `public` | L951 |
+| `method` | `public string GetBoundedText(PdfRectangle rectangle)` | `public` | L965 |
+| `method` | `public int GetCharIndexAtPos(double x, double y, double tol = 12)` | `public` | L973 |
+| `method` | `public List<PdfRectangle> GetTextRectangles(int startIndex, int characterCount)` | `public` | L981 |
+| `method` | `public List<PdfRectangle> GetTextBounds(PdfTextSpan textSpan)` | `public` | L997 |
+| `method` | `IReadOnlyList<PdfRectangle> IPdfPage.GetTextBounds(PdfTextSpan textSpan)` | `private` | L1002 |
+| `method` | `IReadOnlyList<PdfRectangle> IPdfPage.GetTextRectangles(int startIndex, int characterCount)` | `private` | L1004 |
+| `method` | `public List<PdfRectangle> GetTextBounds(PageTextSpan textSpan)` | `public` | L1010 |
+| `method` | `public List<PdfRectangle> GetTextBounds(int startIndex, int matchLength)` | `public` | L1018 |
+| `method` | `public PdfPoint PointToPdf(PdfPoint point)` | `public` | L1056 |
+| `method` | `public PdfPoint PointToLogicalPdf(PdfPoint point)` | `public` | L1064 |
+| `method` | `public PdfRectangle BoundsToLogicalPdf(PdfRectangle bounds)` | `public` | L1072 |
+| `method` | `public PdfRectangle LogicalBoundsToPdf(PdfRectangle bounds)` | `public` | L1080 |
+| `method` | `private static PdfRectangle NormalizePdfBounds(PdfRectangle bounds)` | `private` | L1085 |
+| `method` | `public static PdfPoint NormalizeRotation(             PdfPoint point,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L1102 |
+| `method` | `public static PdfRectangle NormalizeRotation(             PdfRectangle bounds,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L1136 |
+| `method` | `public static PdfPoint DenormalizeRotation(             PdfPoint point,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L1165 |
+| `method` | `public static PdfRectangle DenormalizeRotation(             PdfRectangle bounds,             PdfRotation rotation,             PdfRectangle mediaBox         )` | `public` | L1199 |
+| `method` | `public PdfPoint PointFromPdf(PdfPoint point)` | `public` | L1226 |
+| `method` | `public PdfRectangle RectangleToPdf(PdfRectangle rect)` | `public` | L1236 |
+| `method` | `public PdfRectangle RectangleFromPdf(PdfRectangle rect)` | `public` | L1256 |
+| `method` | `public int GetCharIndexAtPos(PdfPoint location, double xTolerance, double yTolerance)` | `public` | L1278 |
+| `method` | `public string GetCharacter(int index)` | `public` | L1288 |
+| `method` | `public int CountChars()` | `public` | L1297 |
+| `method` | `public bool GetWordAtPosition(             PdfPoint location,             double xTolerance,             double yTolerance,             out PdfTextSpan span         )` | `public` | L1310 |
+| `method` | `public bool GetWordAtPosition(             PdfPoint location,             double xTolerance,             double yTolerance,             out PageTextSpan span         )` | `public` | L1334 |
+| `method` | `public PageLinks GetPageLinks()` | `public` | L1398 |
+| `method` | `IReadOnlyList<IPdfPageLink> IPdfPage.GetPageLinks()` | `private` | L1535 |
+| `property` | `public int ObjectCount` | `public` | L1547 |
+| `method` | `IPdfPageObject IPdfPage.GetObject(int index)` | `private` | L1549 |
+| `method` | `public IReadOnlyList<IPdfPageObject> GetObjects()` | `public` | L1555 |
+| `method` | `public PdfFont GetTextObjFont(string inText, out float fontSize)` | `public` | L1574 |
+| `method` | `public List<PdfFont> GetPageFonts()` | `public` | L1601 |
+| `method` | `private bool AddTextCharcodes(byte[] charcodes, int posX, int posY, float font_size)` | `private` | L1631 |
+| `method` | `public bool AddString(             string text,             int posX,             int posY,             float font_size,             PdfColor fillColor,             string fontName,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0,             string blend = BlendMode.Darken,             PdfTextRenderMode render_mode = PdfTextRenderMode.Fill,             PdfColor? strokeColor = null,             float strokeWidth = 0.2f         )` | `public` | L1664 |
+| `method` | `public bool AddString(             string text,             float posX,             float posY,             float font_size,             PdfColor fillColor,             PdfFont font,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0,             string blend = BlendMode.Darken,             PdfTextRenderMode render_mode = PdfTextRenderMode.Fill,             PdfColor? strokeColor = null,             float strokeWidth = 0.2f         )` | `public` | L1722 |
+| `method` | `public bool AddString(             string text,             float posX,             float posY,             float font_size,             PdfColor fillColor,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0,             string blend = BlendMode.Darken,             PdfTextRenderMode render_mode = PdfTextRenderMode.Fill,             PdfColor? strokeColor = null,             float strokeWidth = 0.2f         )` | `public` | L1779 |
+| `method` | `private bool AddStringP(             string text,             float posX,             float posY,             PdfPageobject pageobject,             PdfColor fillColor,             float scalex,             float scaley,             float rotate,             float shear,             string blend,             PdfTextRenderMode render_mode,             PdfColor? strokeColor,             float strokeWidth         )` | `private` | L1818 |
+| `method` | `public bool AddImage(             string imagePath,             float posX,             float posY,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0         )` | `public` | L1875 |
+| `method` | `public bool AddImage(             Stream stream,             float posX,             float posY,             float scalex = 1f,             float scaley = 1,             float rotate = 0,             float shear = 0         )` | `public` | L1910 |
+| `method` | `internal bool AddImageToSize(             Stream stream,             float posX,             float posY,             float width,             float height         )` | `internal` | L1925 |
+| `method` | `private bool AddImageP(             Stream stream,             float posX,             float posY,             float scalex,             float scaley,             float rotate,             float shear,             float targetWidth = 0,             float targetHeight = 0         )` | `private` | L1943 |
+| `method` | `public PdfRectangle BoundsToRenderClip(             PdfRectangle bounds,             int width,             int height,             PdfRotation rotate         )` | `public` | L2004 |
+| `method` | `private string GetPdfText(PdfTextpage textpage, PageTextSpan textSpan)` | `private` | L2031 |
+| `method` | `private PdfRectangle GetBounds(PdfTextpage textpage, int index)` | `private` | L2039 |
+| `method` | `private bool AreClose(float p1, float p2)` | `private` | L2045 |
+| `property` | `public int Alpha` | `public` | L2055 |
+| `property` | `public int Width` | `public` | L2065 |
+| `property` | `public int Height` | `public` | L2079 |
+| `property` | `public float WidthF` | `public` | L2092 |
+| `property` | `public double HeightF` | `public` | L2105 |
+| `property` | `public FSRectF MediaBox` | `public` | L2118 |
+| `property` | `public FSRectF CropBox` | `public` | L2174 |
+| `property` | `public FSRectF BleedBox` | `public` | L2210 |
+| `property` | `public FSRectF TrimBox` | `public` | L2246 |
+| `property` | `public FSRectF ArtBox` | `public` | L2282 |
+| `property` | `public PdfRotation Rotation` | `public` | L2318 |
+| `property` | `public bool IsTransparency` | `public` | L2335 |
+| `method` | `public FSRectF GetPageBoundingBox()` | `public` | L2344 |
+| `method` | `public bool TransformWithClip(FSMatrix matrix, FSRectF clipRect)` | `public` | L2361 |
+| `method` | `public void InsertClipPath(PdfClippath clipPath)` | `public` | L2371 |
+| `method` | `public bool GenerateContent()` | `public` | L2381 |
+| `method` | `public void TransformAnnots(FSMatrix matrix)` | `public` | L2390 |
+| `method` | `public PdfPoint DeviceToPage(             int x,             int y,             int width,             int height,             PdfRotation rotate,             int deviceX,             int deviceY         )` | `public` | L2415 |
+| `method` | `public PdfPoint PageToDevice(             int x,             int y,             int width,             int height,             PdfRotation rotate,             double pageX,             double pageY         )` | `public` | L2450 |
+| `method` | `public void OnAfterLoadPage(PdfFormHandle formFill)` | `public` | L2486 |
+| `method` | `public string GetFocusedText(PdfFormHandle formFill)` | `public` | L2500 |
+| `method` | `public PdfTextpage LoadPageText()` | `public` | L2513 |
+| `method` | `public void RefreshTextPage()` | `public` | L2523 |
+| `method` | `public void RenderPage(             IntPtr dc,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L2540 |
+| `method` | `public void RenderPage(             PdfBitmap bitmap,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             PdfRenderFlags flags         )` | `public` | L2572 |
+| `method` | `public void RenderPageBitmapWithMatrix(             PdfBitmap bitmap,             FSMatrix matrix,             FSRectF clipping,             PdfRenderFlags flags         )` | `public` | L2602 |
+| `method` | `public byte[] PageGetDecodedThumbnailData()` | `public` | L2622 |
+| `method` | `public PdfBitmap PageGetThumbnailAsBitmap()` | `public` | L2631 |
+| `method` | `public byte[] PageGetRawThumbnailData()` | `public` | L2640 |
+| `method` | `public bool LinkEnumerate(out int start_pos, out PdfLink link_annot)` | `public` | L2651 |
+| `method` | `public bool InsertObject(PdfPageobject page_obj)` | `public` | L2667 |
+| `method` | `public bool InsertObjectAtIndex(PdfPageobject page_obj, int index)` | `public` | L2691 |
+| `method` | `public bool RemoveObject(PdfPageobject page_obj)` | `public` | L2710 |
+| `method` | `public bool ImageObjLoadJpegFile(             int count,             PdfPageobject image_object,             Stream input,             int id         )` | `public` | L2731 |
+| `method` | `public bool LoadJpegFileInline(int count, PdfPageobject image_object, Stream input, int id)` | `public` | L2756 |
+| `method` | `public bool ImageObjSetBitmap(int count, PdfPageobject image_object, PdfBitmap bitmap)` | `public` | L2774 |
+| `method` | `public int GetObjectsCount()` | `public` | L2788 |
+| `method` | `public PdfPageobject GetObject(int index)` | `public` | L2798 |
+| `method` | `public PdfStructtree StructTreeGetForPage()` | `public` | L2807 |
+| `method` | `public int RenderPageBitmapWithColorSchemeStart(             PdfBitmap bitmap,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             int flags,             FpdfColorScheme color_scheme,             IFSdkPause pause         )` | `public` | L2825 |
+| `method` | `public int RenderPageBitmapStart(             PdfBitmap bitmap,             int start_x,             int start_y,             int size_x,             int size_y,             PdfRotation rotate,             int flags,             IFSdkPause pause         )` | `public` | L2863 |
+| `method` | `public int RenderPageContinue(IFSdkPause pause)` | `public` | L2892 |
+| `method` | `public void RenderPageClose()` | `public` | L2900 |
+| `method` | `public int PageFlatten(PdfFlattenFlags nFlag)` | `public` | L2911 |
+| `method` | `public PdfLink GetLinkAtPoint(double x, double y)` | `public` | L2923 |
+| `method` | `public int GetLinkZOrderAtPoint(double x, double y)` | `public` | L2935 |
+| `method` | `public PdfAnnotation GetLinkAnnot(PdfLink link_annot)` | `public` | L2945 |
+| `method` | `public PdfAction GetPageAAction(PdfPageAction aa_type)` | `public` | L2955 |
+| `method` | `public PdfAnnotation PageCreateAnnot(PdfAnnotSubtypes subtype)` | `public` | L2965 |
+| `method` | `public int PageGetAnnotCount()` | `public` | L2974 |
+| `method` | `public PdfAnnotation PageGetAnnot(int index)` | `public` | L2984 |
+| `method` | `public int PageGetAnnotIndex(PdfAnnotation annot)` | `public` | L2994 |
+| `method` | `public bool PageRemoveAnnot(int index)` | `public` | L3004 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L3013 |
 
 ### `DotPdfium.Wrapper.PdfPagelink`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfPagelink.cs:L8`](src/DotPdfium.Core/Wrapper/PdfPagelink.cs#L8)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfPagelink.cs:L8`](src/DotPdfium.Core/Wrapper/PdfPagelink.cs#L8)
 
 ```csharp
 internal  class PdfPagelink
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfPagelink Load(FpdfPagelinkT handle)` | `internal` | L10 |
 | `constructor` | `PdfPagelink(FpdfPagelinkT handle)             : base(handle)` | `private` | L15 |
-| `property` | `public bool IsNull` | `public` | L18 |
-| `method` | `public int WebLinksCount()` | `public` | L25 |
-| `method` | `public string GetURL(int link_index)` | `public` | L35 |
-| `method` | `public int CountRects(int link_index)` | `public` | L45 |
-| `method` | `public FSRectF GetRect(int link_index, int rect_index)` | `public` | L60 |
-| `method` | `public bool GetTextRange(int link_index, out int start_char_index, out int char_count)` | `public` | L90 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L100 |
+| `property` | `public bool IsNull` | `public` | L21 |
+| `method` | `public int WebLinksCount()` | `public` | L28 |
+| `method` | `public string GetURL(int link_index)` | `public` | L38 |
+| `method` | `public int CountRects(int link_index)` | `public` | L48 |
+| `method` | `public FSRectF GetRect(int link_index, int rect_index)` | `public` | L63 |
+| `method` | `public bool GetTextRange(int link_index, out int start_char_index, out int char_count)` | `public` | L93 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L107 |
 
 ### `DotPdfium.Wrapper.PdfPageobject`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfPageobject.cs:L16`](src/DotPdfium.Core/Wrapper/PdfPageobject.cs#L16)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfPageobject.cs:L16`](src/DotPdfium.Core/Wrapper/PdfPageobject.cs#L16)
 
 ```csharp
 internal  class PdfPageobject
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  PdfPageObjectOwnership _ownership` | `private` | L18 |
 | `property` | `internal PdfPageObjectOwnership Ownership` | `internal` | L20 |
@@ -4946,265 +4948,265 @@ internal  class PdfPageobject
 | `method` | `internal static PdfPageobject Load(FpdfPageobjectT handle, PdfPageObjectOwnership ownership = PdfPageObjectOwnership.OwnedByManaged)` | `internal` | L43 |
 | `method` | `internal static PdfPageobject Load(FpdfPageobjectT handle, bool ownsHandle)` | `internal` | L50 |
 | `constructor` | `PdfPageobject(FpdfPageobjectT handle, PdfPageObjectOwnership ownership = PdfPageObjectOwnership.OwnedByManaged)             : base(handle)` | `private` | L55 |
-| `property` | `public bool IsNull` | `public` | L61 |
-| `field` | `public static PdfPageobject Null` | `public` | L63 |
-| `property` | `public PdfPageObjectType ObjectType` | `public` | L65 |
-| `property` | `public PdfRectangle Bounds` | `public` | L67 |
-| `property` | `public IPdfFont Font` | `public` | L77 |
-| `property` | `public double FontSize` | `public` | L79 |
-| `property` | `public PdfColor FillColor` | `public` | L81 |
-| `property` | `public PdfColor StrokeColor` | `public` | L87 |
-| `property` | `public float StrokeWidth` | `public` | L93 |
-| `property` | `public int TextRenderMode` | `public` | L99 |
-| `property` | `public IReadOnlyList<IPdfPageObject> SubObjects` | `public` | L105 |
-| `method` | `public void GetMatrix(out double a, out double b, out double c, out double d, out double e, out double f)` | `public` | L123 |
-| `method` | `public void SetMatrix(double a, double b, double c, double d, double e, double f)` | `public` | L134 |
-| `method` | `public string GetText(IPdfTextPage textPage = null)` | `public` | L139 |
-| `method` | `public bool SetText(string text)` | `public` | L146 |
-| `method` | `public void Transform(double a, double b, double c, double d, double e, double f)` | `public` | L148 |
-| `method` | `public override bool Equals(object obj)` | `public` | L151 |
-| `method` | `public override int GetHashCode()` | `public` | L158 |
-| `method` | `public static PdfPageobject CreateNewPath(float x, float y)` | `public` | L166 |
-| `method` | `public static PdfPageobject CreateNewRect(float x, float y, float w, float h)` | `public` | L179 |
-| `method` | `public bool TextSetCharcodes(byte[] charcodes)` | `public` | L189 |
-| `method` | `public bool TextSetText(string text)` | `public` | L199 |
-| `method` | `public PdfTextRenderMode TextObjGetTextRenderMode()` | `public` | L208 |
-| `method` | `public bool TextObjSetTextRenderMode(PdfTextRenderMode render_mode)` | `public` | L220 |
-| `method` | `public void PageObjTransform(double a, double b, double c, double d, double e, double f)` | `public` | L238 |
-| `method` | `public FSMatrix PageObjGetMatrix()` | `public` | L251 |
-| `method` | `public bool PageObjSetMatrix(FSMatrix matrix)` | `public` | L269 |
-| `method` | `public bool SetMatrix(float a, float b, float c, float d, float e, float f)` | `public` | L288 |
-| `method` | `public int PageObjCountMarks()` | `public` | L352 |
-| `method` | `public PdfPageobjectmark PageObjGetMark(int index)` | `public` | L362 |
-| `method` | `public PdfPageobjectmark PageObjAddMark(string name)` | `public` | L372 |
-| `method` | `public bool PageObjRemoveMark(PdfPageobjectmark mark)` | `public` | L382 |
-| `method` | `public PdfPageObjType PageObjGetObjType()` | `public` | L391 |
-| `method` | `public byte[] ImageObjGetImageDataDecoded()` | `public` | L400 |
-| `method` | `public byte[] ImageObjGetImageDataRaw()` | `public` | L409 |
-| `method` | `public PdfBitmap ImageObjGetBitmap()` | `public` | L419 |
-| `method` | `public string TextObjGetText(PdfTextpage text_page)` | `public` | L429 |
-| `method` | `public bool PageObjHasTransparency()` | `public` | L438 |
-| `method` | `public bool PageObjMarkRemoveParam(PdfPageobjectmark mark, string key)` | `public` | L449 |
-| `method` | `public bool ImageObjSetMatrix(double a, double b, double c, double d, double e, double f)` | `public` | L468 |
-| `method` | `public int ImageObjGetImageFilterCount()` | `public` | L477 |
-| `method` | `public string ImageObjGetImageFilter(int index)` | `public` | L487 |
-| `method` | `public bool ImageObjGetImageMetadata(PdfPage page, FpdfImageObjMetaData metadata)` | `public` | L498 |
-| `method` | `public FSSizeF ImageObjGetImagePixelSize()` | `public` | L509 |
-| `method` | `public FSRectF PageObjGetBounds()` | `public` | L528 |
-| `method` | `public bool PageObjGetRotatedBounds(FSQuadPointsF quad_points)` | `public` | L550 |
-| `method` | `public void PageObjSetBlendMode(string blend_mode)` | `public` | L560 |
-| `method` | `public bool PageObjSetStrokeColor(int R, int G, int B, int A)` | `public` | L573 |
-| `method` | `public PdfColor PageObjGetStrokeColor()` | `public` | L586 |
-| `method` | `public bool PageObjSetStrokeWidth(float width)` | `public` | L604 |
-| `method` | `public float PageObjGetStrokeWidth()` | `public` | L613 |
-| `method` | `public PdfLineJoin PageObjGetLineJoin()` | `public` | L625 |
-| `method` | `public int PageObjSetLineJoin(PdfLineJoin line_join)` | `public` | L636 |
-| `method` | `public PdfLineCap PageObjGetLineCap()` | `public` | L646 |
-| `method` | `public int PageObjSetLineCap(PdfLineCap line_cap)` | `public` | L657 |
-| `method` | `public bool PageObjSetFillColor(int R, int G, int B, int A)` | `public` | L670 |
-| `method` | `public PdfColor PageObjGetFillColor()` | `public` | L683 |
-| `method` | `public float PageObjGetDashPhase()` | `public` | L700 |
-| `method` | `public bool PageObjSetDashPhase(float phase)` | `public` | L712 |
-| `method` | `public int PageObjGetDashCount()` | `public` | L721 |
-| `method` | `public float[] PageObjGetDashArray()` | `public` | L732 |
-| `method` | `public bool PageObjSetDashArray(float[] dash_array, float phase)` | `public` | L764 |
-| `method` | `public int PathCountSegments()` | `public` | L779 |
-| `method` | `public PdfPathsegment PathGetPathSegment(int index)` | `public` | L789 |
-| `method` | `public bool PathMoveTo(float x, float y)` | `public` | L801 |
-| `method` | `public bool PathLineTo(float x, float y)` | `public` | L813 |
-| `method` | `public bool PathBezierTo(float x1, float y1, float x2, float y2, float x3, float y3)` | `public` | L828 |
-| `method` | `public bool PathClose()` | `public` | L838 |
-| `method` | `public bool PathSetDrawMode(PdfFillMode fillmode, int stroke)` | `public` | L849 |
-| `method` | `public bool PathGetDrawMode(out PdfFillMode fillmode, out int stroke)` | `public` | L861 |
-| `method` | `public float TextObjGetFontSize()` | `public` | L877 |
-| `method` | `public PdfFont TextObjGetFont()` | `public` | L890 |
-| `method` | `public int FormObjCountObjects()` | `public` | L900 |
-| `method` | `public PdfPageobject FormObjGetObject(int index)` | `public` | L910 |
-| `method` | `public void PageObjTransformClipPath(             double a,             double b,             double c,             double d,             double e,             double f         )` | `public` | L924 |
-| `method` | `public PdfClippath PageObjGetClipPath()` | `public` | L941 |
-| `property` | `public bool IsActive` | `public` | L949 |
-| `property` | `public int MarkedContentId` | `public` | L963 |
-| `method` | `public bool TransformF(FSMatrix matrix)` | `public` | L968 |
-| `method` | `public bool AddExistingMark(PdfPageobjectmark mark)` | `public` | L976 |
-| `method` | `public PdfBitmap GetRenderedFillPattern(PdfDocument document)` | `public` | L985 |
-| `method` | `public PdfBitmap GetRenderedStrokePattern(PdfDocument document)` | `public` | L994 |
-| `method` | `public bool RemoveObject(PdfPageobject pageObject)` | `public` | L1003 |
-| `method` | `public byte[] GetIccProfileDataDecoded(PdfPage page)` | `public` | L1017 |
-| `method` | `public bool SetFontSize(float size)` | `public` | L1026 |
-| `method` | `public bool SetPositions(float[] positions)` | `public` | L1034 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L1039 |
+| `property` | `public bool IsNull` | `public` | L64 |
+| `field` | `public static PdfPageobject Null` | `public` | L69 |
+| `property` | `public PdfPageObjectType ObjectType` | `public` | L74 |
+| `property` | `public PdfRectangle Bounds` | `public` | L79 |
+| `property` | `public IPdfFont Font` | `public` | L92 |
+| `property` | `public double FontSize` | `public` | L97 |
+| `property` | `public PdfColor FillColor` | `public` | L102 |
+| `property` | `public PdfColor StrokeColor` | `public` | L111 |
+| `property` | `public float StrokeWidth` | `public` | L120 |
+| `property` | `public int TextRenderMode` | `public` | L129 |
+| `property` | `public IReadOnlyList<IPdfPageObject> SubObjects` | `public` | L138 |
+| `method` | `public void GetMatrix(out double a, out double b, out double c, out double d, out double e, out double f)` | `public` | L165 |
+| `method` | `public void SetMatrix(double a, double b, double c, double d, double e, double f)` | `public` | L185 |
+| `method` | `public string GetText(IPdfTextPage textPage = null)` | `public` | L195 |
+| `method` | `public bool SetText(string text)` | `public` | L207 |
+| `method` | `public void Transform(double a, double b, double c, double d, double e, double f)` | `public` | L218 |
+| `method` | `public override bool Equals(object obj)` | `public` | L226 |
+| `method` | `public override int GetHashCode()` | `public` | L237 |
+| `method` | `public static PdfPageobject CreateNewPath(float x, float y)` | `public` | L245 |
+| `method` | `public static PdfPageobject CreateNewRect(float x, float y, float w, float h)` | `public` | L258 |
+| `method` | `public bool TextSetCharcodes(byte[] charcodes)` | `public` | L268 |
+| `method` | `public bool TextSetText(string text)` | `public` | L278 |
+| `method` | `public PdfTextRenderMode TextObjGetTextRenderMode()` | `public` | L287 |
+| `method` | `public bool TextObjSetTextRenderMode(PdfTextRenderMode render_mode)` | `public` | L299 |
+| `method` | `public void PageObjTransform(double a, double b, double c, double d, double e, double f)` | `public` | L317 |
+| `method` | `public FSMatrix PageObjGetMatrix()` | `public` | L330 |
+| `method` | `public bool PageObjSetMatrix(FSMatrix matrix)` | `public` | L348 |
+| `method` | `public bool SetMatrix(float a, float b, float c, float d, float e, float f)` | `public` | L367 |
+| `method` | `public int PageObjCountMarks()` | `public` | L431 |
+| `method` | `public PdfPageobjectmark PageObjGetMark(int index)` | `public` | L441 |
+| `method` | `public PdfPageobjectmark PageObjAddMark(string name)` | `public` | L451 |
+| `method` | `public bool PageObjRemoveMark(PdfPageobjectmark mark)` | `public` | L461 |
+| `method` | `public PdfPageObjType PageObjGetObjType()` | `public` | L470 |
+| `method` | `public byte[] ImageObjGetImageDataDecoded()` | `public` | L479 |
+| `method` | `public byte[] ImageObjGetImageDataRaw()` | `public` | L488 |
+| `method` | `public PdfBitmap ImageObjGetBitmap()` | `public` | L498 |
+| `method` | `public string TextObjGetText(PdfTextpage text_page)` | `public` | L508 |
+| `method` | `public bool PageObjHasTransparency()` | `public` | L517 |
+| `method` | `public bool PageObjMarkRemoveParam(PdfPageobjectmark mark, string key)` | `public` | L528 |
+| `method` | `public bool ImageObjSetMatrix(double a, double b, double c, double d, double e, double f)` | `public` | L547 |
+| `method` | `public int ImageObjGetImageFilterCount()` | `public` | L556 |
+| `method` | `public string ImageObjGetImageFilter(int index)` | `public` | L566 |
+| `method` | `public bool ImageObjGetImageMetadata(PdfPage page, FpdfImageObjMetaData metadata)` | `public` | L577 |
+| `method` | `public FSSizeF ImageObjGetImagePixelSize()` | `public` | L588 |
+| `method` | `public FSRectF PageObjGetBounds()` | `public` | L607 |
+| `method` | `public bool PageObjGetRotatedBounds(FSQuadPointsF quad_points)` | `public` | L629 |
+| `method` | `public void PageObjSetBlendMode(string blend_mode)` | `public` | L639 |
+| `method` | `public bool PageObjSetStrokeColor(int R, int G, int B, int A)` | `public` | L652 |
+| `method` | `public PdfColor PageObjGetStrokeColor()` | `public` | L665 |
+| `method` | `public bool PageObjSetStrokeWidth(float width)` | `public` | L683 |
+| `method` | `public float PageObjGetStrokeWidth()` | `public` | L692 |
+| `method` | `public PdfLineJoin PageObjGetLineJoin()` | `public` | L704 |
+| `method` | `public int PageObjSetLineJoin(PdfLineJoin line_join)` | `public` | L715 |
+| `method` | `public PdfLineCap PageObjGetLineCap()` | `public` | L725 |
+| `method` | `public int PageObjSetLineCap(PdfLineCap line_cap)` | `public` | L736 |
+| `method` | `public bool PageObjSetFillColor(int R, int G, int B, int A)` | `public` | L749 |
+| `method` | `public PdfColor PageObjGetFillColor()` | `public` | L762 |
+| `method` | `public float PageObjGetDashPhase()` | `public` | L779 |
+| `method` | `public bool PageObjSetDashPhase(float phase)` | `public` | L791 |
+| `method` | `public int PageObjGetDashCount()` | `public` | L800 |
+| `method` | `public float[] PageObjGetDashArray()` | `public` | L811 |
+| `method` | `public bool PageObjSetDashArray(float[] dash_array, float phase)` | `public` | L843 |
+| `method` | `public int PathCountSegments()` | `public` | L858 |
+| `method` | `public PdfPathsegment PathGetPathSegment(int index)` | `public` | L868 |
+| `method` | `public bool PathMoveTo(float x, float y)` | `public` | L880 |
+| `method` | `public bool PathLineTo(float x, float y)` | `public` | L892 |
+| `method` | `public bool PathBezierTo(float x1, float y1, float x2, float y2, float x3, float y3)` | `public` | L907 |
+| `method` | `public bool PathClose()` | `public` | L917 |
+| `method` | `public bool PathSetDrawMode(PdfFillMode fillmode, int stroke)` | `public` | L928 |
+| `method` | `public bool PathGetDrawMode(out PdfFillMode fillmode, out int stroke)` | `public` | L940 |
+| `method` | `public float TextObjGetFontSize()` | `public` | L956 |
+| `method` | `public PdfFont TextObjGetFont()` | `public` | L969 |
+| `method` | `public int FormObjCountObjects()` | `public` | L979 |
+| `method` | `public PdfPageobject FormObjGetObject(int index)` | `public` | L989 |
+| `method` | `public void PageObjTransformClipPath(             double a,             double b,             double c,             double d,             double e,             double f         )` | `public` | L1003 |
+| `method` | `public PdfClippath PageObjGetClipPath()` | `public` | L1020 |
+| `property` | `public bool IsActive` | `public` | L1028 |
+| `property` | `public int MarkedContentId` | `public` | L1042 |
+| `method` | `public bool TransformF(FSMatrix matrix)` | `public` | L1047 |
+| `method` | `public bool AddExistingMark(PdfPageobjectmark mark)` | `public` | L1055 |
+| `method` | `public PdfBitmap GetRenderedFillPattern(PdfDocument document)` | `public` | L1064 |
+| `method` | `public PdfBitmap GetRenderedStrokePattern(PdfDocument document)` | `public` | L1073 |
+| `method` | `public bool RemoveObject(PdfPageobject pageObject)` | `public` | L1082 |
+| `method` | `public byte[] GetIccProfileDataDecoded(PdfPage page)` | `public` | L1096 |
+| `method` | `public bool SetFontSize(float size)` | `public` | L1105 |
+| `method` | `public bool SetPositions(float[] positions)` | `public` | L1113 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L1122 |
 
 ### `DotPdfium.Wrapper.PdfPageobjectmark`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfPageobjectmark.cs:L7`](src/DotPdfium.Core/Wrapper/PdfPageobjectmark.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfPageobjectmark.cs:L7`](src/DotPdfium.Core/Wrapper/PdfPageobjectmark.cs#L7)
 
 ```csharp
 internal  class PdfPageobjectmark
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfPageobjectmark Load(FpdfPageobjectmarkT handle)` | `internal` | L9 |
 | `constructor` | `PdfPageobjectmark(FpdfPageobjectmarkT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public string GetName()` | `public` | L24 |
-| `method` | `public int ParamsCount()` | `public` | L33 |
-| `method` | `public string GetParamKey(int index)` | `public` | L45 |
-| `method` | `public int GetParamValueType(string key)` | `public` | L55 |
-| `method` | `public int GetParamIntValue(string key)` | `public` | L67 |
-| `method` | `public string GetParamStringValue(string key)` | `public` | L83 |
-| `method` | `public string GetParamBlobValue(string key)` | `public` | L95 |
-| `method` | `public bool GetParamFloatValue(string key, out float out_value)` | `public` | L103 |
-| `method` | `public bool SetFloatParam(FpdfDocumentT document, FpdfPageobjectT page_object, string key, float value)` | `public` | L111 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public string GetName()` | `public` | L27 |
+| `method` | `public int ParamsCount()` | `public` | L36 |
+| `method` | `public string GetParamKey(int index)` | `public` | L48 |
+| `method` | `public int GetParamValueType(string key)` | `public` | L58 |
+| `method` | `public int GetParamIntValue(string key)` | `public` | L70 |
+| `method` | `public string GetParamStringValue(string key)` | `public` | L86 |
+| `method` | `public string GetParamBlobValue(string key)` | `public` | L98 |
+| `method` | `public bool GetParamFloatValue(string key, out float out_value)` | `public` | L106 |
+| `method` | `public bool SetFloatParam(FpdfDocumentT document, FpdfPageobjectT page_object, string key, float value)` | `public` | L114 |
 
 ### `DotPdfium.Wrapper.PdfPagerange`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfPagerange.cs:L7`](src/DotPdfium.Core/Wrapper/PdfPagerange.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfPagerange.cs:L7`](src/DotPdfium.Core/Wrapper/PdfPagerange.cs#L7)
 
 ```csharp
 internal  class PdfPagerange
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfPagerange Load(FpdfPagerangeT handle)` | `internal` | L9 |
 | `constructor` | `PdfPagerange(FpdfPagerangeT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public long VIEWERREFGetPrintPageRangeCount()` | `public` | L23 |
-| `method` | `public int VIEWERREFGetPrintPageRangeElement(long index)` | `public` | L33 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public long VIEWERREFGetPrintPageRangeCount()` | `public` | L26 |
+| `method` | `public int VIEWERREFGetPrintPageRangeElement(long index)` | `public` | L36 |
 
 ### `DotPdfium.Wrapper.PdfPathsegment`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfPathsegment.cs:L8`](src/DotPdfium.Core/Wrapper/PdfPathsegment.cs#L8)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfPathsegment.cs:L8`](src/DotPdfium.Core/Wrapper/PdfPathsegment.cs#L8)
 
 ```csharp
 internal  class PdfPathsegment
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfPathsegment Load(FpdfPathsegmentT handle)` | `internal` | L10 |
 | `constructor` | `PdfPathsegment(FpdfPathsegmentT handle)             : base(handle)` | `private` | L15 |
-| `property` | `public bool IsNull` | `public` | L18 |
-| `method` | `public PdfPoint PathSegmentGetPoint()` | `public` | L24 |
-| `method` | `public bool PathSegmentGetType()` | `public` | L39 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L44 |
+| `property` | `public bool IsNull` | `public` | L21 |
+| `method` | `public PdfPoint PathSegmentGetPoint()` | `public` | L27 |
+| `method` | `public bool PathSegmentGetType()` | `public` | L42 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L51 |
 
 ### `DotPdfium.Wrapper.PdfSchhandle`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfSchhandle.cs:L7`](src/DotPdfium.Core/Wrapper/PdfSchhandle.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfSchhandle.cs:L7`](src/DotPdfium.Core/Wrapper/PdfSchhandle.cs#L7)
 
 ```csharp
 internal  class PdfSchhandle
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfSchhandle Load(FpdfSchhandleT handle)` | `internal` | L9 |
-| `property` | `public bool IsNull` | `public` | L14 |
-| `constructor` | `PdfSchhandle(FpdfSchhandleT handle)             : base(handle)` | `private` | L16 |
-| `method` | `public bool TextFindNext()` | `public` | L23 |
-| `method` | `public bool TextFindPrev()` | `public` | L32 |
-| `method` | `public int TextGetSchResultIndex()` | `public` | L41 |
-| `method` | `public int TextGetSchCount()` | `public` | L50 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L55 |
+| `property` | `public bool IsNull` | `public` | L17 |
+| `constructor` | `PdfSchhandle(FpdfSchhandleT handle)             : base(handle)` | `private` | L19 |
+| `method` | `public bool TextFindNext()` | `public` | L26 |
+| `method` | `public bool TextFindPrev()` | `public` | L35 |
+| `method` | `public int TextGetSchResultIndex()` | `public` | L44 |
+| `method` | `public int TextGetSchCount()` | `public` | L53 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L62 |
 
 ### `DotPdfium.Wrapper.PdfSignature`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfSignature.cs:L7`](src/DotPdfium.Core/Wrapper/PdfSignature.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfSignature.cs:L7`](src/DotPdfium.Core/Wrapper/PdfSignature.cs#L7)
 
 ```csharp
 internal  class PdfSignature
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `constructor` | `internal PdfSignature(FpdfSignatureT handle)             : base(handle)` | `internal` | L9 |
-| `property` | `public bool IsNull` | `public` | L12 |
-| `method` | `public string GetSubFilter()` | `public` | L19 |
-| `method` | `public byte[] GetContents()` | `public` | L29 |
-| `method` | `public int[] GetByteRange()` | `public` | L39 |
-| `method` | `public string GetReason()` | `public` | L49 |
-| `method` | `public string GetTime()` | `public` | L59 |
-| `method` | `public int GetDocMDPPermission()` | `public` | L68 |
+| `property` | `public bool IsNull` | `public` | L15 |
+| `method` | `public string GetSubFilter()` | `public` | L22 |
+| `method` | `public byte[] GetContents()` | `public` | L32 |
+| `method` | `public int[] GetByteRange()` | `public` | L42 |
+| `method` | `public string GetReason()` | `public` | L52 |
+| `method` | `public string GetTime()` | `public` | L62 |
+| `method` | `public int GetDocMDPPermission()` | `public` | L71 |
 
 ### `DotPdfium.Wrapper.PdfStructelement`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfStructelement.cs:L7`](src/DotPdfium.Core/Wrapper/PdfStructelement.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfStructelement.cs:L7`](src/DotPdfium.Core/Wrapper/PdfStructelement.cs#L7)
 
 ```csharp
 internal  class PdfStructelement
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfStructelement Load(FpdfStructelementT handle)` | `internal` | L9 |
 | `constructor` | `PdfStructelement(FpdfStructelementT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public string GetAltText()` | `public` | L24 |
-| `method` | `public string GetActualText()` | `public` | L34 |
-| `method` | `public string GetID()` | `public` | L44 |
-| `method` | `public string GetExpansion()` | `public` | L52 |
-| `method` | `public string GetLang()` | `public` | L62 |
-| `method` | `public string GetStringAttribute(string attr_name)` | `public` | L73 |
-| `method` | `public int GetMarkedContentID()` | `public` | L82 |
-| `method` | `public string GetStructType()` | `public` | L92 |
-| `method` | `public string GetObjType()` | `public` | L102 |
-| `method` | `public string GetTitle()` | `public` | L112 |
-| `method` | `public int ChildrenCount()` | `public` | L121 |
-| `method` | `public FpdfStructelementT GetChildAtIndex(int index)` | `public` | L132 |
-| `method` | `public int GetChildMarkedContentID(int index)` | `public` | L143 |
-| `method` | `public PdfStructelement GetParent()` | `public` | L153 |
-| `method` | `public int GetAttributeCount()` | `public` | L162 |
-| `method` | `public FpdfStructelementAttrT GetAttributeAtIndex(int index)` | `public` | L173 |
-| `method` | `public int GetMarkedContentIdCount()` | `public` | L182 |
-| `method` | `public int GetMarkedContentIdAtIndex(int index)` | `public` | L192 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public string GetAltText()` | `public` | L27 |
+| `method` | `public string GetActualText()` | `public` | L37 |
+| `method` | `public string GetID()` | `public` | L47 |
+| `method` | `public string GetExpansion()` | `public` | L55 |
+| `method` | `public string GetLang()` | `public` | L65 |
+| `method` | `public string GetStringAttribute(string attr_name)` | `public` | L76 |
+| `method` | `public int GetMarkedContentID()` | `public` | L85 |
+| `method` | `public string GetStructType()` | `public` | L95 |
+| `method` | `public string GetObjType()` | `public` | L105 |
+| `method` | `public string GetTitle()` | `public` | L115 |
+| `method` | `public int ChildrenCount()` | `public` | L124 |
+| `method` | `public FpdfStructelementT GetChildAtIndex(int index)` | `public` | L135 |
+| `method` | `public int GetChildMarkedContentID(int index)` | `public` | L146 |
+| `method` | `public PdfStructelement GetParent()` | `public` | L156 |
+| `method` | `public int GetAttributeCount()` | `public` | L165 |
+| `method` | `public FpdfStructelementAttrT GetAttributeAtIndex(int index)` | `public` | L176 |
+| `method` | `public int GetMarkedContentIdCount()` | `public` | L185 |
+| `method` | `public int GetMarkedContentIdAtIndex(int index)` | `public` | L195 |
 
 ### `DotPdfium.Wrapper.PdfStructelementAttr`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfStructelementAttr.cs:L8`](src/DotPdfium.Core/Wrapper/PdfStructelementAttr.cs#L8)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfStructelementAttr.cs:L8`](src/DotPdfium.Core/Wrapper/PdfStructelementAttr.cs#L8)
 
 ```csharp
 internal  class PdfStructelementAttr
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `constructor` | `PdfStructelementAttr(FpdfStructelementAttrT handle)             : base(handle)` | `private` | L10 |
-| `property` | `public bool IsNull` | `public` | L13 |
-| `method` | `public int GetAttrCount()` | `public` | L19 |
-| `method` | `public string GetAttrName(int index)` | `public` | L29 |
-| `method` | `public FpdfStructelementAttrValueT GetValue(string name)` | `public` | L37 |
-| `method` | `public int CountChildren(FpdfStructelementAttrValueT value)` | `public` | L45 |
-| `method` | `public FpdfStructelementAttrValueT GetChildAtIndex(FpdfStructelementAttrValueT value, int index)` | `public` | L53 |
-| `method` | `public int GetType(FpdfStructelementAttrValueT value)` | `public` | L61 |
-| `method` | `public bool GetBooleanValue(FpdfStructelementAttrValueT value, out int out_value)` | `public` | L69 |
-| `method` | `public bool GetNumberValue(FpdfStructelementAttrValueT value, out float out_value)` | `public` | L77 |
-| `method` | `public string GetStringValue(FpdfStructelementAttrValueT value)` | `public` | L85 |
-| `method` | `public string GetBlobValue(FpdfStructelementAttrValueT value)` | `public` | L93 |
-| `method` | `public int GetAttrType(string name)` | `public` | L103 |
-| `method` | `public int GetAttrBooleanValue(string name)` | `public` | L114 |
-| `method` | `public float GetAttrNumberValue(string name)` | `public` | L130 |
-| `method` | `public string GetAttrStringValue(string name)` | `public` | L145 |
-| `method` | `public string GetAttrBlobValue(string name)` | `public` | L155 |
+| `property` | `public bool IsNull` | `public` | L16 |
+| `method` | `public int GetAttrCount()` | `public` | L22 |
+| `method` | `public string GetAttrName(int index)` | `public` | L32 |
+| `method` | `public FpdfStructelementAttrValueT GetValue(string name)` | `public` | L40 |
+| `method` | `public int CountChildren(FpdfStructelementAttrValueT value)` | `public` | L48 |
+| `method` | `public FpdfStructelementAttrValueT GetChildAtIndex(FpdfStructelementAttrValueT value, int index)` | `public` | L56 |
+| `method` | `public int GetType(FpdfStructelementAttrValueT value)` | `public` | L64 |
+| `method` | `public bool GetBooleanValue(FpdfStructelementAttrValueT value, out int out_value)` | `public` | L72 |
+| `method` | `public bool GetNumberValue(FpdfStructelementAttrValueT value, out float out_value)` | `public` | L80 |
+| `method` | `public string GetStringValue(FpdfStructelementAttrValueT value)` | `public` | L88 |
+| `method` | `public string GetBlobValue(FpdfStructelementAttrValueT value)` | `public` | L96 |
+| `method` | `public int GetAttrType(string name)` | `public` | L106 |
+| `method` | `public int GetAttrBooleanValue(string name)` | `public` | L117 |
+| `method` | `public float GetAttrNumberValue(string name)` | `public` | L133 |
+| `method` | `public string GetAttrStringValue(string name)` | `public` | L148 |
+| `method` | `public string GetAttrBlobValue(string name)` | `public` | L158 |
 
 ### `DotPdfium.Wrapper.PdfStructtree`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfStructtree.cs:L7`](src/DotPdfium.Core/Wrapper/PdfStructtree.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfStructtree.cs:L7`](src/DotPdfium.Core/Wrapper/PdfStructtree.cs#L7)
 
 ```csharp
 internal  class PdfStructtree
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfStructtree Load(FpdfStructtreeT handle)` | `internal` | L9 |
 | `constructor` | `PdfStructtree(FpdfStructtreeT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public int ChildrenCount()` | `public` | L23 |
-| `method` | `public PdfStructelement GetChildAtIndex(int index)` | `public` | L33 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L40 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public int ChildrenCount()` | `public` | L26 |
+| `method` | `public PdfStructelement GetChildAtIndex(int index)` | `public` | L36 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L47 |
 
 ### `DotPdfium.Wrapper.PdfSysfontinfo`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfSysfontinfo.cs:L10`](src/DotPdfium.Core/Wrapper/PdfSysfontinfo.cs#L10)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfSysfontinfo.cs:L10`](src/DotPdfium.Core/Wrapper/PdfSysfontinfo.cs#L10)
 
 ```csharp
 internal  class PdfSysfontinfo
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private static readonly object FontEnvironmentSync` | `private` | L12 |
 | `field` | `private static Fonts.PdfSystemFontInfo _configuredFontInfo` | `private` | L13 |
@@ -5220,122 +5222,122 @@ internal  class PdfSysfontinfo
 | `method` | `public static void ClearFontEnvironment()` | `public` | L153 |
 
 ### `DotPdfium.Wrapper.PdfTextpage`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfTextpage.cs:L12`](src/DotPdfium.Core/Wrapper/PdfTextpage.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfTextpage.cs:L12`](src/DotPdfium.Core/Wrapper/PdfTextpage.cs#L12)
 
 ```csharp
 internal  class PdfTextpage
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfTextpage Load(FpdfTextpageT handle)` | `internal` | L14 |
-| `property` | `public bool IsNull` | `public` | L19 |
-| `constructor` | `PdfTextpage(FpdfTextpageT handle)             : base(handle)` | `private` | L21 |
-| `property` | `public int CharCount` | `public` | L24 |
-| `method` | `public string GetText()` | `public` | L26 |
-| `method` | `PdfRectangle IPdfTextPage.GetCharBox(int index)` | `private` | L28 |
-| `method` | `PdfPoint IPdfTextPage.GetCharOrigin(int index)` | `private` | L34 |
-| `method` | `public string GetBoundedText(PdfRectangle rect)` | `public` | L41 |
-| `method` | `IPdfPageObject IPdfTextPage.GetTextObject(int index)` | `private` | L44 |
-| `method` | `public PdfPageobject GetTextObject(int index)` | `public` | L53 |
-| `method` | `public PdfPagelink LinkLoadWebLinks()` | `public` | L66 |
-| `method` | `public PdfSchhandle FindStart(string findwhat, PdfSearchFlags flags, int start_index)` | `public` | L78 |
-| `method` | `public string GetText(int start_index, int matchLength)` | `public` | L95 |
-| `method` | `public FSRectF GetCharBox(int index)` | `public` | L112 |
-| `method` | `public bool GetLooseCharBox(int index, FSRectF rect)` | `public` | L141 |
-| `method` | `public bool GetMatrix(int index, FSMatrix matrix)` | `public` | L152 |
-| `method` | `public bool GetCharOrigin(int index, out double x, out double y)` | `public` | L165 |
-| `method` | `public string GetBoundedText(double left, double top, double right, double bottom)` | `public` | L181 |
-| `method` | `public double GetFontSize(int index)` | `public` | L191 |
-| `method` | `public int GetCharIndexAtPos(double x, double y, double xTolerance, double yTolerance)` | `public` | L204 |
-| `method` | `public string GetUnicode(int index)` | `public` | L214 |
-| `method` | `public int IsGenerated(int index)` | `public` | L224 |
-| `method` | `public int IsHyphen(int index)` | `public` | L234 |
-| `method` | `public int HasUnicodeMapError(int index)` | `public` | L244 |
-| `method` | `public int CountChars()` | `public` | L255 |
-| `method` | `public int CountRects(int start_index, int count)` | `public` | L267 |
-| `method` | `public FSRectF GetRect(int rect_index)` | `public` | L282 |
-| `method` | `public string GetFontInfo(int index, out PdfFxfontFlags flags)` | `public` | L310 |
-| `method` | `public int GetFontWeight(int index)` | `public` | L320 |
-| `method` | `public PdfTextRenderMode GetTextRenderMode(int index)` | `public` | L330 |
-| `method` | `public PdfColor GetFillColor(int index)` | `public` | L346 |
-| `method` | `public PdfColor GetStrokeColor(int index)` | `public` | L362 |
-| `method` | `public float GetCharAngle(int index)` | `public` | L380 |
-| `method` | `public int GetCharIndexFromTextIndex(int nTextIndex)` | `public` | L390 |
-| `method` | `public int GetTextIndexFromCharIndex(int nCharIndex)` | `public` | L400 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L406 |
+| `property` | `public bool IsNull` | `public` | L22 |
+| `constructor` | `PdfTextpage(FpdfTextpageT handle)             : base(handle)` | `private` | L24 |
+| `property` | `public int CharCount` | `public` | L30 |
+| `method` | `public string GetText()` | `public` | L36 |
+| `method` | `PdfRectangle IPdfTextPage.GetCharBox(int index)` | `private` | L38 |
+| `method` | `PdfPoint IPdfTextPage.GetCharOrigin(int index)` | `private` | L44 |
+| `method` | `public string GetBoundedText(PdfRectangle rect)` | `public` | L56 |
+| `method` | `IPdfPageObject IPdfTextPage.GetTextObject(int index)` | `private` | L59 |
+| `method` | `public PdfPageobject GetTextObject(int index)` | `public` | L68 |
+| `method` | `public PdfPagelink LinkLoadWebLinks()` | `public` | L81 |
+| `method` | `public PdfSchhandle FindStart(string findwhat, PdfSearchFlags flags, int start_index)` | `public` | L93 |
+| `method` | `public string GetText(int start_index, int matchLength)` | `public` | L110 |
+| `method` | `public FSRectF GetCharBox(int index)` | `public` | L127 |
+| `method` | `public bool GetLooseCharBox(int index, FSRectF rect)` | `public` | L156 |
+| `method` | `public bool GetMatrix(int index, FSMatrix matrix)` | `public` | L167 |
+| `method` | `public bool GetCharOrigin(int index, out double x, out double y)` | `public` | L180 |
+| `method` | `public string GetBoundedText(double left, double top, double right, double bottom)` | `public` | L196 |
+| `method` | `public double GetFontSize(int index)` | `public` | L206 |
+| `method` | `public int GetCharIndexAtPos(double x, double y, double xTolerance, double yTolerance)` | `public` | L219 |
+| `method` | `public string GetUnicode(int index)` | `public` | L229 |
+| `method` | `public int IsGenerated(int index)` | `public` | L239 |
+| `method` | `public int IsHyphen(int index)` | `public` | L249 |
+| `method` | `public int HasUnicodeMapError(int index)` | `public` | L259 |
+| `method` | `public int CountChars()` | `public` | L270 |
+| `method` | `public int CountRects(int start_index, int count)` | `public` | L282 |
+| `method` | `public FSRectF GetRect(int rect_index)` | `public` | L297 |
+| `method` | `public string GetFontInfo(int index, out PdfFxfontFlags flags)` | `public` | L325 |
+| `method` | `public int GetFontWeight(int index)` | `public` | L335 |
+| `method` | `public PdfTextRenderMode GetTextRenderMode(int index)` | `public` | L345 |
+| `method` | `public PdfColor GetFillColor(int index)` | `public` | L361 |
+| `method` | `public PdfColor GetStrokeColor(int index)` | `public` | L377 |
+| `method` | `public float GetCharAngle(int index)` | `public` | L395 |
+| `method` | `public int GetCharIndexFromTextIndex(int nTextIndex)` | `public` | L405 |
+| `method` | `public int GetTextIndexFromCharIndex(int nCharIndex)` | `public` | L415 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L425 |
 
 ### `DotPdfium.Wrapper.PdfXobject`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/PdfXobject.cs:L7`](src/DotPdfium.Core/Wrapper/PdfXobject.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/PdfXobject.cs:L7`](src/DotPdfium.Core/Wrapper/PdfXobject.cs#L7)
 
 ```csharp
 internal  class PdfXobject
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `method` | `internal static PdfXobject Load(FpdfXobjectT handle)` | `internal` | L9 |
 | `constructor` | `PdfXobject(FpdfXobjectT handle)             : base(handle)` | `private` | L14 |
-| `property` | `public bool IsNull` | `public` | L17 |
-| `method` | `public PdfPageobject NewFormObjectFromXObject()` | `public` | L23 |
-| `method` | `protected override void Dispose(bool disposing)` | `protected` | L28 |
+| `property` | `public bool IsNull` | `public` | L20 |
+| `method` | `public PdfPageobject NewFormObjectFromXObject()` | `public` | L26 |
+| `method` | `protected override void Dispose(bool disposing)` | `protected` | L35 |
 
 ### `DotPdfium.Wrapper.TextMatch`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/TextMatch.cs:L6`](src/DotPdfium.Core/Wrapper/TextMatch.cs#L6)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/TextMatch.cs:L6`](src/DotPdfium.Core/Wrapper/TextMatch.cs#L6)
 
 ```csharp
 internal  class TextMatch
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public string Text` | `public` | L8 |
-| `property` | `public PageTextSpan TextSpan` | `public` | L9 |
-| `property` | `public int Page` | `public` | L10 |
-| `property` | `public int PageIndex` | `public` | L12 |
-| `property` | `public PdfTextSpan TextSpanModel` | `public` | L13 |
-| `property` | `PdfTextSpan IPdfSearchResult.TextSpan` | `private` | L14 |
-| `property` | `public PdfRectangle Bounds` | `public` | L15 |
-| `constructor` | `public TextMatch(string text, PageTextSpan textSpan, int page)` | `public` | L17 |
+| `property` | `public string Text` | `public` | L11 |
+| `property` | `public PageTextSpan TextSpan` | `public` | L15 |
+| `property` | `public int Page` | `public` | L19 |
+| `property` | `public int PageIndex` | `public` | L24 |
+| `property` | `public PdfTextSpan TextSpanModel` | `public` | L28 |
+| `property` | `PdfTextSpan IPdfSearchResult.TextSpan` | `private` | L29 |
+| `property` | `public PdfRectangle Bounds` | `public` | L33 |
+| `constructor` | `public TextMatch(string text, PageTextSpan textSpan, int page)` | `public` | L41 |
 
 ### `DotPdfium.Wrapper.TextMatches`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Core/Wrapper/TextMatches.cs:L7`](src/DotPdfium.Core/Wrapper/TextMatches.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Core/Wrapper/TextMatches.cs:L7`](src/DotPdfium.Core/Wrapper/TextMatches.cs#L7)
 
 ```csharp
 internal  class TextMatches
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public int StartPage` | `public` | L9 |
-| `property` | `public int EndPage` | `public` | L11 |
-| `property` | `public IList<TextMatch> Items` | `public` | L13 |
-| `constructor` | `public TextMatches(int startPage, int endPage, IList<TextMatch> matches)` | `public` | L15 |
+| `property` | `public int StartPage` | `public` | L12 |
+| `property` | `public int EndPage` | `public` | L17 |
+| `property` | `public IList<TextMatch> Items` | `public` | L22 |
+| `constructor` | `public TextMatches(int startPage, int endPage, IList<TextMatch> matches)` | `public` | L30 |
 
-## 程序集：DotPdfium.Windows
+## Assembly: DotPdfium.Windows
 
 ### `DotPdfium.Orientation`
-- **可见性**：`private` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Windows/PdfPrintDocument.cs:L249`](src/DotPdfium.Windows/PdfPrintDocument.cs#L249)
+- **Visibility**: `private` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Windows/PdfPrintDocument.cs:L249`](src/DotPdfium.Windows/PdfPrintDocument.cs#L249)
 
 ```csharp
 private  enum Orientation
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `enum-member` | `Portrait = 0` | `private` | L251 |
 | `enum-member` | `Landscape = 1` | `private` | L252 |
-| `enum-member` | `Horizontal = 0` | `public` | L12 |
-| `enum-member` | `Vertical = 1` | `public` | L13 |
+| `enum-member` | `Horizontal = 0` | `public` | L18 |
+| `enum-member` | `Vertical = 1` | `public` | L23 |
 
 ### `DotPdfium.PdfPrintDocument`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Windows/PdfPrintDocument.cs:L14`](src/DotPdfium.Windows/PdfPrintDocument.cs#L14)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Windows/PdfPrintDocument.cs:L14`](src/DotPdfium.Windows/PdfPrintDocument.cs#L14)
 
 ```csharp
 internal  class PdfPrintDocument
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly IPdfDocument _document` | `private` | L16 |
 | `field` | `private readonly PdfPrintSettings _settings` | `private` | L17 |
@@ -5358,171 +5360,171 @@ internal  class PdfPrintDocument
 | `nested-type` | `private  enum Orientation` | `private` | L249 |
 
 ### `DotPdfium.Native.WinSpool.DOC_INFO_1`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L29`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L29)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L47`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L47)
 
 ```csharp
 internal  struct DOC_INFO_1
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  string pDocName` | `public` | L32 |
-| `field` | `public  string pOutputFile` | `public` | L34 |
-| `field` | `public  string pDataType` | `public` | L36 |
+| `field` | `public  string pDocName` | `public` | L53 |
+| `field` | `public  string pOutputFile` | `public` | L58 |
+| `field` | `public  string pDataType` | `public` | L63 |
 
 ### `DotPdfium.Native.WinSpool.DRIVER_INFO_3`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L39`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L39)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L66`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L66)
 
 ```csharp
 internal  struct DRIVER_INFO_3
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  uint cVersion` | `public` | L42 |
-| `field` | `public  string pName` | `public` | L43 |
-| `field` | `public  string pEnvironment` | `public` | L44 |
-| `field` | `public  string pDriverPath` | `public` | L45 |
-| `field` | `public  string pDataFile` | `public` | L46 |
-| `field` | `public  string pConfigFile` | `public` | L47 |
-| `field` | `public  string pHelpFile` | `public` | L48 |
-| `field` | `public  IntPtr pDependentFiles` | `public` | L49 |
-| `field` | `public  string pMonitorName` | `public` | L50 |
-| `field` | `public  string pDefaultDataType` | `public` | L51 |
+| `field` | `public  uint cVersion` | `public` | L72 |
+| `field` | `public  string pName` | `public` | L76 |
+| `field` | `public  string pEnvironment` | `public` | L80 |
+| `field` | `public  string pDriverPath` | `public` | L84 |
+| `field` | `public  string pDataFile` | `public` | L88 |
+| `field` | `public  string pConfigFile` | `public` | L92 |
+| `field` | `public  string pHelpFile` | `public` | L96 |
+| `field` | `public  IntPtr pDependentFiles` | `public` | L100 |
+| `field` | `public  string pMonitorName` | `public` | L104 |
+| `field` | `public  string pDefaultDataType` | `public` | L108 |
 
 ### `DotPdfium.Native.WinSpool.IPrinterApi`
-- **可见性**：`internal` | **Kind**：`interface` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L65`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L65)
+- **Visibility**: `internal` | **Kind**: `interface` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L143`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L143)
 
 ```csharp
 internal  interface IPrinterApi
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `int OpenPrinter(string pPrinterName, out IntPtr phPrinter, ref PRINTER_DEFAULTS pDefault)` | `private` | L67 |
-| `method` | `int ClosePrinter(IntPtr hPrinter)` | `private` | L68 |
-| `method` | `uint StartDocPrinter(IntPtr hPrinter, uint level, ref DOC_INFO_1 di1)` | `private` | L69 |
-| `method` | `int EndDocPrinter(IntPtr hPrinter)` | `private` | L70 |
-| `method` | `int StartPagePrinter(IntPtr hPrinter)` | `private` | L71 |
-| `method` | `int EndPagePrinter(IntPtr hPrinter)` | `private` | L72 |
-| `method` | `int WritePrinter(IntPtr hPrinter, byte[] pBuf, int cbBuf, ref int pcWritten)` | `private` | L73 |
-| `method` | `int GetPrinterDriver(IntPtr hPrinter, string pEnvironment, int level, IntPtr pDriverInfo, int cbBuf, ref int pcbNeeded)` | `private` | L74 |
-| `method` | `int SetJob(IntPtr hPrinter, uint JobId, uint level, IntPtr pJob, uint commandRenamed)` | `private` | L75 |
-| `method` | `int GetLastWin32Error()` | `private` | L76 |
+| `method` | `int OpenPrinter(string pPrinterName, out IntPtr phPrinter, ref PRINTER_DEFAULTS pDefault)` | `private` | L152 |
+| `method` | `int ClosePrinter(IntPtr hPrinter)` | `private` | L158 |
+| `method` | `uint StartDocPrinter(IntPtr hPrinter, uint level, ref DOC_INFO_1 di1)` | `private` | L166 |
+| `method` | `int EndDocPrinter(IntPtr hPrinter)` | `private` | L172 |
+| `method` | `int StartPagePrinter(IntPtr hPrinter)` | `private` | L178 |
+| `method` | `int EndPagePrinter(IntPtr hPrinter)` | `private` | L184 |
+| `method` | `int WritePrinter(IntPtr hPrinter, byte[] pBuf, int cbBuf, ref int pcWritten)` | `private` | L193 |
+| `method` | `int GetPrinterDriver(IntPtr hPrinter, string pEnvironment, int level, IntPtr pDriverInfo, int cbBuf, ref int pcbNeeded)` | `private` | L204 |
+| `method` | `int SetJob(IntPtr hPrinter, uint JobId, uint level, IntPtr pJob, uint commandRenamed)` | `private` | L214 |
+| `method` | `int GetLastWin32Error()` | `private` | L219 |
 
 ### `DotPdfium.Native.WinSpool.JobControl`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L54`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L54)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L111`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L111)
 
 ```csharp
 internal  enum JobControl
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `Pause = 0x01` | `internal` | L56 |
-| `enum-member` | `Resume = 0x02` | `internal` | L57 |
-| `enum-member` | `Cancel = 0x03` | `internal` | L58 |
-| `enum-member` | `Restart = 0x04` | `internal` | L59 |
-| `enum-member` | `Delete = 0x05` | `internal` | L60 |
-| `enum-member` | `Retain = 0x08` | `internal` | L61 |
-| `enum-member` | `Release = 0x09` | `internal` | L62 |
+| `enum-member` | `Pause = 0x01` | `internal` | L116 |
+| `enum-member` | `Resume = 0x02` | `internal` | L120 |
+| `enum-member` | `Cancel = 0x03` | `internal` | L124 |
+| `enum-member` | `Restart = 0x04` | `internal` | L128 |
+| `enum-member` | `Delete = 0x05` | `internal` | L132 |
+| `enum-member` | `Retain = 0x08` | `internal` | L136 |
+| `enum-member` | `Release = 0x09` | `internal` | L140 |
 
 ### `DotPdfium.Native.WinSpool.NativeMethods`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L110`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L110)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L321`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L321)
 
 ```csharp
 internal partial class NativeMethods
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `[DllImport("winspool.drv", SetLastError = true)]         public static extern int ClosePrinter(IntPtr hPrinter)` | `public` | L118 |
-| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int GetPrinterDriver(             IntPtr hPrinter,             string pEnvironment,             int level,             IntPtr pDriverInfo,             int cbBuf,             ref int pcbNeeded         )` | `public` | L137 |
-| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern uint StartDocPrinterW(             IntPtr hPrinter,             uint level,             [MarshalAs(UnmanagedType.Struct)] ref DOC_INFO_1 di1         )` | `public` | L147 |
-| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int EndDocPrinter(IntPtr hPrinter)` | `public` | L160 |
-| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int StartPagePrinter(IntPtr hPrinter)` | `public` | L169 |
-| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int EndPagePrinter(IntPtr hPrinter)` | `public` | L178 |
-| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int WritePrinter(             IntPtr hPrinter,             [In, Out] byte[] pBuf,             int cbBuf,             ref int pcWritten         )` | `public` | L190 |
-| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int OpenPrinterW(             string pPrinterName,             out IntPtr phPrinter,             ref PRINTER_DEFAULTS pDefault         )` | `public` | L205 |
-| `method` | `[DllImport("winspool.drv", EntryPoint = "SetJobA", SetLastError = true)]         public static extern int SetJob(             IntPtr hPrinter,             uint JobId,             uint level,             IntPtr pJob,             uint commandRenamed         )` | `public` | L226 |
+| `method` | `[DllImport("winspool.drv", SetLastError = true)]         public static extern int ClosePrinter(IntPtr hPrinter)` | `public` | L329 |
+| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int GetPrinterDriver(             IntPtr hPrinter,             string pEnvironment,             int level,             IntPtr pDriverInfo,             int cbBuf,             ref int pcbNeeded         )` | `public` | L348 |
+| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern uint StartDocPrinterW(             IntPtr hPrinter,             uint level,             [MarshalAs(UnmanagedType.Struct)] ref DOC_INFO_1 di1         )` | `public` | L365 |
+| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int EndDocPrinter(IntPtr hPrinter)` | `public` | L378 |
+| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int StartPagePrinter(IntPtr hPrinter)` | `public` | L387 |
+| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int EndPagePrinter(IntPtr hPrinter)` | `public` | L396 |
+| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int WritePrinter(             IntPtr hPrinter,             [In, Out] byte[] pBuf,             int cbBuf,             ref int pcWritten         )` | `public` | L408 |
+| `method` | `[DllImport("winspool.drv", CharSet = CharSet.Unicode, SetLastError = true)]         public static extern int OpenPrinterW(             string pPrinterName,             out IntPtr phPrinter,             ref PRINTER_DEFAULTS pDefault         )` | `public` | L423 |
+| `method` | `[DllImport("winspool.drv", EntryPoint = "SetJobA", SetLastError = true)]         public static extern int SetJob(             IntPtr hPrinter,             uint JobId,             uint level,             IntPtr pJob,             uint commandRenamed         )` | `public` | L444 |
 
 ### `DotPdfium.Native.WinSpool.PRINTER_ACCESS_MASK`
-- **可见性**：`internal` | **Kind**：`enum` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L10`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L10)
+- **Visibility**: `internal` | **Kind**: `enum` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L10`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L10)
 
 ```csharp
 internal  enum PRINTER_ACCESS_MASK
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `enum-member` | `PRINTER_ACCESS_ADMINISTER = 0x00000004` | `internal` | L13 |
-| `enum-member` | `PRINTER_ACCESS_USE = 0x00000008` | `internal` | L14 |
-| `enum-member` | `PRINTER_ACCESS_MANAGE_LIMITED = 0x00000040` | `internal` | L15 |
-| `enum-member` | `PRINTER_ALL_ACCESS = 0x000F000C` | `internal` | L16 |
+| `enum-member` | `PRINTER_ACCESS_ADMINISTER = 0x00000004` | `internal` | L16 |
+| `enum-member` | `PRINTER_ACCESS_USE = 0x00000008` | `internal` | L20 |
+| `enum-member` | `PRINTER_ACCESS_MANAGE_LIMITED = 0x00000040` | `internal` | L24 |
+| `enum-member` | `PRINTER_ALL_ACCESS = 0x000F000C` | `internal` | L28 |
 
 ### `DotPdfium.Native.WinSpool.PRINTER_DEFAULTS`
-- **可见性**：`internal` | **Kind**：`struct` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L19`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L19)
+- **Visibility**: `internal` | **Kind**: `struct` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L31`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L31)
 
 ```csharp
 internal  struct PRINTER_DEFAULTS
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public  string pDatatype` | `public` | L22 |
-| `field` | `private  IntPtr pDevMode` | `private` | L24 |
-| `field` | `public  PRINTER_ACCESS_MASK DesiredPrinterAccess` | `public` | L26 |
+| `field` | `public  string pDatatype` | `public` | L37 |
+| `field` | `private  IntPtr pDevMode` | `private` | L39 |
+| `field` | `public  PRINTER_ACCESS_MASK DesiredPrinterAccess` | `public` | L44 |
 
 ### `DotPdfium.Native.WinSpool.SafePrinter`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/SafePrinter.cs:L11`](src/DotPdfium.Windows/Native/WinSpool/SafePrinter.cs#L11)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/SafePrinter.cs:L11`](src/DotPdfium.Windows/Native/WinSpool/SafePrinter.cs#L11)
 
 ```csharp
 internal  class SafePrinter
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `property` | `internal static IPrinterApi Api` | `internal` | L13 |
 | `constructor` | `internal SafePrinter(IntPtr hPrinter)             : base(true)` | `internal` | L15 |
-| `method` | `protected override bool ReleaseHandle()` | `protected` | L21 |
-| `method` | `public uint StartDocPrinter(DOC_INFO_1 di1)` | `public` | L34 |
-| `method` | `public void EndDocPrinter()` | `public` | L52 |
-| `method` | `public void StartPagePrinter()` | `public` | L60 |
-| `method` | `public void EndPagePrinter()` | `public` | L68 |
-| `method` | `public void WritePrinter(byte[] buffer, int size)` | `public` | L76 |
-| `method` | `public IEnumerable<string> GetPrinterDriverDependentFiles()` | `public` | L85 |
-| `method` | `internal static IEnumerable<string> ReadMultiSz(IntPtr ptr)` | `internal` | L119 |
-| `method` | `public static SafePrinter OpenPrinter(string printerName, ref PRINTER_DEFAULTS defaults)` | `public` | L152 |
+| `method` | `protected override bool ReleaseHandle()` | `protected` | L25 |
+| `method` | `public uint StartDocPrinter(DOC_INFO_1 di1)` | `public` | L43 |
+| `method` | `public void EndDocPrinter()` | `public` | L64 |
+| `method` | `public void StartPagePrinter()` | `public` | L75 |
+| `method` | `public void EndPagePrinter()` | `public` | L86 |
+| `method` | `public void WritePrinter(byte[] buffer, int size)` | `public` | L99 |
+| `method` | `public IEnumerable<string> GetPrinterDriverDependentFiles()` | `public` | L112 |
+| `method` | `internal static IEnumerable<string> ReadMultiSz(IntPtr ptr)` | `internal` | L146 |
+| `method` | `public static SafePrinter OpenPrinter(string printerName, ref PRINTER_DEFAULTS defaults)` | `public` | L185 |
 
 ### `DotPdfium.Native.WinSpool.WinSpoolPrinterApi`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L79`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L79)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs:L222`](src/DotPdfium.Windows/Native/WinSpool/WinSpoolDrv.cs#L222)
 
 ```csharp
 internal  class WinSpoolPrinterApi
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public static readonly WinSpoolPrinterApi Instance` | `public` | L81 |
-| `method` | `public int OpenPrinter(string pPrinterName, out IntPtr phPrinter, ref PRINTER_DEFAULTS pDefault)` | `public` | L83 |
-| `method` | `public int ClosePrinter(IntPtr hPrinter)` | `public` | L86 |
-| `method` | `public uint StartDocPrinter(IntPtr hPrinter, uint level, ref DOC_INFO_1 di1)` | `public` | L88 |
-| `method` | `public int EndDocPrinter(IntPtr hPrinter)` | `public` | L91 |
-| `method` | `public int StartPagePrinter(IntPtr hPrinter)` | `public` | L93 |
-| `method` | `public int EndPagePrinter(IntPtr hPrinter)` | `public` | L95 |
-| `method` | `public int WritePrinter(IntPtr hPrinter, byte[] pBuf, int cbBuf, ref int pcWritten)` | `public` | L97 |
-| `method` | `public int GetPrinterDriver(IntPtr hPrinter, string pEnvironment, int level, IntPtr pDriverInfo, int cbBuf, ref int pcbNeeded)` | `public` | L100 |
-| `method` | `public int SetJob(IntPtr hPrinter, uint JobId, uint level, IntPtr pJob, uint commandRenamed)` | `public` | L103 |
-| `method` | `public int GetLastWin32Error()` | `public` | L106 |
+| `field` | `public static readonly WinSpoolPrinterApi Instance` | `public` | L227 |
+| `method` | `public int OpenPrinter(string pPrinterName, out IntPtr phPrinter, ref PRINTER_DEFAULTS pDefault)` | `public` | L236 |
+| `method` | `public int ClosePrinter(IntPtr hPrinter)` | `public` | L244 |
+| `method` | `public uint StartDocPrinter(IntPtr hPrinter, uint level, ref DOC_INFO_1 di1)` | `public` | L253 |
+| `method` | `public int EndDocPrinter(IntPtr hPrinter)` | `public` | L261 |
+| `method` | `public int StartPagePrinter(IntPtr hPrinter)` | `public` | L268 |
+| `method` | `public int EndPagePrinter(IntPtr hPrinter)` | `public` | L275 |
+| `method` | `public int WritePrinter(IntPtr hPrinter, byte[] pBuf, int cbBuf, ref int pcWritten)` | `public` | L285 |
+| `method` | `public int GetPrinterDriver(IntPtr hPrinter, string pEnvironment, int level, IntPtr pDriverInfo, int cbBuf, ref int pcbNeeded)` | `public` | L298 |
+| `method` | `public int SetJob(IntPtr hPrinter, uint JobId, uint level, IntPtr pJob, uint commandRenamed)` | `public` | L310 |
+| `method` | `public int GetLastWin32Error()` | `public` | L317 |
 
 ### `DotPdfium.Printing.PdfDocumentPrinter`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`src/DotPdfium.Windows/Printing/PdfDocumentPrinter.cs:L12`](src/DotPdfium.Windows/Printing/PdfDocumentPrinter.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`src/DotPdfium.Windows/Printing/PdfDocumentPrinter.cs:L12`](src/DotPdfium.Windows/Printing/PdfDocumentPrinter.cs#L12)
 
 ```csharp
 internal sealed class PdfDocumentPrinter
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private readonly IPdfDocument _document` | `private` | L14 |
 | `constructor` | `public PdfDocumentPrinter(IPdfDocument document)` | `public` | L16 |
@@ -5530,367 +5532,367 @@ internal sealed class PdfDocumentPrinter
 | `method` | `public PrintDocument CreatePrintDocument(PdfPrintMode printMode)` | `public` | L28 |
 | `method` | `public PrintDocument CreatePrintDocument(PdfPrintSettings settings)` | `public` | L34 |
 
-## 程序集：PdfiumViewer
+## Assembly: PdfiumViewer
 
 ### `PdfiumViewer.CachedLink`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/PageCache.cs:L45`](PdfiumViewer/PdfiumViewer/PageCache.cs#L45)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/PageCache.cs:L63`](PdfiumViewer/PdfiumViewer/PageCache.cs#L63)
 
 ```csharp
 internal  class CachedLink
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public IPdfPageLink Link` | `public` | L47 |
-| `property` | `public Rectangle Bounds` | `public` | L48 |
-| `constructor` | `public CachedLink(IPdfPageLink link, Rectangle bounds)` | `public` | L50 |
+| `property` | `public IPdfPageLink Link` | `public` | L68 |
+| `property` | `public Rectangle Bounds` | `public` | L72 |
+| `constructor` | `public CachedLink(IPdfPageLink link, Rectangle bounds)` | `public` | L79 |
 
 ### `PdfiumViewer.CharacterHelper`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/CharacterMarker.cs:L225`](PdfiumViewer/PdfiumViewer/CharacterMarker.cs#L225)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/CharacterMarker.cs:L241`](PdfiumViewer/PdfiumViewer/CharacterMarker.cs#L241)
 
 ```csharp
 internal  class CharacterHelper
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static int GetSelectedHandle(Point p, RectangleF rectangle)` | `public` | L232 |
-| `method` | `public static RectangleF GetHandleRect(int index, RectangleF rectangle)` | `public` | L264 |
-| `method` | `private static PointF GetHandle(int index, RectangleF rectangle)` | `private` | L273 |
-| `method` | `public static float Distance(float deltaX, float deltaY)` | `public` | L325 |
-| `method` | `public static float Direction(float deltaX, float deltaY)` | `public` | L329 |
+| `method` | `public static int GetSelectedHandle(Point p, RectangleF rectangle)` | `public` | L248 |
+| `method` | `public static RectangleF GetHandleRect(int index, RectangleF rectangle)` | `public` | L280 |
+| `method` | `private static PointF GetHandle(int index, RectangleF rectangle)` | `private` | L289 |
+| `method` | `public static float Distance(float deltaX, float deltaY)` | `public` | L347 |
+| `method` | `public static float Direction(float deltaX, float deltaY)` | `public` | L357 |
 
 ### `PdfiumViewer.CharacterMarker`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/CharacterMarker.cs:L12`](PdfiumViewer/PdfiumViewer/CharacterMarker.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/CharacterMarker.cs:L12`](PdfiumViewer/PdfiumViewer/CharacterMarker.cs#L12)
 
 ```csharp
 internal  class CharacterMarker
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public int Page` | `public` | L14 |
-| `property` | `public List<ObjectInformation> ObjectInformation` | `public` | L15 |
-| `field` | `private  List<ObjectInformation> _objectInformation` | `private` | L17 |
-| `constructor` | `public CharacterMarker(int page, List<ObjectInformation> objectInformation)` | `public` | L18 |
-| `method` | `public void Draw(PdfRenderer renderer, Graphics graphics)` | `public` | L24 |
-| `method` | `private void TransformRect(Rectangle bounds, PdfRenderer renderer, Graphics graphics, ObjectInformation info, Pen penHighlight)` | `private` | L43 |
-| `method` | `private void DrawControlPoints(Rectangle bounds, Graphics graphics, bool all = true)` | `private` | L63 |
-| `method` | `private void DrawLine(PdfRenderer renderer, Graphics graphics, List<ObjectInformation> objects, Pen pen, Pen penHighlight)` | `private` | L92 |
+| `property` | `public int Page` | `public` | L17 |
+| `property` | `public List<ObjectInformation> ObjectInformation` | `public` | L21 |
+| `field` | `private  List<ObjectInformation> _objectInformation` | `private` | L23 |
+| `constructor` | `public CharacterMarker(int page, List<ObjectInformation> objectInformation)` | `public` | L29 |
+| `method` | `public void Draw(PdfRenderer renderer, Graphics graphics)` | `public` | L40 |
+| `method` | `private void TransformRect(Rectangle bounds, PdfRenderer renderer, Graphics graphics, ObjectInformation info, Pen penHighlight)` | `private` | L59 |
+| `method` | `private void DrawControlPoints(Rectangle bounds, Graphics graphics, bool all = true)` | `private` | L79 |
+| `method` | `private void DrawLine(PdfRenderer renderer, Graphics graphics, List<ObjectInformation> objects, Pen pen, Pen penHighlight)` | `private` | L108 |
 
 ### `PdfiumViewer.Constants`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/Win32.cs:L63`](PdfiumViewer/PdfiumViewer/Win32.cs#L63)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/Win32.cs:L196`](PdfiumViewer/PdfiumViewer/Win32.cs#L196)
 
 ```csharp
 internal static class Constants
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public const int SB_HORZ` | `public` | L65 |
-| `field` | `public const int SB_VERT` | `public` | L66 |
-| `field` | `public const int SB_CTL` | `public` | L67 |
-| `field` | `public const int SB_BOTH` | `public` | L68 |
-| `field` | `public const int SIF_RANGE` | `public` | L70 |
-| `field` | `public const int SIF_PAGE` | `public` | L71 |
-| `field` | `public const int SIF_POS` | `public` | L72 |
-| `field` | `public const int SIF_DISABLENOSCROLL` | `public` | L73 |
-| `field` | `public const int SIF_TRACKPOS` | `public` | L74 |
-| `field` | `public const int SIF_ALL` | `public` | L75 |
-| `field` | `public const int WM_HSCROLL` | `public` | L77 |
-| `field` | `public const int WM_VSCROLL` | `public` | L78 |
-| `field` | `public const int WM_SETCURSOR` | `public` | L79 |
-| `field` | `public const int WM_MOUSEWHEEL` | `public` | L80 |
-| `field` | `public const int SB_LINEUP` | `public` | L82 |
-| `field` | `public const int SB_LINELEFT` | `public` | L83 |
-| `field` | `public const int SB_LINEDOWN` | `public` | L84 |
-| `field` | `public const int SB_LINERIGHT` | `public` | L85 |
-| `field` | `public const int SB_PAGEUP` | `public` | L86 |
-| `field` | `public const int SB_PAGELEFT` | `public` | L87 |
-| `field` | `public const int SB_PAGEDOWN` | `public` | L88 |
-| `field` | `public const int SB_PAGERIGHT` | `public` | L89 |
-| `field` | `public const int SB_THUMBPOSITION` | `public` | L90 |
-| `field` | `public const int SB_THUMBTRACK` | `public` | L91 |
-| `field` | `public const int SB_TOP` | `public` | L92 |
-| `field` | `public const int SB_LEFT` | `public` | L93 |
-| `field` | `public const int SB_BOTTOM` | `public` | L94 |
-| `field` | `public const int SB_RIGHT` | `public` | L95 |
-| `field` | `public const int SB_ENDSCROLL` | `public` | L96 |
-| `field` | `public const int WS_HSCROLL` | `public` | L98 |
-| `field` | `public const int WS_VSCROLL` | `public` | L99 |
-| `field` | `public const uint SW_SCROLLCHILDREN` | `public` | L101 |
-| `field` | `public const uint SW_INVALIDATE` | `public` | L102 |
+| `field` | `public const int SB_HORZ` | `public` | L201 |
+| `field` | `public const int SB_VERT` | `public` | L205 |
+| `field` | `public const int SB_CTL` | `public` | L209 |
+| `field` | `public const int SB_BOTH` | `public` | L213 |
+| `field` | `public const int SIF_RANGE` | `public` | L218 |
+| `field` | `public const int SIF_PAGE` | `public` | L222 |
+| `field` | `public const int SIF_POS` | `public` | L226 |
+| `field` | `public const int SIF_DISABLENOSCROLL` | `public` | L230 |
+| `field` | `public const int SIF_TRACKPOS` | `public` | L234 |
+| `field` | `public const int SIF_ALL` | `public` | L238 |
+| `field` | `public const int WM_HSCROLL` | `public` | L243 |
+| `field` | `public const int WM_VSCROLL` | `public` | L247 |
+| `field` | `public const int WM_SETCURSOR` | `public` | L251 |
+| `field` | `public const int WM_MOUSEWHEEL` | `public` | L255 |
+| `field` | `public const int SB_LINEUP` | `public` | L260 |
+| `field` | `public const int SB_LINELEFT` | `public` | L264 |
+| `field` | `public const int SB_LINEDOWN` | `public` | L268 |
+| `field` | `public const int SB_LINERIGHT` | `public` | L272 |
+| `field` | `public const int SB_PAGEUP` | `public` | L276 |
+| `field` | `public const int SB_PAGELEFT` | `public` | L280 |
+| `field` | `public const int SB_PAGEDOWN` | `public` | L284 |
+| `field` | `public const int SB_PAGERIGHT` | `public` | L288 |
+| `field` | `public const int SB_THUMBPOSITION` | `public` | L292 |
+| `field` | `public const int SB_THUMBTRACK` | `public` | L296 |
+| `field` | `public const int SB_TOP` | `public` | L300 |
+| `field` | `public const int SB_LEFT` | `public` | L304 |
+| `field` | `public const int SB_BOTTOM` | `public` | L308 |
+| `field` | `public const int SB_RIGHT` | `public` | L312 |
+| `field` | `public const int SB_ENDSCROLL` | `public` | L316 |
+| `field` | `public const int WS_HSCROLL` | `public` | L321 |
+| `field` | `public const int WS_VSCROLL` | `public` | L325 |
+| `field` | `public const uint SW_SCROLLCHILDREN` | `public` | L330 |
+| `field` | `public const uint SW_INVALIDATE` | `public` | L334 |
 
 ### `PdfiumViewer.DeleBoundedEdit`
-- **可见性**：`internal` | **Kind**：`delegate` | **源码**：[`PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L32`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L32)
+- **Visibility**: `internal` | **Kind**: `delegate` | **Source**: [`PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L60`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L60)
 
 ```csharp
 internal  delegate DeleBoundedEdit
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `internal delegate void DeleBoundedEdit(int page, IPdfPageObject pdfobject);` | `internal` | L32 |
+| `method` | `internal delegate void DeleBoundedEdit(int page, IPdfPageObject pdfobject);` | `internal` | L60 |
 
 ### `PdfiumViewer.DragState`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/PageState.cs:L11`](PdfiumViewer/PdfiumViewer/PageState.cs#L11)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/PageState.cs:L11`](PdfiumViewer/PdfiumViewer/PageState.cs#L11)
 
 ```csharp
 internal  class DragState
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public IPdfPageLink Link` | `public` | L13 |
-| `property` | `public Point Location` | `public` | L14 |
+| `property` | `public IPdfPageLink Link` | `public` | L16 |
+| `property` | `public Point Location` | `public` | L20 |
 
 ### `PdfiumViewer.MouseState`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/PageState.cs:L17`](PdfiumViewer/PdfiumViewer/PageState.cs#L17)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/PageState.cs:L23`](PdfiumViewer/PdfiumViewer/PageState.cs#L23)
 
 ```csharp
 internal  class MouseState
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public Point MouseLocation` | `public` | L19 |
-| `property` | `public PdfPagePoint PdfLocation` | `public` | L20 |
-| `property` | `public int CharacterIndex` | `public` | L21 |
+| `property` | `public Point MouseLocation` | `public` | L28 |
+| `property` | `public PdfPagePoint PdfLocation` | `public` | L32 |
+| `property` | `public int CharacterIndex` | `public` | L36 |
 
 ### `PdfiumViewer.ObjectInformation`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/ObjectInformation.cs:L12`](PdfiumViewer/PdfiumViewer/ObjectInformation.cs#L12)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/ObjectInformation.cs:L12`](PdfiumViewer/PdfiumViewer/ObjectInformation.cs#L12)
 
 ```csharp
 internal  class ObjectInformation
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `constructor` | `public ObjectInformation(int page, IPdfPageObject pdfPageobject, List<int> indexs, PdfPageObjectType fpdfPageObj, RectangleF bounds)` | `public` | L14 |
-| `property` | `public int Page` | `public` | L23 |
-| `property` | `public List<int> Indexs` | `public` | L25 |
-| `property` | `public PdfPageObjectType PageObjType` | `public` | L27 |
-| `property` | `public RectangleF ObjBounds` | `public` | L29 |
-| `property` | `public bool Highlight` | `public` | L31 |
-| `property` | `public bool IsSelect` | `public` | L33 |
-| `property` | `public IPdfPageObject PdfPageobject` | `public` | L35 |
-| `property` | `public Rectangle ObjRectangle` | `public` | L37 |
-| `property` | `public Rectangle ObjMoveRectangle` | `public` | L39 |
-| `property` | `public float Direction` | `public` | L41 |
-| `property` | `public PointF DirectionEnd` | `public` | L43 |
-| `property` | `public bool IsObjectValid` | `public` | L45 |
-| `property` | `public List<ObjectInformation> SubObjectInformations` | `public` | L47 |
-| `method` | `public override bool Equals(object obj)` | `public` | L49 |
-| `method` | `public override int GetHashCode()` | `public` | L58 |
+| `constructor` | `public ObjectInformation(int page, IPdfPageObject pdfPageobject, List<int> indexs, PdfPageObjectType fpdfPageObj, RectangleF bounds)` | `public` | L22 |
+| `property` | `public int Page` | `public` | L34 |
+| `property` | `public List<int> Indexs` | `public` | L39 |
+| `property` | `public PdfPageObjectType PageObjType` | `public` | L44 |
+| `property` | `public RectangleF ObjBounds` | `public` | L49 |
+| `property` | `public bool Highlight` | `public` | L54 |
+| `property` | `public bool IsSelect` | `public` | L59 |
+| `property` | `public IPdfPageObject PdfPageobject` | `public` | L64 |
+| `property` | `public Rectangle ObjRectangle` | `public` | L69 |
+| `property` | `public Rectangle ObjMoveRectangle` | `public` | L74 |
+| `property` | `public float Direction` | `public` | L79 |
+| `property` | `public PointF DirectionEnd` | `public` | L84 |
+| `property` | `public bool IsObjectValid` | `public` | L89 |
+| `property` | `public List<ObjectInformation> SubObjectInformations` | `public` | L94 |
+| `method` | `public override bool Equals(object obj)` | `public` | L101 |
+| `method` | `public override int GetHashCode()` | `public` | L114 |
 
 ### `PdfiumViewer.PageCache`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/PageCache.cs:L10`](PdfiumViewer/PdfiumViewer/PageCache.cs#L10)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/PageCache.cs:L10`](PdfiumViewer/PdfiumViewer/PageCache.cs#L10)
 
 ```csharp
 internal  class PageCache
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public List<CachedLink> CachedLinks` | `public` | L12 |
-| `property` | `public Rectangle Bounds` | `public` | L13 |
-| `property` | `public Rectangle OuterBounds` | `public` | L14 |
-| `property` | `public Image Image` | `public` | L15 |
-| `property` | `public List<ObjectInformation> ObjectInformation` | `public` | L16 |
-| `field` | `private  bool dispose` | `private` | L17 |
-| `method` | `private void Dispose(bool disposing)` | `private` | L18 |
-| `method` | `public void Close()` | `public` | L30 |
-| `method` | `void IDisposable.Dispose()` | `private` | L34 |
+| `property` | `public List<CachedLink> CachedLinks` | `public` | L15 |
+| `property` | `public Rectangle Bounds` | `public` | L19 |
+| `property` | `public Rectangle OuterBounds` | `public` | L23 |
+| `property` | `public Image Image` | `public` | L27 |
+| `property` | `public List<ObjectInformation> ObjectInformation` | `public` | L31 |
+| `field` | `private  bool dispose` | `private` | L32 |
+| `method` | `private void Dispose(bool disposing)` | `private` | L33 |
+| `method` | `public void Close()` | `public` | L48 |
+| `method` | `void IDisposable.Dispose()` | `private` | L52 |
 
 ### `PdfiumViewer.ScrollProperties`
-- **可见性**：`private` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L707`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L707)
+- **Visibility**: `private` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/CustomScrollControl.cs:L780`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L780)
 
 ```csharp
 private  class ScrollProperties
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `private  int _smallChange` | `private` | L709 |
-| `field` | `private  int _largeChange` | `private` | L710 |
-| `field` | `private readonly int _orientation` | `private` | L711 |
-| `field` | `private readonly CustomScrollControl _parentControl` | `private` | L712 |
-| `constructor` | `public ScrollProperties(CustomScrollControl container, int orientation)` | `public` | L714 |
-| `property` | `public int Maximum` | `public` | L722 |
-| `property` | `public int Value` | `public` | L724 |
-| `property` | `public bool Visible` | `public` | L726 |
-| `property` | `public int LargeChange` | `public` | L728 |
-| `property` | `public int SmallChange` | `public` | L734 |
-| `method` | `public void UpdateScrollInfo()` | `public` | L740 |
+| `field` | `private  int _smallChange` | `private` | L782 |
+| `field` | `private  int _largeChange` | `private` | L783 |
+| `field` | `private readonly int _orientation` | `private` | L784 |
+| `field` | `private readonly CustomScrollControl _parentControl` | `private` | L785 |
+| `constructor` | `public ScrollProperties(CustomScrollControl container, int orientation)` | `public` | L792 |
+| `property` | `public int Maximum` | `public` | L803 |
+| `property` | `public int Value` | `public` | L808 |
+| `property` | `public bool Visible` | `public` | L813 |
+| `property` | `public int LargeChange` | `public` | L818 |
+| `property` | `public int SmallChange` | `public` | L827 |
+| `method` | `public void UpdateScrollInfo()` | `public` | L836 |
 
 ### `PdfiumViewer.ShadeBorder`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/ShadeBorder.cs:L11`](PdfiumViewer/PdfiumViewer/ShadeBorder.cs#L11)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/ShadeBorder.cs:L11`](PdfiumViewer/PdfiumViewer/ShadeBorder.cs#L11)
 
 ```csharp
 internal  class ShadeBorder
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public static readonly Padding Size` | `public` | L13 |
-| `field` | `private  bool _disposed` | `private` | L14 |
-| `field` | `private  TextureBrush _n` | `private` | L15 |
-| `field` | `private  Image _ne` | `private` | L16 |
-| `field` | `private  TextureBrush _e` | `private` | L17 |
-| `field` | `private  Image _se` | `private` | L18 |
-| `field` | `private  TextureBrush _s` | `private` | L19 |
-| `field` | `private  Image _sw` | `private` | L20 |
-| `field` | `private  TextureBrush _w` | `private` | L21 |
-| `field` | `private  Image _nw` | `private` | L22 |
-| `constructor` | `public ShadeBorder()` | `public` | L24 |
-| `method` | `public void Draw(Graphics graphics, Rectangle bounds)` | `public` | L36 |
-| `method` | `public void Dispose()` | `public` | L112 |
+| `field` | `public static readonly Padding Size` | `public` | L16 |
+| `field` | `private  bool _disposed` | `private` | L17 |
+| `field` | `private  TextureBrush _n` | `private` | L18 |
+| `field` | `private  Image _ne` | `private` | L19 |
+| `field` | `private  TextureBrush _e` | `private` | L20 |
+| `field` | `private  Image _se` | `private` | L21 |
+| `field` | `private  TextureBrush _s` | `private` | L22 |
+| `field` | `private  Image _sw` | `private` | L23 |
+| `field` | `private  TextureBrush _w` | `private` | L24 |
+| `field` | `private  Image _nw` | `private` | L25 |
+| `constructor` | `public ShadeBorder()` | `public` | L30 |
+| `method` | `public void Draw(Graphics graphics, Rectangle bounds)` | `public` | L47 |
+| `method` | `public void Dispose()` | `public` | L126 |
 
 ### `PdfiumViewer.ShearMarker`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/ShearMarker.cs:L10`](PdfiumViewer/PdfiumViewer/ShearMarker.cs#L10)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/ShearMarker.cs:L10`](PdfiumViewer/PdfiumViewer/ShearMarker.cs#L10)
 
 ```csharp
 internal  class ShearMarker
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
 | `field` | `private  Rectangle _currRect` | `private` | L12 |
-| `property` | `public int Page` | `public` | L13 |
-| `property` | `public Rectangle Rectangle` | `public` | L14 |
-| `property` | `public Rectangle MoveRectangle` | `public` | L15 |
-| `constructor` | `public ShearMarker(int page, Rectangle currRect)` | `public` | L16 |
-| `method` | `public void Draw(PdfRenderer renderer, Graphics graphics)` | `public` | L21 |
-| `method` | `private void DrawInfoPanel(Graphics g, Rectangle rect)` | `private` | L54 |
+| `property` | `public int Page` | `public` | L16 |
+| `property` | `public Rectangle Rectangle` | `public` | L20 |
+| `property` | `public Rectangle MoveRectangle` | `public` | L24 |
+| `constructor` | `public ShearMarker(int page, Rectangle currRect)` | `public` | L30 |
+| `method` | `public void Draw(PdfRenderer renderer, Graphics graphics)` | `public` | L40 |
+| `method` | `private void DrawInfoPanel(Graphics g, Rectangle rect)` | `private` | L73 |
 
 ### `PdfiumViewer.SizeInfo`
-- **可见性**：`private` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/AnnotMarker.cs:L107`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L107)
+- **Visibility**: `private` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/AnnotMarker.cs:L151`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L151)
 
 ```csharp
 private  class SizeInfo
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public SizeF size` | `public` | L109 |
-| `property` | `public string context` | `public` | L110 |
-| `constructor` | `public SizeInfo(SizeF size, string context)` | `public` | L111 |
+| `property` | `public SizeF size` | `public` | L156 |
+| `property` | `public string context` | `public` | L160 |
+| `constructor` | `public SizeInfo(SizeF size, string context)` | `public` | L166 |
 
 ### `PdfiumViewer.StreamExtensions`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/StreamExtensions.cs:L8`](PdfiumViewer/PdfiumViewer/StreamExtensions.cs#L8)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/StreamExtensions.cs:L8`](PdfiumViewer/PdfiumViewer/StreamExtensions.cs#L8)
 
 ```csharp
 internal static class StreamExtensions
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static byte[] ToByteArray(Stream stream)` | `public` | L10 |
-| `method` | `private static byte[] ReadBytesFast(Stream stream)` | `private` | L26 |
-| `method` | `private static byte[] ReadBytesSlow(Stream stream)` | `private` | L47 |
-| `method` | `public static void CopyStream(Stream from, Stream to)` | `public` | L57 |
+| `method` | `public static byte[] ToByteArray(Stream stream)` | `public` | L15 |
+| `method` | `private static byte[] ReadBytesFast(Stream stream)` | `private` | L31 |
+| `method` | `private static byte[] ReadBytesSlow(Stream stream)` | `private` | L52 |
+| `method` | `public static void CopyStream(Stream from, Stream to)` | `public` | L67 |
 
 ### `PdfiumViewer.TextEditFontCacheEntry`
-- **可见性**：`private` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L70`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L70)
+- **Visibility**: `private` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/PdfRenderer.cs:L98`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L98)
 
 ```csharp
 private sealed class TextEditFontCacheEntry
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `constructor` | `public TextEditFontCacheEntry(string fontPath, HashSet<int> codePoints, IPdfFont font)` | `public` | L72 |
-| `property` | `public string FontPath` | `public` | L79 |
-| `property` | `public HashSet<int> CodePoints` | `public` | L80 |
-| `property` | `public IPdfFont Font` | `public` | L81 |
+| `constructor` | `public TextEditFontCacheEntry(string fontPath, HashSet<int> codePoints, IPdfFont font)` | `public` | L106 |
+| `property` | `public string FontPath` | `public` | L116 |
+| `property` | `public HashSet<int> CodePoints` | `public` | L120 |
+| `property` | `public IPdfFont Font` | `public` | L124 |
 
 ### `PdfiumViewer.TextSelectionState`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/PageState.cs:L24`](PdfiumViewer/PdfiumViewer/PageState.cs#L24)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/PageState.cs:L39`](PdfiumViewer/PdfiumViewer/PageState.cs#L39)
 
 ```csharp
 internal  class TextSelectionState
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `property` | `public int StartPage` | `public` | L26 |
-| `property` | `public int StartIndex` | `public` | L27 |
-| `property` | `public int EndPage` | `public` | L28 |
-| `property` | `public int EndIndex` | `public` | L29 |
-| `method` | `public TextSelectionState GetNormalized()` | `public` | L31 |
+| `property` | `public int StartPage` | `public` | L44 |
+| `property` | `public int StartIndex` | `public` | L48 |
+| `property` | `public int EndPage` | `public` | L52 |
+| `property` | `public int EndIndex` | `public` | L56 |
+| `method` | `public TextSelectionState GetNormalized()` | `public` | L62 |
 
 ### `PdfiumViewer.Util`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/Win32.cs:L105`](PdfiumViewer/PdfiumViewer/Win32.cs#L105)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/Win32.cs:L337`](PdfiumViewer/PdfiumViewer/Win32.cs#L337)
 
 ```csharp
 internal static class Util
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public static int LOWORD(IntPtr value)` | `public` | L107 |
-| `method` | `public static int HIWORD(IntPtr value)` | `public` | L108 |
-| `method` | `public static int LOWORD(int value)` | `public` | L109 |
-| `method` | `public static int HIWORD(int value)` | `public` | L110 |
-| `method` | `public static int SignedHIWORD(IntPtr value)` | `public` | L111 |
-| `method` | `public static int SignedLOWORD(IntPtr value)` | `public` | L112 |
-| `method` | `public static int SignedHIWORD(int value)` | `public` | L113 |
-| `method` | `public static int SignedLOWORD(int value)` | `public` | L114 |
+| `method` | `public static int LOWORD(IntPtr value)` | `public` | L344 |
+| `method` | `public static int HIWORD(IntPtr value)` | `public` | L350 |
+| `method` | `public static int LOWORD(int value)` | `public` | L356 |
+| `method` | `public static int HIWORD(int value)` | `public` | L362 |
+| `method` | `public static int SignedHIWORD(IntPtr value)` | `public` | L368 |
+| `method` | `public static int SignedLOWORD(IntPtr value)` | `public` | L374 |
+| `method` | `public static int SignedHIWORD(int value)` | `public` | L380 |
+| `method` | `public static int SignedLOWORD(int value)` | `public` | L386 |
 
 ### `PdfiumViewer.WheelFilter`
-- **可见性**：`private` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L291`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L291)
+- **Visibility**: `private` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs:L354`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L354)
 
 ```csharp
 private  class WheelFilter
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `method` | `public bool PreFilterMessage(ref Message m)` | `public` | L293 |
+| `method` | `public bool PreFilterMessage(ref Message m)` | `public` | L361 |
 
 ### `PdfiumViewer.Win32`
-- **可见性**：`internal` | **Kind**：`class` | **源码**：[`PdfiumViewer/PdfiumViewer/Win32.cs:L7`](PdfiumViewer/PdfiumViewer/Win32.cs#L7)
+- **Visibility**: `internal` | **Kind**: `class` | **Source**: [`PdfiumViewer/PdfiumViewer/Win32.cs:L7`](PdfiumViewer/PdfiumViewer/Win32.cs#L7)
 
 ```csharp
 internal static class Win32
 ```
 
-| 成员类型 | 声明签名 | 可见性 | 行号 |
+| Member Type | Declaration Signature | Visibility | Line |
 | --- | --- | --- | --- |
-| `field` | `public const int SB_HORZ` | `public` | L9 |
-| `field` | `public const int SB_VERT` | `public` | L10 |
-| `field` | `public const int SB_CTL` | `public` | L11 |
-| `field` | `public const int SB_BOTH` | `public` | L12 |
-| `field` | `public const int SIF_RANGE` | `public` | L14 |
-| `field` | `public const int SIF_PAGE` | `public` | L15 |
-| `field` | `public const int SIF_POS` | `public` | L16 |
-| `field` | `public const int SIF_DISABLENOSCROLL` | `public` | L17 |
-| `field` | `public const int SIF_TRACKPOS` | `public` | L18 |
-| `field` | `public const int SIF_ALL` | `public` | L19 |
-| `field` | `public const int WM_HSCROLL` | `public` | L21 |
-| `field` | `public const int WM_VSCROLL` | `public` | L22 |
-| `field` | `public const int SB_LINEUP` | `public` | L24 |
-| `field` | `public const int SB_LINELEFT` | `public` | L25 |
-| `field` | `public const int SB_LINEDOWN` | `public` | L26 |
-| `field` | `public const int SB_LINERIGHT` | `public` | L27 |
-| `field` | `public const int SB_PAGEUP` | `public` | L28 |
-| `field` | `public const int SB_PAGELEFT` | `public` | L29 |
-| `field` | `public const int SB_PAGEDOWN` | `public` | L30 |
-| `field` | `public const int SB_PAGERIGHT` | `public` | L31 |
-| `field` | `public const int SB_THUMBPOSITION` | `public` | L32 |
-| `field` | `public const int SB_THUMBTRACK` | `public` | L33 |
-| `field` | `public const int SB_TOP` | `public` | L34 |
-| `field` | `public const int SB_LEFT` | `public` | L35 |
-| `field` | `public const int SB_BOTTOM` | `public` | L36 |
-| `field` | `public const int SB_RIGHT` | `public` | L37 |
-| `field` | `public const int SB_ENDSCROLL` | `public` | L38 |
-| `field` | `public const int WS_HSCROLL` | `public` | L40 |
-| `field` | `public const int WS_VSCROLL` | `public` | L41 |
-| `field` | `public const int WM_SETCURSOR` | `public` | L43 |
-| `field` | `public const int WM_MOUSEWHEEL` | `public` | L44 |
-| `method` | `[DllImport("user32.dll", EntryPoint = "ScrollWindowEx")]         public static extern int ScrollWindowEx(HandleRef hWnd, int dx, int dy, IntPtr prcScroll, ref RECT prcClip, IntPtr hrgnUpdate, ref RECT prcUpdate, uint flags)` | `public` | L46 |
-| `method` | `[DllImport("user32.dll", EntryPoint = "GetScrollInfo")]         [return: MarshalAs(UnmanagedType.Bool)]         public static extern bool GetScrollInfo(HandleRef hwnd, int fnBar, ScrollInfo lpsi)` | `public` | L49 |
-| `method` | `[DllImport("user32.dll", EntryPoint = "SetScrollInfo")]         public static extern int SetScrollInfo(HandleRef hwnd, int fnBar, [In] ScrollInfo lpsi, bool fRedraw)` | `public` | L53 |
-| `method` | `[DllImport("user32.dll", EntryPoint = "SendMessage", CharSet = CharSet.Auto)]         public static extern UIntPtr SendMessage(IntPtr handle, int message, IntPtr wParam, IntPtr lParam)` | `public` | L56 |
-| `method` | `[DllImport("user32.dll", EntryPoint = "WindowFromPoint")]         public static extern IntPtr WindowFromPoint(Point pt)` | `public` | L59 |
+| `field` | `public const int SB_HORZ` | `public` | L12 |
+| `field` | `public const int SB_VERT` | `public` | L16 |
+| `field` | `public const int SB_CTL` | `public` | L20 |
+| `field` | `public const int SB_BOTH` | `public` | L24 |
+| `field` | `public const int SIF_RANGE` | `public` | L29 |
+| `field` | `public const int SIF_PAGE` | `public` | L33 |
+| `field` | `public const int SIF_POS` | `public` | L37 |
+| `field` | `public const int SIF_DISABLENOSCROLL` | `public` | L41 |
+| `field` | `public const int SIF_TRACKPOS` | `public` | L45 |
+| `field` | `public const int SIF_ALL` | `public` | L49 |
+| `field` | `public const int WM_HSCROLL` | `public` | L54 |
+| `field` | `public const int WM_VSCROLL` | `public` | L58 |
+| `field` | `public const int SB_LINEUP` | `public` | L63 |
+| `field` | `public const int SB_LINELEFT` | `public` | L67 |
+| `field` | `public const int SB_LINEDOWN` | `public` | L71 |
+| `field` | `public const int SB_LINERIGHT` | `public` | L75 |
+| `field` | `public const int SB_PAGEUP` | `public` | L79 |
+| `field` | `public const int SB_PAGELEFT` | `public` | L83 |
+| `field` | `public const int SB_PAGEDOWN` | `public` | L87 |
+| `field` | `public const int SB_PAGERIGHT` | `public` | L91 |
+| `field` | `public const int SB_THUMBPOSITION` | `public` | L95 |
+| `field` | `public const int SB_THUMBTRACK` | `public` | L99 |
+| `field` | `public const int SB_TOP` | `public` | L103 |
+| `field` | `public const int SB_LEFT` | `public` | L107 |
+| `field` | `public const int SB_BOTTOM` | `public` | L111 |
+| `field` | `public const int SB_RIGHT` | `public` | L115 |
+| `field` | `public const int SB_ENDSCROLL` | `public` | L119 |
+| `field` | `public const int WS_HSCROLL` | `public` | L124 |
+| `field` | `public const int WS_VSCROLL` | `public` | L128 |
+| `field` | `public const int WM_SETCURSOR` | `public` | L133 |
+| `field` | `public const int WM_MOUSEWHEEL` | `public` | L137 |
+| `method` | `[DllImport("user32.dll", EntryPoint = "ScrollWindowEx")]         public static extern int ScrollWindowEx(HandleRef hWnd, int dx, int dy, IntPtr prcScroll, ref RECT prcClip, IntPtr hrgnUpdate, ref RECT prcUpdate, uint flags)` | `public` | L151 |
+| `method` | `[DllImport("user32.dll", EntryPoint = "GetScrollInfo")]         [return: MarshalAs(UnmanagedType.Bool)]         public static extern bool GetScrollInfo(HandleRef hwnd, int fnBar, ScrollInfo lpsi)` | `public` | L161 |
+| `method` | `[DllImport("user32.dll", EntryPoint = "SetScrollInfo")]         public static extern int SetScrollInfo(HandleRef hwnd, int fnBar, [In] ScrollInfo lpsi, bool fRedraw)` | `public` | L173 |
+| `method` | `[DllImport("user32.dll", EntryPoint = "SendMessage", CharSet = CharSet.Auto)]         public static extern UIntPtr SendMessage(IntPtr handle, int message, IntPtr wParam, IntPtr lParam)` | `public` | L184 |
+| `method` | `[DllImport("user32.dll", EntryPoint = "WindowFromPoint")]         public static extern IntPtr WindowFromPoint(Point pt)` | `public` | L192 |
 

@@ -26,4 +26,16 @@
 9. [常见问题与贡献](./09_FAQ_and_Contributing.zh-CN)
 10. [基于测试的示例](./10_TestExamples.zh-CN)
 
+## API 参考
+
+- [API 参考总览](./ApiReference/README.zh-CN)
+- [外部公共 API 总索引](./ApiReference/Public-API-Index.zh-CN)
+- [DotPdfium.Core 公共 API](./ApiReference/DotPdfium.Core.zh-CN)
+- [DotPdfium.Windows 公共 API (Windows)](./ApiReference/DotPdfium.Windows.zh-CN)
+- [PdfiumViewer 公共 API (WinForms)](./ApiReference/PdfiumViewer.zh-CN)
+- [AvaloniaPdfiumViewer 公共 API](./ApiReference/AvaloniaPdfiumViewer.zh-CN)
+- [内部实现 API 索引](./ApiReference/Internal-API-Index.zh-CN)
+- [架构与诊断报告](./ApiReference/diagnostics.zh-CN)
+- 结构化数据：[`api-index.json`](./ApiReference/api-index.json) / [`api-summary.json`](./ApiReference/api-summary.json)
+
 > 所有组件都依赖 PDFium 原生库。NuGet 托管包不能替代与系统/架构匹配的 `pdfium.dll`、`libpdfium.so` 或 `libpdfium.dylib`。

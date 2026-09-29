@@ -1,23 +1,25 @@
-﻿# 外部公共 API 总索引 (Public API Index)
+﻿English | [简体中文](./Public-API-Index.zh-CN)
 
-本文档汇总了项目所有外部可见（`public` / `protected` / `protected internal`）的类型及导航。
+# Public API Master Index
 
-## 程序集：AvaloniaPdfiumViewer
+This document summarizes all externally visible (`public` / `protected` / `protected internal`) types of the project and provides navigation.
 
-### 命名空间：`AvaloniaPdfiumViewer`
+## Assembly: AvaloniaPdfiumViewer
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+### Namespace: `AvaloniaPdfiumViewer`
+
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
 | `AvaloniaPdfViewerCursorMode` | `enum` | `-` | [`PdfViewerCursorMode.cs:L4`](Avalonia/AvaloniaPdfiumViewer/PdfViewerCursorMode.cs#L4) |
-| `AvaloniaPdfViewerZoomMode` | `enum` | `-` | [`PdfViewerZoomMode.cs:L3`](Avalonia/AvaloniaPdfiumViewer/PdfViewerZoomMode.cs#L3) |
+| `AvaloniaPdfViewerZoomMode` | `enum` | `-` | [`PdfViewerZoomMode.cs:L6`](Avalonia/AvaloniaPdfiumViewer/PdfViewerZoomMode.cs#L6) |
 | `IPdfOverlay` | `interface` | `-` | [`IPdfOverlay.cs:L10`](Avalonia/AvaloniaPdfiumViewer/IPdfOverlay.cs#L10) |
 | `IPdfPrintService` | `interface` | `-` | [`IPdfPrintService.cs:L12`](Avalonia/AvaloniaPdfiumViewer/IPdfPrintService.cs#L12) |
 | `PdfBookmarkNode` | `class` | `INotifyPropertyChanged` | [`PdfBookmarkNode.cs:L15`](Avalonia/AvaloniaPdfiumViewer/PdfBookmarkNode.cs#L15) |
 | `PdfLinkClickedEventArgs` | `class` | `EventArgs` | [`PdfLinkClickedEventArgs.cs:L9`](Avalonia/AvaloniaPdfiumViewer/PdfLinkClickedEventArgs.cs#L9) |
 | `PdfMouseWheelMode` | `enum` | `-` | [`PdfMouseWheelMode.cs:L4`](Avalonia/AvaloniaPdfiumViewer/PdfMouseWheelMode.cs#L4) |
 | `PdfOverlayRenderContext` | `class` | `-` | [`PdfOverlayRenderContext.cs:L11`](Avalonia/AvaloniaPdfiumViewer/PdfOverlayRenderContext.cs#L11) |
-| `PdfPageView` | `class` | `Control` | [`PdfPageView.cs:L10`](Avalonia/AvaloniaPdfiumViewer/PdfPageView.cs#L10) |
-| `PdfPageViewModel` | `class` | `INotifyPropertyChanged, IDisposable` | [`PdfPageViewModel.cs:L12`](Avalonia/AvaloniaPdfiumViewer/PdfPageViewModel.cs#L12) |
+| `PdfPageView` | `class` | `Control` | [`PdfPageView.cs:L13`](Avalonia/AvaloniaPdfiumViewer/PdfPageView.cs#L13) |
+| `PdfPageViewModel` | `class` | `INotifyPropertyChanged, IDisposable` | [`PdfPageViewModel.cs:L15`](Avalonia/AvaloniaPdfiumViewer/PdfPageViewModel.cs#L15) |
 | `PdfPasswordRequiredEventArgs` | `class` | `EventArgs` | [`PdfPasswordRequiredEventArgs.cs:L8`](Avalonia/AvaloniaPdfiumViewer/PdfPasswordRequiredEventArgs.cs#L8) |
 | `PdfPointerEventArgs` | `class` | `EventArgs` | [`PdfPointerEventArgs.cs:L10`](Avalonia/AvaloniaPdfiumViewer/PdfPointerEventArgs.cs#L10) |
 | `PdfPrintOptions` | `class` | `-` | [`PdfPrintOptions.cs:L8`](Avalonia/AvaloniaPdfiumViewer/PdfPrintOptions.cs#L8) |
@@ -25,27 +27,26 @@
 | `PdfRectangleOverlay` | `class` | `IPdfOverlay` | [`PdfRectangleOverlay.cs:L11`](Avalonia/AvaloniaPdfiumViewer/PdfRectangleOverlay.cs#L11) |
 | `PdfRegionSelectedEventArgs` | `class` | `EventArgs` | [`PdfRegionSelectedEventArgs.cs:L9`](Avalonia/AvaloniaPdfiumViewer/PdfRegionSelectedEventArgs.cs#L9) |
 | `PdfSelectionOverlay` | `class` | `IPdfOverlay` | [`PdfSelectionOverlay.cs:L14`](Avalonia/AvaloniaPdfiumViewer/PdfSelectionOverlay.cs#L14) |
-| `PdfViewer` | `class` | `TemplatedControl, IDisposable, INotifyPropertyChanged` | [`PdfViewer.cs:L25`](Avalonia/AvaloniaPdfiumViewer/PdfViewer.cs#L25) |
+| `PdfViewer` | `class` | `TemplatedControl, IDisposable, INotifyPropertyChanged` | [`PdfViewer.cs:L28`](Avalonia/AvaloniaPdfiumViewer/PdfViewer.cs#L28) |
 | `PrintFailedEventArgs` | `class` | `EventArgs` | [`PrintFailedEventArgs.cs:L6`](Avalonia/AvaloniaPdfiumViewer/PrintFailedEventArgs.cs#L6) |
-| `WindowsPdfPrintService` | `class` | `IPdfPrintService` | [`WindowsPdfPrintService.cs:L15`](Avalonia/AvaloniaPdfiumViewer/Printing/WindowsPdfPrintService.cs#L15) |
 
-## 程序集：DotPdfium.Core
+## Assembly: DotPdfium.Core
 
-### 命名空间：`DotPdfium`
+### Namespace: `DotPdfium`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
 | `PdfDocumentFactory` | `class` | `-` | [`PdfDocumentFactory.cs:L8`](src/DotPdfium.Core/PdfDocumentFactory.cs#L8) |
-| `PdfiumApiLevel` | `enum` | `-` | [`PdfiumConfiguration.cs:L76`](src/DotPdfium.Core/PdfiumConfiguration.cs#L76) |
+| `PdfiumApiLevel` | `enum` | `-` | [`PdfiumConfiguration.cs:L79`](src/DotPdfium.Core/PdfiumConfiguration.cs#L79) |
 | `PdfiumConfiguration` | `class` | `-` | [`PdfiumConfiguration.cs:L15`](src/DotPdfium.Core/PdfiumConfiguration.cs#L15) |
-| `PdfiumResolveEventArgs` | `class` | `EventArgs` | [`PdfiumResolveEventHandler.cs:L9`](src/DotPdfium.Core/Native/PdfiumResolveEventHandler.cs#L9) |
-| `PdfiumResolveEventHandler` | `delegate` | `-` | [`PdfiumResolveEventHandler.cs:L15`](src/DotPdfium.Core/Native/PdfiumResolveEventHandler.cs#L15) |
+| `PdfiumResolveEventArgs` | `class` | `EventArgs` | [`PdfiumResolveEventHandler.cs:L12`](src/DotPdfium.Core/Native/PdfiumResolveEventHandler.cs#L12) |
+| `PdfiumResolveEventHandler` | `delegate` | `-` | [`PdfiumResolveEventHandler.cs:L29`](src/DotPdfium.Core/Native/PdfiumResolveEventHandler.cs#L29) |
 | `PdfiumServices` | `class` | `-` | [`PdfiumServices.cs:L8`](src/DotPdfium.Core/PdfiumServices.cs#L8) |
 | `PdfPrintMode` | `enum` | `-` | [`PdfPrintMode.cs:L12`](src/DotPdfium.Core/Models/PdfPrintMode.cs#L12) |
 
-### 命名空间：`DotPdfium.Abstractions`
+### Namespace: `DotPdfium.Abstractions`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
 | `IPdfAnnotation` | `interface` | `IDisposable` | [`IPdfAnnotation.cs:L9`](src/DotPdfium.Core/Abstractions/IPdfAnnotation.cs#L9) |
 | `IPdfAnnotationCollection` | `interface` | `IEnumerable<IPdfAnnotation>, IDisposable` | [`IPdfAnnotationCollection.cs:L10`](src/DotPdfium.Core/Abstractions/IPdfAnnotationCollection.cs#L10) |
@@ -72,9 +73,9 @@
 | `IPdfSearchService` | `interface` | `-` | [`IPdfSearchService.cs:L9`](src/DotPdfium.Core/Abstractions/IPdfSearchService.cs#L9) |
 | `IPdfTextPage` | `interface` | `-` | [`IPdfTextPage.cs:L8`](src/DotPdfium.Core/Abstractions/IPdfTextPage.cs#L8) |
 
-### 命名空间：`DotPdfium.Exceptions`
+### Namespace: `DotPdfium.Exceptions`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
 | `PdfCorruptException` | `class` | `PdfException` | [`PdfCorruptException.cs:L9`](src/DotPdfium.Core/Exceptions/PdfCorruptException.cs#L9) |
 | `PdfErrorCode` | `enum` | `-` | [`PdfErrorCode.cs:L6`](src/DotPdfium.Core/Exceptions/PdfErrorCode.cs#L6) |
@@ -83,18 +84,18 @@
 | `PdfPasswordRequiredException` | `class` | `PdfException` | [`PdfPasswordRequiredException.cs:L9`](src/DotPdfium.Core/Exceptions/PdfPasswordRequiredException.cs#L9) |
 | `PdfUnsupportedFeatureException` | `class` | `PdfException` | [`PdfUnsupportedFeatureException.cs:L9`](src/DotPdfium.Core/Exceptions/PdfUnsupportedFeatureException.cs#L9) |
 
-### 命名空间：`DotPdfium.Extensions`
+### Namespace: `DotPdfium.Extensions`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
-| `CharacterSetExtension` | `class` | `-` | [`CharacterSetExtension.cs:L7`](src/DotPdfium.Core/Extensions/CharacterSetExtension.cs#L7) |
-| `FontCharacterInfo` | `class` | `-` | [`TrueTypeFontSubsetter.cs:L960`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L960) |
-| `PdfPageExtensions` | `class` | `-` | [`PdfPageExtensions.cs:L8`](src/DotPdfium.Core/Extensions/PdfPageExtensions.cs#L8) |
+| `CharacterSetExtension` | `class` | `-` | [`CharacterSetExtension.cs:L10`](src/DotPdfium.Core/Extensions/CharacterSetExtension.cs#L10) |
+| `FontCharacterInfo` | `class` | `-` | [`TrueTypeFontSubsetter.cs:L1111`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L1111) |
+| `PdfPageExtensions` | `class` | `-` | [`PdfPageExtensions.cs:L11`](src/DotPdfium.Core/Extensions/PdfPageExtensions.cs#L11) |
 | `TrueTypeFontSubsetter` | `class` | `-` | [`TrueTypeFontSubsetter.cs:L14`](src/DotPdfium.Core/Extensions/TrueTypeFontSubsetter.cs#L14) |
 
-### 命名空间：`DotPdfium.Models`
+### Namespace: `DotPdfium.Models`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
 | `PageCharacterInformation` | `struct` | `-` | [`PageCharacterInformation.cs:L7`](src/DotPdfium.Core/Models/PageCharacterInformation.cs#L7) |
 | `PageCharacterPosition` | `struct` | `-` | [`PageCharacterPosition.cs:L8`](src/DotPdfium.Core/Models/PageCharacterPosition.cs#L8) |
@@ -103,7 +104,7 @@
 | `PdfColor` | `struct` | `IEquatable<PdfColor>` | [`PdfColor.cs:L8`](src/DotPdfium.Core/Models/PdfColor.cs#L8) |
 | `PdfFileidType` | `enum` | `-` | [`PdfFileidType.cs:L6`](src/DotPdfium.Core/Models/PdfFileidType.cs#L6) |
 | `PdfFitMode` | `enum` | `-` | [`PdfFitMode.cs:L6`](src/DotPdfium.Core/Models/PdfFitMode.cs#L6) |
-| `PdfFontDescriptorFlags` | `enum` | `-` | [`PdfFontDescriptorFlags.cs:L8`](src/DotPdfium.Core/Models/PdfFontDescriptorFlags.cs#L8) |
+| `PdfFontDescriptorFlags` | `enum` | `-` | [`PdfFontDescriptorFlags.cs:L11`](src/DotPdfium.Core/Models/PdfFontDescriptorFlags.cs#L11) |
 | `PdfFontType` | `enum` | `-` | [`PdfFontType.cs:L6`](src/DotPdfium.Core/Models/PdfFontType.cs#L6) |
 | `PdfFormFieldType` | `enum` | `-` | [`PdfFormFieldType.cs:L6`](src/DotPdfium.Core/Models/PdfFormFieldType.cs#L6) |
 | `PdfOpenOptions` | `class` | `-` | [`PdfOpenOptions.cs:L8`](src/DotPdfium.Core/Models/PdfOpenOptions.cs#L8) |
@@ -122,72 +123,72 @@
 | `PdfRotation` | `enum` | `-` | [`PdfRotation.cs:L6`](src/DotPdfium.Core/Models/PdfRotation.cs#L6) |
 | `PdfSaveFlags` | `enum` | `-` | [`PdfSaveFlags.cs:L8`](src/DotPdfium.Core/Models/PdfSaveFlags.cs#L8) |
 | `PdfSearchMatch` | `class` | `IPdfSearchResult` | [`PdfSearchMatch.cs:L8`](src/DotPdfium.Core/Models/PdfSearchMatch.cs#L8) |
-| `PdfSearchOptions` | `class` | `-` | [`PdfSearchMatch.cs:L50`](src/DotPdfium.Core/Models/PdfSearchMatch.cs#L50) |
+| `PdfSearchOptions` | `class` | `-` | [`PdfSearchMatch.cs:L65`](src/DotPdfium.Core/Models/PdfSearchMatch.cs#L65) |
 | `PdfSize` | `struct` | `IEquatable<PdfSize>` | [`PdfSize.cs:L8`](src/DotPdfium.Core/Models/PdfSize.cs#L8) |
-| `PdfTextRenderingMode` | `enum` | `-` | [`PdfTextRenderingMode.cs:L8`](src/DotPdfium.Core/Models/PdfTextRenderingMode.cs#L8) |
+| `PdfTextRenderingMode` | `enum` | `-` | [`PdfTextRenderingMode.cs:L11`](src/DotPdfium.Core/Models/PdfTextRenderingMode.cs#L11) |
 | `PdfTextSpan` | `struct` | `IEquatable<PdfTextSpan>` | [`PdfTextSpan.cs:L8`](src/DotPdfium.Core/Models/PdfTextSpan.cs#L8) |
 
-## 程序集：DotPdfium.Windows
+## Assembly: DotPdfium.Windows
 
-### 命名空间：`DotPdfium`
+### Namespace: `DotPdfium`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
-| `PdfPrinter` | `class` | `-` | [`PdfPrinter.cs:L13`](src/DotPdfium.Windows/PdfPrinter.cs#L13) |
+| `PdfPrinter` | `class` | `-` | [`PdfPrinter.cs:L16`](src/DotPdfium.Windows/PdfPrinter.cs#L16) |
 | `PdfPrintMultiplePages` | `class` | `-` | [`PdfPrintMultiplePages.cs:L9`](src/DotPdfium.Windows/PdfPrintMultiplePages.cs#L9) |
 | `PdfPrintSettings` | `class` | `-` | [`PdfPrintSettings.cs:L8`](src/DotPdfium.Windows/PdfPrintSettings.cs#L8) |
-| `WindowsRenderExtensions` | `class` | `-` | [`WindowsRenderExtensions.cs:L23`](src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L23) |
+| `WindowsRenderExtensions` | `class` | `-` | [`WindowsRenderExtensions.cs:L26`](src/DotPdfium.Windows/Rendering/WindowsRenderExtensions.cs#L26) |
 
-### 命名空间：`DotPdfium.Printing`
+### Namespace: `DotPdfium.Printing`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
 | `IPdfPrintService` | `interface` | `-` | [`IPdfPrintService.cs:L10`](src/DotPdfium.Windows/Printing/IPdfPrintService.cs#L10) |
 
-## 程序集：PdfiumViewer
+## Assembly: PdfiumViewer
 
-### 命名空间：`PdfiumViewer`
+### Namespace: `PdfiumViewer`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
-| `AnnotMarker` | `class` | `IPdfMarker` | [`AnnotMarker.cs:L9`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L9) |
-| `Clipboard` | `class` | `-` | [`Clipboard.cs:L8`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L8) |
-| `ClipboardFormat` | `class` | `-` | [`Clipboard.cs:L61`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L61) |
-| `CustomScrollControl` | `class` | `Control` | [`CustomScrollControl.cs:L16`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L16) |
-| `DeleBoundedCut` | `delegate` | `-` | [`PdfRenderer.cs:L29`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L29) |
-| `DeleBoundedText` | `delegate` | `-` | [`PdfRenderer.cs:L23`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L23) |
-| `DelePdfPoint` | `delegate` | `-` | [`PdfRenderer.cs:L26`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L26) |
-| `HitTest` | `enum` | `-` | [`HitTest.cs:L3`](PdfiumViewer/PdfiumViewer/HitTest.cs#L3) |
+| `AnnotMarker` | `class` | `IPdfMarker` | [`AnnotMarker.cs:L12`](PdfiumViewer/PdfiumViewer/AnnotMarker.cs#L12) |
+| `Clipboard` | `class` | `-` | [`Clipboard.cs:L11`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L11) |
+| `ClipboardFormat` | `class` | `-` | [`Clipboard.cs:L96`](PdfiumViewer/PdfiumViewer/Clipboard.cs#L96) |
+| `CustomScrollControl` | `class` | `Control` | [`CustomScrollControl.cs:L19`](PdfiumViewer/PdfiumViewer/CustomScrollControl.cs#L19) |
+| `DeleBoundedCut` | `delegate` | `-` | [`PdfRenderer.cs:L54`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L54) |
+| `DeleBoundedText` | `delegate` | `-` | [`PdfRenderer.cs:L33`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L33) |
+| `DelePdfPoint` | `delegate` | `-` | [`PdfRenderer.cs:L43`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L43) |
+| `HitTest` | `enum` | `-` | [`HitTest.cs:L6`](PdfiumViewer/PdfiumViewer/HitTest.cs#L6) |
 | `IPdfMarker` | `interface` | `-` | [`IPdfMarker.cs:L11`](PdfiumViewer/PdfiumViewer/IPdfMarker.cs#L11) |
-| `LinkClickEventArgs` | `class` | `HandledEventArgs` | [`LinkClickEventHandler.cs:L8`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L8) |
-| `LinkClickEventHandler` | `delegate` | `-` | [`LinkClickEventHandler.cs:L21`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L21) |
-| `MouseWheelMode` | `enum` | `-` | [`MouseWheelMode.cs:L9`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L9) |
-| `PanningZoomingScrollControl` | `class` | `CustomScrollControl` | [`PanningZoomingScrollControl.cs:L12`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L12) |
-| `PasswordForm` | `class` | `Form` | [`PasswordForm.cs:L11`](PdfiumViewer/PdfiumViewer/PasswordForm.cs#L11) |
+| `LinkClickEventArgs` | `class` | `HandledEventArgs` | [`LinkClickEventHandler.cs:L11`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L11) |
+| `LinkClickEventHandler` | `delegate` | `-` | [`LinkClickEventHandler.cs:L33`](PdfiumViewer/PdfiumViewer/LinkClickEventHandler.cs#L33) |
+| `MouseWheelMode` | `enum` | `-` | [`MouseWheelMode.cs:L12`](PdfiumViewer/PdfiumViewer/MouseWheelMode.cs#L12) |
+| `PanningZoomingScrollControl` | `class` | `CustomScrollControl` | [`PanningZoomingScrollControl.cs:L15`](PdfiumViewer/PdfiumViewer/PanningZoomingScrollControl.cs#L15) |
+| `PasswordForm` | `class` | `Form` | [`PasswordForm.cs:L14`](PdfiumViewer/PdfiumViewer/PasswordForm.cs#L14) |
 | `PdfDocumentGdi` | `class` | `-` | [`PdfDocumentGdi.cs:L13`](PdfiumViewer/PdfiumViewer/PdfDocumentGdi.cs#L13) |
-| `PdfMarker` | `class` | `IPdfMarker` | [`PdfMarker.cs:L12`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L12) |
-| `PdfMarkerCollection` | `class` | `Collection<IPdfMarker>` | [`PdfMarkerCollection.cs:L10`](PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L10) |
-| `PdfOperate` | `enum` | `-` | [`PdfOperate.cs:L8`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L8) |
+| `PdfMarker` | `class` | `IPdfMarker` | [`PdfMarker.cs:L15`](PdfiumViewer/PdfiumViewer/PdfMarker.cs#L15) |
+| `PdfMarkerCollection` | `class` | `Collection<IPdfMarker>` | [`PdfMarkerCollection.cs:L13`](PdfiumViewer/PdfiumViewer/PdfMarkerCollection.cs#L13) |
+| `PdfOperate` | `enum` | `-` | [`PdfOperate.cs:L11`](PdfiumViewer/PdfiumViewer/PdfOperate.cs#L11) |
 | `PdfRenderer` | `class` | `PanningZoomingScrollControl` | [`PdfRenderer.cs:L21`](PdfiumViewer/PdfiumViewer/PdfRenderer.cs#L21) |
 | `PdfSearchManager` | `class` | `-` | [`PdfSearchManager.cs:L13`](PdfiumViewer/PdfiumViewer/PdfSearchManager.cs#L13) |
 | `PdfViewer` | `class` | `UserControl` | [`PdfViewer.cs:L16`](PdfiumViewer/PdfiumViewer/PdfViewer.cs#L16) |
-| `RECT` | `struct` | `-` | [`RECT.cs:L6`](PdfiumViewer/PdfiumViewer/RECT.cs#L6) |
-| `ResourceHelper` | `class` | `-` | [`ResourceHelper.cs:L10`](PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L10) |
-| `ScrollAction` | `enum` | `-` | [`ScrollAction.cs:L9`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L9) |
-| `ScrollInfo` | `class` | `-` | [`SCROLLINFO.cs:L5`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L5) |
-| `SetCursorEventArgs` | `class` | `EventArgs` | [`SetCursorEventHandler.cs:L11`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L11) |
-| `SetCursorEventHandler` | `delegate` | `-` | [`SetCursorEventHandler.cs:L26`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L26) |
-| `WinFormsPdfViewerCursorMode` | `enum` | `-` | [`PdfViewerCursorMode.cs:L7`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L7) |
-| `WinFormsPdfViewerZoomMode` | `enum` | `-` | [`PdfViewerZoomMode.cs:L5`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L5) |
+| `RECT` | `struct` | `-` | [`RECT.cs:L9`](PdfiumViewer/PdfiumViewer/RECT.cs#L9) |
+| `ResourceHelper` | `class` | `-` | [`ResourceHelper.cs:L13`](PdfiumViewer/PdfiumViewer/ResourceHelper.cs#L13) |
+| `ScrollAction` | `enum` | `-` | [`ScrollAction.cs:L12`](PdfiumViewer/PdfiumViewer/ScrollAction.cs#L12) |
+| `ScrollInfo` | `class` | `-` | [`SCROLLINFO.cs:L8`](PdfiumViewer/PdfiumViewer/SCROLLINFO.cs#L8) |
+| `SetCursorEventArgs` | `class` | `EventArgs` | [`SetCursorEventHandler.cs:L14`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L14) |
+| `SetCursorEventHandler` | `delegate` | `-` | [`SetCursorEventHandler.cs:L48`](PdfiumViewer/PdfiumViewer/SetCursorEventHandler.cs#L48) |
+| `WinFormsPdfViewerCursorMode` | `enum` | `-` | [`PdfViewerCursorMode.cs:L10`](PdfiumViewer/PdfiumViewer/PdfViewerCursorMode.cs#L10) |
+| `WinFormsPdfViewerZoomMode` | `enum` | `-` | [`PdfViewerZoomMode.cs:L8`](PdfiumViewer/PdfiumViewer/PdfViewerZoomMode.cs#L8) |
 
-### 命名空间：`PdfiumViewer.UControl`
+### Namespace: `PdfiumViewer.UControl`
 
-| 类型名称 | 类型 Kind | 继承/实现 | 源码文件 |
+| Type Name | Type Kind | Inheritance / Implements | Source File |
 | --- | --- | --- | --- |
-| `DeleChangeTextFont` | `delegate` | `-` | [`TextEditTool.cs:L14`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L14) |
-| `DeleModifyTextFont` | `delegate` | `-` | [`TextEditor.cs:L18`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L18) |
-| `PositionEnum` | `enum` | `-` | [`TextEditor.cs:L181`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L181) |
-| `TextBoxOperate` | `enum` | `-` | [`TextEditor.cs:L9`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L9) |
-| `TextEditor` | `class` | `TextBox` | [`TextEditor.cs:L15`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L15) |
-| `TextEditTool` | `class` | `Form` | [`TextEditTool.cs:L12`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L12) |
+| `DeleChangeTextFont` | `delegate` | `-` | [`TextEditTool.cs:L22`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L22) |
+| `DeleModifyTextFont` | `delegate` | `-` | [`TextEditor.cs:L36`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L36) |
+| `PositionEnum` | `enum` | `-` | [`TextEditor.cs:L243`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L243) |
+| `TextBoxOperate` | `enum` | `-` | [`TextEditor.cs:L12`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L12) |
+| `TextEditor` | `class` | `TextBox` | [`TextEditor.cs:L27`](PdfiumViewer/PdfiumViewer/UControl/TextEditor.cs#L27) |
+| `TextEditTool` | `class` | `Form` | [`TextEditTool.cs:L15`](PdfiumViewer/PdfiumViewer/UControl/TextEditTool.cs#L15) |
 
