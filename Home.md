@@ -28,14 +28,14 @@ This documentation corresponds to the current repository structure and API. Code
 
 ## API Reference
 
-- [API Reference Overview](./ApiReference/README)
-- [Public API Master Index](./ApiReference/Public-API-Index)
-- [DotPdfium.Core Public API](./ApiReference/DotPdfium.Core)
-- [DotPdfium.Windows Public API (Windows)](./ApiReference/DotPdfium.Windows)
-- [PdfiumViewer Public API (WinForms)](./ApiReference/PdfiumViewer)
-- [AvaloniaPdfiumViewer Public API](./ApiReference/AvaloniaPdfiumViewer)
-- [Internal Implementation API Index](./ApiReference/Internal-API-Index)
-- [Architecture & Diagnostics Report](./ApiReference/diagnostics)
+- [API Reference Overview](./README)
+- [Public API Master Index](./Public-API-Index)
+- [DotPdfium.Core Public API](./DotPdfium.Core)
+- [DotPdfium.Windows Public API (Windows)](./DotPdfium.Windows)
+- [PdfiumViewer Public API (WinForms)](./PdfiumViewer)
+- [AvaloniaPdfiumViewer Public API](./AvaloniaPdfiumViewer)
+- [Internal Implementation API Index](./Internal-API-Index)
+- [Architecture & Diagnostics Report](./diagnostics)
 - Structured data: [`api-index.json`](./ApiReference/api-index.json) / [`api-summary.json`](./ApiReference/api-summary.json)
 
 > All components depend on the PDFium native library. A NuGet-hosted package cannot replace the `pdfium.dll`, `libpdfium.so`, or `libpdfium.dylib` that matches the system/architecture.
