@@ -32,15 +32,15 @@
 
 ## 三、程序集 API 导航
 
-- 📘 [**外部公共 API 总索引 (Public-API-Index.md)**](Public-API-Index.md)
-- 🟢 [**DotPdfium.Core 公共 API**](DotPdfium.Core.md)
-- 🪟 [**DotPdfium.Windows 公共 API (Windows 专属)**](DotPdfium.Windows.md)
-- 🖼️ [**PdfiumViewer 公共 API (WinForms)**](PdfiumViewer.md)
-- 🎨 [**AvaloniaPdfiumViewer 公共 API (Avalonia 多目标)**](AvaloniaPdfiumViewer.md)
-- 🔒 [**内部实现 API 索引 (Internal-API-Index.md)**](Internal-API-Index.md)
-- 🩺 [**架构与诊断报告 (diagnostics.md)**](diagnostics.md)
+- 📘 [**外部公共 API 总索引**](./Public-API-Index.zh-CN)
+- 🟢 [**DotPdfium.Core 公共 API**](./DotPdfium.Core.zh-CN)
+- 🪟 [**DotPdfium.Windows 公共 API (Windows 专属)**](./DotPdfium.Windows.zh-CN)
+- 🖼️ [**PdfiumViewer 公共 API (WinForms)**](./PdfiumViewer.zh-CN)
+- 🎨 [**AvaloniaPdfiumViewer 公共 API (Avalonia 多目标)**](./AvaloniaPdfiumViewer.zh-CN)
+- 🔒 [**内部实现 API 索引**](./Internal-API-Index.zh-CN)
+- 🩺 [**架构与诊断报告 **](./diagnostics.zh-CN)
 
 ## 四、结构化数据文件
 
-- 📄 [`api-index.json`](api-index.json) — 包含全部类型与成员声明的结构化 JSON，供 AI 和工具检索
-- 📊 [`api-summary.json`](api-summary.json) — 详细的 API 维度与数量统计 JSON
+- 📄 [`api-index.json`](./api-index.json) — 包含全部类型与成员声明的结构化 JSON，供 AI 和工具检索
+- 📊 [`api-summary.json`](./api-summary.json) — 详细的 API 维度与数量统计 JSON
