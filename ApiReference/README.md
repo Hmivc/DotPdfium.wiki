@@ -32,15 +32,15 @@ This API scan covers the following 4 production code projects:
 
 ## 3. Assembly API Navigation
 
-- 📘 [**Public API Master Index (Public-API-Index.md)**](Public-API-Index.md)
-- 🟢 [**DotPdfium.Core Public API**](DotPdfium.Core.md)
-- 🪟 [**DotPdfium.Windows Public API (Windows only)**](DotPdfium.Windows.md)
-- 🖼️ [**PdfiumViewer Public API (WinForms)**](PdfiumViewer.md)
-- 🎨 [**AvaloniaPdfiumViewer Public API (Avalonia multi-target)**](AvaloniaPdfiumViewer.md)
-- 🔒 [**Internal Implementation API Index (Internal-API-Index.md)**](Internal-API-Index.md)
-- 🩺 [**Architecture & Diagnostics Report (diagnostics.md)**](diagnostics.md)
+- 📘 [**Public API Master Index**](./Public-API-Index)
+- 🟢 [**DotPdfium.Core Public API**](./DotPdfium.Core)
+- 🪟 [**DotPdfium.Windows Public API (Windows only)**](./DotPdfium.Windows)
+- 🖼️ [**PdfiumViewer Public API (WinForms)**](./PdfiumViewer)
+- 🎨 [**AvaloniaPdfiumViewer Public API (Avalonia multi-target)**](./AvaloniaPdfiumViewer)
+- 🔒 [**Internal Implementation API Index**](./Internal-API-Index)
+- 🩺 [**Architecture & Diagnostics Report**](./diagnostics)
 
 ## 4. Structured Data Files
 
-- 📄 [`api-index.json`](api-index.json) — Structured JSON containing all type and member declarations, for AI and tool retrieval
-- 📊 [`api-summary.json`](api-summary.json) — Detailed API dimension and count statistics JSON
+- 📄 [`api-index.json`](./ApiReference/api-index.json) — Structured JSON containing all type and member declarations, for AI and tool retrieval
+- 📊 [`api-summary.json`](./ApiReference/api-summary.json) — Detailed API dimension and count statistics JSON
