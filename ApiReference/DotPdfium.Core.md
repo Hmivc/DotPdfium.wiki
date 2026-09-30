@@ -1,4 +1,4 @@
-﻿English | [简体中文](./DotPdfium.Core.zh-CN)
+English | [简体中文](./DotPdfium.Core.zh-CN)
 
 # DotPdfium.Core Public API Declaration Reference
 
@@ -408,7 +408,7 @@ public  interface IPdfDocumentFactory
 - **Inheritance / Implements**: None
 - **Platform**: cross-platform
 - **Target Frameworks**: net40, net45, netstandard2.0, net5.0, net7.0, net8.0
-- **XML Summary**: Provides cross-document operations including merge, split, and page extraction.
+- **XML Summary**: Provides cross-document operations including merge, split, page extraction, deletion, and replacement.
 
 ## Declaration
 
